@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "generatedAt": "2026-11-29T13:05:26.843Z",
+  "generatedAt": "2026-11-29T22:35:08.073Z",
   "bias": {
-    "score": -22,
+    "score": -30,
     "label": "Bearish",
     "bullWeight": 7,
-    "bearWeight": 11,
-    "driversCounted": 5
+    "bearWeight": 13,
+    "driversCounted": 6
   },
   "market": {
     "gold": {
       "price": 3668.5,
-      "asOf": "2026-11-29T13:05:26.317Z"
+      "asOf": "2026-11-29T22:35:07.470Z"
     },
     "realYield10": {
       "value": 2.73,
@@ -109,26 +109,26 @@
   ],
   "live": [
     {
-      "title": "Gold Price Forecast: Fed Rate Hike Bets Threaten the Latest Rebound",
+      "title": "Gold (XAUUSD) Price Forecast: Rebound Faces $3,689.87 Test as Dollar Holds Firm",
       "sentiment": "bear",
       "kind": "driver",
       "impact": 2,
-      "text": "Rising rate-hike expectations raise the opportunity cost of holding non-yielding gold and support the dollar — bearish.",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMGwwTHhCdV9lNnpVQmhQem10ajFMallFR1lUTTJtNV9ibUZoaG5pZmhHZHZjN3BOOHpJQzItMl8wLUVEREh3YTh3SGE4WWpVYjJ4TWMxUmE2Mi11N0ZMcEQ2LUdFOU5XNU5mckVoNTMtZXJYSHloUlJwME9CR1dfRWRwbDk5eUxLeV82MWx1dldTemlTNUMwSEZ5ZllzVzA1NFMwSU5UamdUYlIyWUt0QnVxSEZXaEo0?oc=5",
-      "pubDate": "Fri, 27 Nov 2026 14:47:34 GMT",
+      "text": "A stronger dollar makes gold pricier for foreign buyers and tends to weigh on XAU/USD.",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON0p3R2tjRkNEcl9UMjE5c3hiUk1nYkFVMEoyWjZsVTF1TUFsZkdFbGFsVjFBeTNFdXJ3YmtSakM4d0tZVGxnM1ZNTE5NM0ZGMU8ySmJmZnVCdGdDVFFZQkg3ZkEtVV80cEd1MG1WUFFTMFRKdFdPTVRhSjdtdkhwM0N6ZThpcEtsYkdRejU0TlBXTlhYTGFXTEcycW5MRkk2MFpSV2piR0xVbVYtZUV4NXExNmY3Q1hCUFIyTzhSUnExTUk?oc=5",
+      "pubDate": "Sun, 29 Nov 2026 20:25:39 GMT",
       "source": "FXEmpire",
       "isLive": true,
       "coverage": 1
     },
     {
-      "title": "Gold Price Today: Gold Rises 2.42% on November 27, 2026",
-      "sentiment": "bull",
-      "kind": "price",
-      "impact": 1,
-      "text": "Gold's price is rising. This describes the outcome rather than a cause, so it is not counted in the bias score.",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd2lCRFlOSHY2TG43WmpHMmFfTWxhSDVmTGc2ejVOQzhSbWRGeWxQNGU3QjFWMGMyQnJKQWFzdFBQdXU5Q0xKNWYtTFFGZUxwQ2YzVTAzQmNjTmhKRU5yYUwxMnFDTjNyVWdWbHI0Vm9aM18wcWpGOExnR3Z3RktTejJPb1BfWEhaTHlvS3dBRHVlNFl6SDc3eWM4eWdCVHFmQlJN?oc=5",
-      "pubDate": "Fri, 27 Nov 2026 21:04:00 GMT",
-      "source": "USA Today",
+      "title": "Gold Price Under Pressure as GLD ETF Outflows Climb Despite Improving Catalysts",
+      "sentiment": "bear",
+      "kind": "driver",
+      "impact": 2,
+      "text": "ETF outflows show investors reducing gold exposure.",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUTZlajd6VlpCTjA3MWRONkRLazlaeVMwa1dsb1V4Q0Q1REc2b2ZTT1IwZ2RTUzdoQjBtMV8zY18tSy03V3pnT1BoTFZsV2JoenplMkdfUy0tSDU3YURES21CQ19ya2dZRlFzMkpCTUZ5RkVibDYycWROTHIzVE5JNENEUVY4a1MzNXFHRGlhbHlCcU5XYXM1Y250R3BuaVkzUXhGenJhX3QyanJjcmJtVU14bnhva0VoSjh4YjVnZFAyQQ?oc=5",
+      "pubDate": "Sun, 29 Nov 2026 17:00:07 GMT",
+      "source": "Benzinga",
       "isLive": true,
       "coverage": 1
     },
@@ -141,6 +141,18 @@
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdC1mY2M4WldiYW0xVW0zY1J2cmNvZDFwQWNmdnp2ZS1ISXN1LThjSHh3YS1mQUNRS3liRlRONW5HaUhvUXZVUU4yclVpd1ZDZUhpRGFKQzRfYUg4YjJTOGFhNkFzODF6bjhMYTU0WHBoV3FVY0JFTHlQckRZbl9jYmJUay0xaXo2UkxyWERDcEk4TGVaN3c?oc=5",
       "pubDate": "Sun, 29 Nov 2026 11:26:26 GMT",
       "source": "Traders Union",
+      "isLive": true,
+      "coverage": 1
+    },
+    {
+      "title": "Another Wild Week: Gold & Silver Rebound on Black Friday",
+      "sentiment": "bull",
+      "kind": "price",
+      "impact": 1,
+      "text": "Gold's price is rising. This describes the outcome rather than a cause, so it is not counted in the bias score.",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMHF4bnFQOGhPRW43WmxHV1R1MTVPZndISTdsem84OV9sSEVVYXV1cS14Q2stOFR4R2U2ajMtM1YzSVFPRV9pc09rVkZDNGxqTmpyMDBFVWNRZGx5cFd1VFM1cHJ3TWZ3eXc5MXlPcVQ3a0NRRmlNX2hhd3dXY1BUSEtfbVAtRDhON2IxVnN1dmsxUVZsdWR6MUNhNGM?oc=5",
+      "pubDate": "Sat, 28 Nov 2026 14:09:42 GMT",
+      "source": "SD Bullion",
       "isLive": true,
       "coverage": 1
     }
