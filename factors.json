@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-04T10:09:45.662Z",
+  "generatedAt": "2026-12-04T20:32:25.734Z",
   "bias": {
-    "score": -45,
+    "score": -21,
     "label": "Bearish",
-    "bullWeight": 9,
-    "bearWeight": 24,
+    "bullWeight": 13,
+    "bearWeight": 20,
     "driversCounted": 11
   },
   "market": {
     "gold": {
-      "price": 3636.540039,
-      "asOf": "2026-12-04T10:09:45.263Z"
+      "price": 3783.219971,
+      "asOf": "2026-12-04T20:32:25.353Z"
     },
     "realYield10": {
       "value": 2.91,
@@ -48,7 +48,7 @@
     "fedTarget": {
       "low": 3.75,
       "high": 4,
-      "asOf": "2026-12-03"
+      "asOf": "2026-12-04"
     }
   },
   "evergreen": [
@@ -109,26 +109,50 @@
   ],
   "live": [
     {
-      "title": "Gold eases as dollar firms ahead of U.S. payrolls data",
-      "sentiment": "bear",
+      "title": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries",
+      "sentiment": "bull",
       "kind": "driver",
       "impact": 2,
-      "text": "A stronger dollar makes gold pricier for foreign buyers and tends to weigh on XAU/USD.",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONmNKd1VkYnpiVFotazVUMW1KNEZkUEdmOUdadnV4R0JoM0ZCalBaelpqdTZPX2VQLTlqWnBBUkFrOXMzWW9sQU1YQ0c1R1RhcW5BREo5eGt1eUFQMWYzM0c0Nzl2N2RQczE5MEhNMUlNOEhuU2lfeUhLV1Z6OUMwTFNDTkVnRU93T29HUmx5d3BuX0HSAZgBQVVfeXFMT1hGUE5SLVJVQjh4eGFYczFrT0x4NzRyNGhSSVJxM1dTMHFaYzlLRERaT1o4bkJDVGNMdVJObzJWcHFEbndybVkwMmg2VGJfcXVKQmMxR3dzbGdRWGNuVVU0MnJlaWlNdTRqYWpzVVZ5bDdXaGRLZjNqU3ZpQzBaUlJGcWNoZTR5WW9iREZwZWxTNTV2UmtER3Q?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 05:41:58 GMT",
-      "source": "CNBC",
+      "text": "Weak labour data raises the odds of Fed rate cuts, which tends to support gold.",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk9fOU9MUW5IZkt5OFhKb01WTkZ0M192aXFUOEc5aWZSQkNpNG9DTm5ENjFOTWhkWEpVeVd0UTBmT0p0a1NfQlVDTE1Wa0p3Mm1qYkxtLXBRTkJ0VnZxQnlULUVZMmxOY3JNUUpyLTBTWWxwaTlIdi1ObGNEbmxZZW0zN2VjY2xKaWhjU3hYWkRidlRRMm95cVpn?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 19:24:13 GMT",
+      "source": "Reuters",
       "isLive": true,
       "coverage": 1
     },
     {
-      "title": "Gold drops over 2% as strong dollar impacts demand ahead of US payrolls",
+      "title": "Gold rebounds above $3,700 after disappointing US Nonfarm Payrolls data",
+      "sentiment": "bull",
+      "kind": "driver",
+      "impact": 2,
+      "text": "Weak labour data raises the odds of Fed rate cuts, which tends to support gold.",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcWF6WlY3YWRTcjAzUFZyelRqWWhod2lDOVJFZ0V4M3VwLVc4S01pUTNzZ0l5VnlBOFM5azFteW96Ynp2dFhiam1VLXhBNkJHbWxlOWFOZG41Y2VDYW41eWMtY3dyU3hLZ3JRUXlhVU04MFEwYjAtRS1IM094NlVCQXFMa1phRFNwNkMyXy02WjJDdVdESkZwRGFRQzdnOEN5ekRWZTNuVERxd3lSa1pEbzJjTV9HTl9RVmww?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 14:11:29 GMT",
+      "source": "FXStreet",
+      "isLive": true,
+      "coverage": 1
+    },
+    {
+      "title": "Gold Price Forecast: Can Gold Reclaim $4,000 as US Treasury Yields Retreat?",
+      "sentiment": "bull",
+      "kind": "driver",
+      "impact": 2,
+      "text": "Falling Treasury yields lower the opportunity cost of holding gold versus bonds.",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQb19tZFVWMzQwMXZVYjd4Y25iVm14dmlDOENxaXhGRE5WX0hQeGJOcnFLcXFCQWJXbEJjTG5ETmhrbGVwbWl0YnYycXRQNXBBVmVMYmpHaVRjR3d2RS1kWHdMZXBOSnhXVTgwZG5NdzA1MGVaSWd0MmRSdDF1WThPZlZieGVyMkJYOGtHbUJJUnIwZmxrM3ZfWl9OR1FEbEk4dkE?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 17:50:21 GMT",
+      "source": "Coinpaper",
+      "isLive": true,
+      "coverage": 1
+    },
+    {
+      "title": "Dollar Rally Hands Gold Buyers More Upside to a $4,500 Bank Target",
       "sentiment": "bear",
       "kind": "driver",
       "impact": 2,
       "text": "A stronger dollar makes gold pricier for foreign buyers and tends to weigh on XAU/USD.",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOTdKVWtHdFRkRkNZUEYwVVZMQ01Yd2ZUM3UtQUtaVlBEcXBFM1lQcUxCcDI5cklyVVRieW04WUtuSTFoaGRRXzRKVmhtM3NITnVrWnN4eUlJd1FZR0toaW1XYS1Falp6Smo4TDJCZm5LM3NtRGtzLUc5aENHcTVwdHdiZDhQc2pibnRERTlOanQwODJmYTRHWXNsZmFZWDA?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 08:37:30 GMT",
-      "source": "Crypto Briefing",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeEhWeDRBVzNvNlpVZzFtcTN6Nl9wMW5sanA1TnZHU09Jb29GX1Y4M0s1aFVJWXRiUE1ZaUV2RndPRG4zMkh6RVVPM0pYTV9UQlFxb0g0QnpUYUFTRnVFMEY5NVBZNE1VR0c1UTN2SjV1VjRxOWtQbF9FbHlEVjBHWTJwSkU5UlVKZUVOVkh6UldGZGpRU00wQ2ljZWEzNUJ0RUE?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 13:02:17 GMT",
+      "source": "Crux Investor",
       "isLive": true,
       "coverage": 1
     },
@@ -145,62 +169,38 @@
       "coverage": 1
     },
     {
-      "title": "Gold surges towards US$3,800 as cryptocurrency sell-off fuels safe-haven demand",
-      "sentiment": "bull",
-      "kind": "driver",
-      "impact": 2,
-      "text": "Points to safe-haven demand as investors seek protection from risk.",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaMVpGVDBVQ25TUkVUelZGdmlWWUNzcFpiaUFCWERIYmlpeHM1d0Y1VXZtS1cxdG03cnVMWF9rN1VBWWNMWndLZ2tZZHp3QVZ5M0dYbkZhRW1JRmVGeU5CclRwMnA5SXExSVN2MEpMMTEtY3pIYUVfRTJSRkE2QQ?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 03:00:00 GMT",
-      "source": "Yahoo Finance Australia",
-      "isLive": true,
-      "coverage": 1
-    },
-    {
-      "title": "Gold Up $350 from ETF, Central Bank Sell-Off as Bitcoin Sinks",
-      "sentiment": "bear",
-      "kind": "driver",
-      "impact": 2,
-      "text": "Central-bank selling is a headwind for gold demand.",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTUl1OEk0VW5Pc1lOV1h3RDV3UDRMek9GN3VWTnN3TEJvY3FwSm0yc2tyU1FBYi1ZQTFhOV9Pb1ZzQmRLbGUtMUZfN2F1UzczbW5CQndtb1M1c1B6Q0hDUlRTSmtCa2E3d1JOZDVLWXFjcHlvSlgxUVBfVnllY3R5R1hONU96MlBjandOWDJPOUlVQQ?oc=5",
-      "pubDate": "Thu, 03 Dec 2026 16:55:30 GMT",
-      "source": "BullionVault",
-      "isLive": true,
-      "coverage": 1
-    },
-    {
-      "title": "Copper Price Forecast: Strong Dollar Stalls the Rebound Toward $6",
+      "title": "Gold Plunges More Than 2%, Ounce Falls Below $3,700 as Dollar Surges",
       "sentiment": "bear",
       "kind": "driver",
       "impact": 2,
       "text": "A stronger dollar makes gold pricier for foreign buyers and tends to weigh on XAU/USD.",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNamF5LWpfd1RPVTBPVEliT2pVVGM2Q21OU2Y0eXkzNjVpY1hKODN0Nlk1UnZ5LXlfUWYwa2JDUmdkeVhxR051eS1rOWp3aldlU2tiM000WTdkV2tUUTl4bDVuY0YxV1piaHdLT2tCcTV4QllpOV9IbUwyZ2xNWVVObVA2cXg2a2x1d0dEUkM2Zzd6LVRkMkpvV05KQmZwSEVIUHJ5VHhBZWdab2gyZ2QySm9Ddnk?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 09:15:17 GMT",
-      "source": "FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55eFpud0ctZXVxR2J6NnY1M041QjhfNzd6cUtsb1pxSTBvdDdFQ3RmVUJheWRsdWxGeVpFLURkYlBlckV1SDdiZVVFLV9qdldMWmdZTWZWVTJEaHJydG9xcG9jLTdnY1g4bnl6NVViOFZET1lCanc?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 13:35:00 GMT",
+      "source": "BigGo Finance",
       "isLive": true,
       "coverage": 1
     },
     {
-      "title": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off",
-      "sentiment": "bull",
-      "kind": "price",
-      "impact": 1,
-      "text": "Gold's price is rising. This describes the outcome rather than a cause, so it is not counted in the bias score.",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMDdGWjRzOHBDb3g4U3JFRVpaSUNsZUxTWVNhTTUyMHBmOEQzNjRnZ2I1WGpQZEVoR3hJdVcyd252bTFiYVlmbVNzRTQ4WGpkWlNKei1MWWxiUFZwcHFacW5hN0lOUTMyRG5yZC1jUWE1eEphNmowT1pGRHlIbktmLW5PNWNGUDZ0QkkyOWxoSkVOYVA2WmJiNTNHbE5YRzZxX2owSg?oc=5",
-      "pubDate": "Thu, 03 Dec 2026 19:05:09 GMT",
-      "source": "Reuters",
-      "isLive": true,
-      "coverage": 2
-    },
-    {
-      "title": "Gold slips as sturdy dollar reinforces pressure ahead of US jobs data",
+      "title": "Soma Gold’s All-in Costs Overtake Its Realized Gold Price as Milled Grades Drop 31%",
       "sentiment": "bear",
       "kind": "price",
       "impact": 1,
       "text": "Gold's price is falling. This describes the outcome rather than a cause, so it is not counted in the bias score.",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk9fOU9MUW5IZkt5OFhKb01WTkZ0M192aXFUOEc5aWZSQkNpNG9DTm5ENjFOTWhkWEpVeVd0UTBmT0p0a1NfQlVDTE1Wa0p3Mm1qYkxtLXBRTkJ0VnZxQnlULUVZMmxOY3JNUUpyLTBTWWxwaTlIdi1ObGNEbmxZZW0zN2VjY2xKaWhjU3hYWkRidlRRMm95cVpn?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 09:45:57 GMT",
-      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc0hneHdlcVNRU0VWa1RZTE1CM3kwMUxNSHJ6TjhHSWEteDRSUUt2WjRnWi1NVGVHZGpsZk50NUEtY3Eyci03Ry1kX003X0QzaXpmNldNemRqcUFRRjBRbHpVV2lOUFBOc0hMMVpuRFI3VS1fbHpBdzJLengwXzlwYm9LSExkNFNnU0xlWHo5MjZ0b1FXWVcyWUhlU1VVMkpWWEg5UC1yeVlrdnBoSENZNnVmdGI?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 16:24:45 GMT",
+      "source": "Finance Colombia",
+      "isLive": true,
+      "coverage": 1
+    },
+    {
+      "title": "Gold and Silver Jump on US Jobs Shock, Volatility Hits Stocks",
+      "sentiment": "bull",
+      "kind": "price",
+      "impact": 1,
+      "text": "Gold's price is rising. This describes the outcome rather than a cause, so it is not counted in the bias score.",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZFZpamY0Y1VZRG5XcDFMT055MDd5WE9qTlZsbFVIaWNOT0hqemRrYmQ4ZnJONnpqTGd4b2JrTDR3ZElNdU9XVXFxYXR6UWdubUlBVUk3ZVVXekNkZGRZZ2Qtb1NEakpDSnBDWVdFcGYyZEFhbHllaGtRV2R4c3BNNEoyY0VoN0FMQmJfWGx3a2s2bE5Jdklv?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 15:57:25 GMT",
+      "source": "BullionVault",
       "isLive": true,
       "coverage": 1
     }
