@@ -1,41 +1,41 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-04T20:32:25.734Z",
+  "generatedAt": "2026-12-05T06:55:04.224Z",
   "bias": {
-    "score": -21,
-    "label": "Bearish",
+    "score": -10,
+    "label": "Mixed / Neutral",
     "bullWeight": 13,
-    "bearWeight": 20,
-    "driversCounted": 11
+    "bearWeight": 16,
+    "driversCounted": 9
   },
   "market": {
     "gold": {
-      "price": 3783.219971,
-      "asOf": "2026-12-04T20:32:25.353Z"
+      "price": 3795.149902,
+      "asOf": "2026-12-05T06:55:03.786Z"
     },
     "realYield10": {
-      "value": 2.91,
-      "asOf": "2026-12-02",
-      "prior": 2.64,
-      "priorDate": "2026-11-04",
-      "change": 0.27,
-      "changePct": 10.227272727272728
+      "value": 2.95,
+      "asOf": "2026-12-03",
+      "prior": 2.6,
+      "priorDate": "2026-11-05",
+      "change": 0.3500000000000001,
+      "changePct": 13.461538461538463
     },
     "y10": {
-      "value": 5.07,
-      "asOf": "2026-12-02",
-      "prior": 4.9,
-      "priorDate": "2026-11-04",
-      "change": 0.16999999999999993,
-      "changePct": 3.4693877551020393
+      "value": 5.08,
+      "asOf": "2026-12-03",
+      "prior": 4.84,
+      "priorDate": "2026-11-05",
+      "change": 0.2400000000000002,
+      "changePct": 4.958677685950417
     },
     "y2": {
       "value": 4.86,
-      "asOf": "2026-12-02",
-      "prior": 4.58,
-      "priorDate": "2026-11-04",
-      "change": 0.28000000000000025,
-      "changePct": 6.1135371179039355
+      "asOf": "2026-12-03",
+      "prior": 4.46,
+      "priorDate": "2026-11-05",
+      "change": 0.40000000000000036,
+      "changePct": 8.96860986547086
     },
     "dollar": {
       "value": 123.9881,
@@ -58,7 +58,7 @@
       "sentiment": "bear",
       "impact": 5,
       "dataDriven": true,
-      "asOf": "2026-12-02",
+      "asOf": "2026-12-03",
       "text": "The 2-year Treasury yield (4.86%) is 97bp above the effective fed funds rate (3.89%): above the policy rate, meaning markets are pricing higher-for-longer or further hikes — bearish. Target range: 3.75%–4.00%."
     },
     {
@@ -67,8 +67,8 @@
       "sentiment": "bear",
       "impact": 5,
       "dataDriven": true,
-      "asOf": "2026-12-02",
-      "text": "10Y real yield is 2.91%, up 27bp over 4 weeks (as of 2026-12-02): rising real yields raise the opportunity cost of holding non-yielding gold — bearish. Real yields are the most direct macro driver of gold."
+      "asOf": "2026-12-03",
+      "text": "10Y real yield is 2.95%, up 35bp over 4 weeks (as of 2026-12-03): rising real yields raise the opportunity cost of holding non-yielding gold — bearish. Real yields are the most direct macro driver of gold."
     },
     {
       "key": "dollar",
@@ -109,18 +109,6 @@
   ],
   "live": [
     {
-      "title": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries",
-      "sentiment": "bull",
-      "kind": "driver",
-      "impact": 2,
-      "text": "Weak labour data raises the odds of Fed rate cuts, which tends to support gold.",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk9fOU9MUW5IZkt5OFhKb01WTkZ0M192aXFUOEc5aWZSQkNpNG9DTm5ENjFOTWhkWEpVeVd0UTBmT0p0a1NfQlVDTE1Wa0p3Mm1qYkxtLXBRTkJ0VnZxQnlULUVZMmxOY3JNUUpyLTBTWWxwaTlIdi1ObGNEbmxZZW0zN2VjY2xKaWhjU3hYWkRidlRRMm95cVpn?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 19:24:13 GMT",
-      "source": "Reuters",
-      "isLive": true,
-      "coverage": 1
-    },
-    {
       "title": "Gold rebounds above $3,700 after disappointing US Nonfarm Payrolls data",
       "sentiment": "bull",
       "kind": "driver",
@@ -129,6 +117,30 @@
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcWF6WlY3YWRTcjAzUFZyelRqWWhod2lDOVJFZ0V4M3VwLVc4S01pUTNzZ0l5VnlBOFM5azFteW96Ynp2dFhiam1VLXhBNkJHbWxlOWFOZG41Y2VDYW41eWMtY3dyU3hLZ3JRUXlhVU04MFEwYjAtRS1IM094NlVCQXFMa1phRFNwNkMyXy02WjJDdVdESkZwRGFRQzdnOEN5ekRWZTNuVERxd3lSa1pEbzJjTV9HTl9RVmww?oc=5",
       "pubDate": "Fri, 04 Dec 2026 14:11:29 GMT",
       "source": "FXStreet",
+      "isLive": true,
+      "coverage": 1
+    },
+    {
+      "title": "Gold Rebounds as Weak Jobs Report Complicates Fed Outlook",
+      "sentiment": "bull",
+      "kind": "driver",
+      "impact": 2,
+      "text": "Weak labour data raises the odds of Fed rate cuts, which tends to support gold.",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRElUY3RZNU83ZklGb0dqTV9CNHNWN2JkZG9QajJhSkhjc0FYemwwaWVuYktTQ1B2UFFsbjl1WlRtTnBqTGRVeWw3SUFoX2JjcTQ1RUpkaXNQNmtWWkRIX3NuZUxWaW12aEE5SkJFVHFFQUhQaUJjY3ZVQUlrSndQS0t5R1loTWFieGRpUHp3eUlTVmgxTDJwNU1ITy0wakp2b2c?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 22:13:18 GMT",
+      "source": "Yahoo Finance",
+      "isLive": true,
+      "coverage": 1
+    },
+    {
+      "title": "NY Gold Futures Rise for Third Straight Session as Weak U.S. Employment Report Curbs Rate-Hike Expectations",
+      "sentiment": "bear",
+      "kind": "driver",
+      "impact": 2,
+      "text": "Rising rate-hike expectations raise the opportunity cost of holding non-yielding gold and support the dollar — bearish.",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GdlJud2JfdjIydzEtMldTc3VsbG1WRUdPQks0b25DdFR3elQ3cTZhbnBJY2R0U2g5TUhLQVF1RkNRVVc4RmVWU0x2Q0ZRdnRFTDFVcHB4RVJCWU1pdmdfRmNiU1NMTnNybC0zb3M2LVZUYmN1clE?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 01:55:00 GMT",
+      "source": "BigGo Finance",
       "isLive": true,
       "coverage": 1
     },
@@ -142,65 +154,29 @@
       "pubDate": "Fri, 04 Dec 2026 17:50:21 GMT",
       "source": "Coinpaper",
       "isLive": true,
-      "coverage": 1
+      "coverage": 2
     },
     {
-      "title": "Dollar Rally Hands Gold Buyers More Upside to a $4,500 Bank Target",
-      "sentiment": "bear",
-      "kind": "driver",
-      "impact": 2,
-      "text": "A stronger dollar makes gold pricier for foreign buyers and tends to weigh on XAU/USD.",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeEhWeDRBVzNvNlpVZzFtcTN6Nl9wMW5sanA1TnZHU09Jb29GX1Y4M0s1aFVJWXRiUE1ZaUV2RndPRG4zMkh6RVVPM0pYTV9UQlFxb0g0QnpUYUFTRnVFMEY5NVBZNE1VR0c1UTN2SjV1VjRxOWtQbF9FbHlEVjBHWTJwSkU5UlVKZUVOVkh6UldGZGpRU00wQ2ljZWEzNUJ0RUE?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 13:02:17 GMT",
-      "source": "Crux Investor",
-      "isLive": true,
-      "coverage": 1
-    },
-    {
-      "title": "Gold (XAUUSD) & Silver Price Forecast: Dollar Firms Before US NFP, Can Gold Hold $3,653?",
-      "sentiment": "bear",
-      "kind": "driver",
-      "impact": 2,
-      "text": "A stronger dollar makes gold pricier for foreign buyers and tends to weigh on XAU/USD.",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVWtZM0JEMUNtdGVqTmJETkNkdGZBVm8yVG9oazZlYV9ockpKemx1QXYyNlloTm5zZmczd1IwTXpOVHJvaTV4Tm5pQlVzS0YzeGxKMDhCOWpNeEtGQVRYMDI0QjluS0FOSGRIcWtwVTRmTlRrZVdJVFE2Y3ducWVlMTNTbUcxbXNYQmpHWXR6V25LaWliRmJxcV9OU093RERDcTltYVdYRDdjYjhJNFhscjZqMGh1dzQzejc5OUVXa1pqUzk4ckFqaU93?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 06:04:02 GMT",
-      "source": "FXEmpire",
-      "isLive": true,
-      "coverage": 1
-    },
-    {
-      "title": "Gold Plunges More Than 2%, Ounce Falls Below $3,700 as Dollar Surges",
-      "sentiment": "bear",
-      "kind": "driver",
-      "impact": 2,
-      "text": "A stronger dollar makes gold pricier for foreign buyers and tends to weigh on XAU/USD.",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55eFpud0ctZXVxR2J6NnY1M041QjhfNzd6cUtsb1pxSTBvdDdFQ3RmVUJheWRsdWxGeVpFLURkYlBlckV1SDdiZVVFLV9qdldMWmdZTWZWVTJEaHJydG9xcG9jLTdnY1g4bnl6NVViOFZET1lCanc?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 13:35:00 GMT",
-      "source": "BigGo Finance",
-      "isLive": true,
-      "coverage": 1
-    },
-    {
-      "title": "Soma Gold’s All-in Costs Overtake Its Realized Gold Price as Milled Grades Drop 31%",
-      "sentiment": "bear",
-      "kind": "price",
-      "impact": 1,
-      "text": "Gold's price is falling. This describes the outcome rather than a cause, so it is not counted in the bias score.",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc0hneHdlcVNRU0VWa1RZTE1CM3kwMUxNSHJ6TjhHSWEteDRSUUt2WjRnWi1NVGVHZGpsZk50NUEtY3Eyci03Ry1kX003X0QzaXpmNldNemRqcUFRRjBRbHpVV2lOUFBOc0hMMVpuRFI3VS1fbHpBdzJLengwXzlwYm9LSExkNFNnU0xlWHo5MjZ0b1FXWVcyWUhlU1VVMkpWWEg5UC1yeVlrdnBoSENZNnVmdGI?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 16:24:45 GMT",
-      "source": "Finance Colombia",
-      "isLive": true,
-      "coverage": 1
-    },
-    {
-      "title": "Gold and Silver Jump on US Jobs Shock, Volatility Hits Stocks",
+      "title": "Gold Futures Rebound as Nvidia News Lifts Markets",
       "sentiment": "bull",
       "kind": "price",
       "impact": 1,
       "text": "Gold's price is rising. This describes the outcome rather than a cause, so it is not counted in the bias score.",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZFZpamY0Y1VZRG5XcDFMT055MDd5WE9qTlZsbFVIaWNOT0hqemRrYmQ4ZnJONnpqTGd4b2JrTDR3ZElNdU9XVXFxYXR6UWdubUlBVUk3ZVVXekNkZGRZZ2Qtb1NEakpDSnBDWVdFcGYyZEFhbHllaGtRV2R4c3BNNEoyY0VoN0FMQmJfWGx3a2s2bE5Jdklv?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 15:57:25 GMT",
-      "source": "BullionVault",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ1lDUDJKYnppMTFtNDdCYUoyWkVjdTBJYWpOaWY3OHFRUTMxT0VSUTR0UWN4SEFQVVZJUlhqNjU4OFlDeXdHZkh4ZUFFSTNzWXhEcWpRQ0h0eVk3Q1ZmU2I5OURqdnhEc1hlQmRDcGVVLXZ5YW8yTWQ4dWYwRHE4V0dLTGZhd0p2S3A1V0l6MUs4M3RXaFh0TlJDZUdQYkdPRWNoclFEMl9sY2JTQzNZcDJn?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 14:14:49 GMT",
+      "source": "WSJ",
+      "isLive": true,
+      "coverage": 1
+    },
+    {
+      "title": "Gold futures rally for 3rd session as November payrolls fall.",
+      "sentiment": "bull",
+      "kind": "price",
+      "impact": 1,
+      "text": "Gold's price is rising. This describes the outcome rather than a cause, so it is not counted in the bias score.",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOGw1MjBsdERsMUlXcjVWMDBjd25qV2tQakc1MlM4V0JZZi0tXy1WZmNQbFdVUzBXSF9na2s1aVhsNWJBRFNJMjJwb2JQTU5HdG44TXprWnptTkRreXJLS0Y0ZTBjRTZqWFloM3lBVDI2MDZLM1RwdGVDNGxjdGtJRExiczJPZXZSdmhqZU9kdUFBOTdERE1wNTQxb2REU2l0ejFpQW5qT0ZFdno5RTJtQw?oc=5",
+      "pubDate": "Sat, 05 Dec 2026 03:47:58 GMT",
+      "source": "CME Group",
       "isLive": true,
       "coverage": 1
     }
