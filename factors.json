@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-05T16:55:16.371Z",
+  "generatedAt": "2026-12-06T01:33:15.158Z",
   "bias": {
-    "score": -10,
+    "score": -4,
     "label": "Mixed / Neutral",
     "bullWeight": 13,
-    "bearWeight": 16,
-    "driversCounted": 9
+    "bearWeight": 14,
+    "driversCounted": 8
   },
   "market": {
     "gold": {
       "price": 3795.149902,
-      "asOf": "2026-12-05T16:55:15.852Z"
+      "asOf": "2026-12-06T01:33:14.667Z"
     },
     "realYield10": {
       "value": 2.95,
@@ -109,26 +109,14 @@
   ],
   "live": [
     {
-      "title": "Gold Rebounds as Weak Jobs Report Complicates Fed Outlook",
+      "title": "Central banks buy 40 tonnes of gold in October, 7th consecutive month",
       "sentiment": "bull",
       "kind": "driver",
       "impact": 2,
-      "text": "Weak labour data raises the odds of Fed rate cuts, which tends to support gold.",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRElUY3RZNU83ZklGb0dqTV9CNHNWN2JkZG9QajJhSkhjc0FYemwwaWVuYktTQ1B2UFFsbjl1WlRtTnBqTGRVeWw3SUFoX2JjcTQ1RUpkaXNQNmtWWkRIX3NuZUxWaW12aEE5SkJFVHFFQUhQaUJjY3ZVQUlrSndQS0t5R1loTWFieGRpUHp3eUlTVmgxTDJwNU1ITy0wakp2b2c?oc=5",
-      "pubDate": "Fri, 04 Dec 2026 22:13:18 GMT",
-      "source": "Yahoo Finance",
-      "isLive": true,
-      "coverage": 1
-    },
-    {
-      "title": "NY Gold Futures Rise for Third Straight Session as Weak U.S. Employment Report Curbs Rate-Hike Expectations",
-      "sentiment": "bear",
-      "kind": "driver",
-      "impact": 2,
-      "text": "Rising rate-hike expectations raise the opportunity cost of holding non-yielding gold and support the dollar — bearish.",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GdlJud2JfdjIydzEtMldTc3VsbG1WRUdPQks0b25DdFR3elQ3cTZhbnBJY2R0U2g5TUhLQVF1RkNRVVc4RmVWU0x2Q0ZRdnRFTDFVcHB4RVJCWU1pdmdfRmNiU1NMTnNybC0zb3M2LVZUYmN1clE?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 01:55:00 GMT",
-      "source": "BigGo Finance",
+      "text": "Central-bank accumulation reinforces structural demand for gold.",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdzVtNGRtaTNicVJ5ZkMzaHkxb1RkSjgtYVJOUWRzTzR1WElERFJndWs5aEd1eGI1V2p4VGNObFNoLUlOeTZSSlF4RUx4c21xWDNIYkRvYmVHaGE4cTc3T2R3eVNLTmRfdGtCbG84LU5jelJkM0ZTU21PM2xpb2hKMWlxbnhPRjNiZk03bG40NHliZ2dzdVp3Y3JoMi0?oc=5",
+      "pubDate": "Sun, 06 Dec 2026 00:06:56 GMT",
+      "source": "Crypto Briefing",
       "isLive": true,
       "coverage": 1
     },
@@ -145,14 +133,14 @@
       "coverage": 1
     },
     {
-      "title": "GOLD: A Safe Haven Amid Economic Uncertainty for OANDA:XAUUSD by Paradise_Noir",
+      "title": "Gold Rebounds as Weak Jobs Report Complicates Fed Outlook",
       "sentiment": "bull",
       "kind": "driver",
       "impact": 2,
-      "text": "Points to safe-haven demand as investors seek protection from risk.",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTGNnamJlcGJhal9waFNjZW1VeTdNOGNXWDdqYkR3bVpTek0tLWpRTGRFMWgySUhEWklpWThRZjByRENYT0o4ZVg4QmliR21HOXF6YjVSUzdOMDlqd0pTeW1KZEh3eUZwN2dMZGNWUWNFR3ZNaV9hNjUyV3FCekFVUVB3MjBLUzdjd3ljTkxmeFJYUktFejJ1UFVB?oc=5",
-      "pubDate": "Sat, 05 Dec 2026 02:30:37 GMT",
-      "source": "TradingView",
+      "text": "Weak labour data raises the odds of Fed rate cuts, which tends to support gold.",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRElUY3RZNU83ZklGb0dqTV9CNHNWN2JkZG9QajJhSkhjc0FYemwwaWVuYktTQ1B2UFFsbjl1WlRtTnBqTGRVeWw3SUFoX2JjcTQ1RUpkaXNQNmtWWkRIX3NuZUxWaW12aEE5SkJFVHFFQUhQaUJjY3ZVQUlrSndQS0t5R1loTWFieGRpUHp3eUlTVmgxTDJwNU1ITy0wakp2b2c?oc=5",
+      "pubDate": "Fri, 04 Dec 2026 22:13:18 GMT",
+      "source": "Yahoo Finance",
       "isLive": true,
       "coverage": 1
     },
