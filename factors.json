@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-07T21:34:46.295Z",
+  "generatedAt": "2026-12-08T10:27:49.657Z",
   "bias": {
-    "score": -48,
+    "score": -28,
     "label": "Bearish",
-    "bullWeight": 7,
-    "bearWeight": 20,
-    "driversCounted": 8
+    "bullWeight": 9,
+    "bearWeight": 16,
+    "driversCounted": 7
   },
   "market": {
     "gold": {
-      "price": 3778.360107,
-      "asOf": "2026-12-07T21:34:45.718Z"
+      "price": 3784.370117,
+      "asOf": "2026-12-08T10:27:49.171Z"
     },
     "realYield10": {
       "value": 2.9,
@@ -109,50 +109,38 @@
   ],
   "live": [
     {
-      "title": "Gold Prices Pull Back as US Dollar Strengthens",
-      "sentiment": "bear",
+      "title": "Gold Slips From Its Highest Price Since November 18 Even as the Dollar Weakens",
+      "sentiment": "bull",
       "kind": "driver",
       "impact": 2,
-      "text": "A stronger dollar makes gold pricier for foreign buyers and tends to weigh on XAU/USD.",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPb3NHN0dBcThoMXNfdDJINXNYb2REanN0eWtzRUY2NWtvUmctaGVnOHpNRFBZZEtISnl2YUVSSmN5ajJHd2h5LWNFQzRRVnpyMGppdVlPOEhFSzV4WlE5aXppeC1iQ1lyRF9Fd0hHZ2R4QlFGeVRVY214aEpTRExPWWJtbUsxSXM?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 16:04:59 GMT",
-      "source": "Caspian Post",
+      "text": "A softer dollar makes gold cheaper for foreign buyers and tends to lift XAU/USD.",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUlRuUlU2amxUSVh3dVRmLUJjbXRDUUhfNk1nWHJEZnZSVmZvampWUHh1Yk5FOE1jWEowNUZkYkFGR1BQLWhMM19xbHRmc1hsX0NNNEd2THlzdlppSWh6Um01Nm92YjJRMi1vX2ZlQ0JsM2VLTXM0Z1VzSlFMSzR1dmpudnI1b2lEYmtDaGRnVlJmY3ZTQVFEQ1d0OGdzSERtZWVKRFdPZk0?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 10:02:53 GMT",
+      "source": "PrimeXBT",
       "isLive": true,
       "coverage": 1
     },
     {
-      "title": "Gold drops 1% as investors anticipate Fed rate hike, assess 2027 outlook",
+      "title": "Gold Trading Alert: Gold Prices Surge Then Retreat! As the Countdown to Fed Rate Hikes Coincides with a Central Bank Gold-Buying Spree, Institutions Still Target $5,000",
       "sentiment": "bear",
       "kind": "driver",
       "impact": 2,
       "text": "Rate hikes raise the opportunity cost of holding non-yielding gold.",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQk5qamRING5TcDJETTRsMmlDbE80WXBVaGtiWEZxbG5qeHNSWHJ2eFNFRERFdHhDVEtiTng0VXUtVXhzZWJoQ1FuRERWeVh1cXM0dmlsYmJEaDVCaUtERklFQnIzSGE0T2FqTjBJZ2lzYVBJSnJPUEZlWGQ5U0gxYmd6N0RxUm5nUXd0NGhyNGpRVDJYLUxBS0MzRG5xLVU?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 18:05:50 GMT",
-      "source": "Crypto Briefing",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNR3lxdnFnV2lCaDhRR2h0Y0IyZmRiM0xiTnp4MEp6QXhUR0laVW1xWlhCaTBYWVFLWWNYT29wbWtPT2o1dWpQZVRlV1BmR0M5blZfazROTGhlN0FIX1RNTHNCQmxKYTZiRWlJX08tbmNzN0daYWstdFp1dV8yMjBMUk90b01jcWFVMWFLUUFzTVZ3cGJLVUhzQnpoQ0FNMFB2RlE?oc=5",
+      "pubDate": "Mon, 07 Dec 2026 23:48:39 GMT",
+      "source": "Moomoo",
       "isLive": true,
       "coverage": 1
     },
     {
-      "title": "Gold Prices Retreat After 3 Days Of Gains On Fed Rate Hike Fears: Peter Schiff Says ‘Buy’ Before Prices Climb Higher",
-      "sentiment": "bear",
-      "kind": "driver",
-      "impact": 2,
-      "text": "Rising rate-hike expectations raise the opportunity cost of holding non-yielding gold and support the dollar — bearish.",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQenZxbWQzYWwzYUtEQ3ZRNk9PTEI4WVo3N1d1dUNvY28tOTRqeWUtREFvZWdMZ1ViXzl2WmJVQXB5OVAwd0ltWWVjdXdwdzNJZjNaMnZXb29yT2gzQ1RGc2JVUmxZTGh1OTNzYmRablN4LURJZHdQd2tkeUQ1dlE1RW53UklLVUlqakJsTTZhOUZjS1ZIMkYzQy1XcFE?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 06:49:00 GMT",
-      "source": "Yahoo Finance",
-      "isLive": true,
-      "coverage": 2
-    },
-    {
-      "title": "Gold retreats from over two-week high, Fed rate decision in focus",
-      "sentiment": "bear",
+      "title": "Gold Price Jumps $398 in 12 Days. Could AI Encryption Fears Push It to $5,000 Next Quarter?",
+      "sentiment": "bull",
       "kind": "price",
       "impact": 1,
-      "text": "Gold's price is falling. This describes the outcome rather than a cause, so it is not counted in the bias score.",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1g3SFRnd1hrTlpLT2NSb3dPdFVnTlRyc2FVdGx5dUc5Y1N2MTRLWk5iZDVnYlJQeXAzZm83UlhMbzdPX3k4ZUpfWmRGTmhrTVh1aWhrbDdwamtRelUtS29mSlBmU1Q2dFc4eG9yZ0RUVWtfalhUREY0cDVUM2Qyd3NkQklkNERmb1VXNk45TVZJdUtRZDFDWlhzTDJoSXRJ?oc=5",
-      "pubDate": "Mon, 07 Dec 2026 19:12:22 GMT",
-      "source": "Reuters",
+      "text": "Gold's price is rising. This describes the outcome rather than a cause, so it is not counted in the bias score.",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZ084WGFnYzcweHZGYkNHY3N0MUJERFR1M2FYeWhPeU1KY0cxRWE2dXJEUDBaNWxNOU1LbEE0M1FJREMwWUczdUZxR09BN1FxSHF3NThDUXZKdXVqRUozRm90c3EzMEN6OWM3NGRFQ1A3REN6Q1hnNTdyOWtOdjE5RHlVaGVWUmtnQ3RITUk4OUxldnUzY3VnNXlEX3pSM21nNmMxMEE3bTVzczIwZUxYNmFiS1B3d2JCRmVOdUJubTZMTFVfWHpPbjB0ekoyQVg4R1k4?oc=5",
+      "pubDate": "Tue, 08 Dec 2026 05:57:00 GMT",
+      "source": "FXEmpire",
       "isLive": true,
       "coverage": 1
     },
