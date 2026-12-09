@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-08T23:20:53.814Z",
+  "generatedAt": "2026-12-09T10:34:31.474Z",
   "bias": {
     "score": -44,
     "label": "Bearish",
@@ -10,8 +10,8 @@
   },
   "market": {
     "gold": {
-      "price": 3754.379883,
-      "asOf": "2026-12-08T23:20:53.350Z"
+      "price": 3775.570068,
+      "asOf": "2026-12-09T10:34:30.992Z"
     },
     "realYield10": {
       "value": 2.89,
@@ -109,6 +109,18 @@
   ],
   "live": [
     {
+      "title": "Gold (XAUUSD) & Silver Price Forecast: Gold Holds $3,738 After $1.6bn ETF Outflow",
+      "sentiment": "bear",
+      "kind": "driver",
+      "impact": 2,
+      "text": "ETF outflows show investors reducing gold exposure.",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeUZGZ2o4SXBYUC1ZY3NlV0REdUdFTFlXaEhkcEVTZkh1MlBpMDhTYkRHb2s3RkhPemZJbWhJaG1IMEpOeGhpcVRKbnVyM25ya3lDcW9kVzFndndEdzhzVU93b09MWERNTlRnNUU3N0gyeFEzSFhGc2E2VmpNSU9hdWFFS0p1NUFHNTFUZjFiNmY0VGxUd1p4OVUwd0owM3ZrZlVGbVV6Q2d6SmF5MEo3TTdmVUwzY3I5WnZ5bXROcDl2QQ?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 07:20:46 GMT",
+      "source": "FXEmpire",
+      "isLive": true,
+      "coverage": 1
+    },
+    {
       "title": "Gold Price Prediction: Could Another Fed Rate Hike Send Gold Below $3,600?",
       "sentiment": "bear",
       "kind": "driver",
@@ -121,14 +133,14 @@
       "coverage": 1
     },
     {
-      "title": "Gold Steadies as Focus Turns to Federal Reserve’s Rate-Hike Path",
-      "sentiment": "bear",
-      "kind": "driver",
-      "impact": 2,
-      "text": "Rate hikes raise the opportunity cost of holding non-yielding gold.",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdjBpQWk2QUphMUdqWTRIQVNUSExIRXQ1VXJFSy1fMXRIeTZsODZDMjA2V001b1ctdzk2U3FWYXE4X3phV3pjcXoyTExHUjQ5SE1XWmFQWExRMXhJak5QWnpvOV9WYlR4UkF6bF9Tc253cjUzbXhXRlhFRE9weV9EOWZScDUxQ2JqRWdjRlJsdlpTWkxlU1BIUHdwMjhLYnFsM3VnSHVOOHptZ0JKZERyaGlvYXZPZw?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 17:00:41 GMT",
-      "source": "Bloomberg.com",
+      "title": "Gold prices rise as investors await Fed decision, assess rate outlook By Investing.com",
+      "sentiment": "bull",
+      "kind": "price",
+      "impact": 1,
+      "text": "Gold's price is rising. This describes the outcome rather than a cause, so it is not counted in the bias score.",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ3h6QXZQN21mMTF0VDdKYS1VNFpVNmd4bjBaVFUxb0FSOUdMem5GcG1uTG85QjFhTzM2Y29NRmZfNlFjb281c3QyVlZlZHJBaDZLTDdOczJac1ZvbzFucmVGelFnenhpQ0JxUUI5c0s2MTE1YWRUQ3ZldHlPc2J0bV9YVnNuMmxXVmxHRS02eEQ2a1hzcEhUVU9Ic1kySHQ3bG52SHE0LTN4N0h3TlVkSEkxekVDc2o3cFBWZTUwVEc0clpaNFBkbQ?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 05:18:07 GMT",
+      "source": "Investing.com",
       "isLive": true,
       "coverage": 1
     },
@@ -143,18 +155,6 @@
       "source": "Beinsure",
       "isLive": true,
       "coverage": 1
-    },
-    {
-      "title": "Gold price slips below $3,800 as Fed's 2027 rate path looms",
-      "sentiment": "bear",
-      "kind": "price",
-      "impact": 1,
-      "text": "Gold's price is falling. This describes the outcome rather than a cause, so it is not counted in the bias score.",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTWdVWTl4RmxJSnowZXZTRkZONE4zSlVCTEhXZWdKMjE2YkRWRzBqYmVOVHRMQVdvdzI3TEs1Q2JBY0NIa0h0UDFTM1FUOXFfcE51ZkNCVjJHLUVRMjlrQm9sYS1odHlEdXpORGUyTVlFSDQ4WHYzTGxjMHpsTEFNckZ6ZXNtMS12N2llRXRJcllIZjkwLVEwMTR3bjVSemNVQ1E?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 18:12:58 GMT",
-      "source": "FXStreet",
-      "isLive": true,
-      "coverage": 2
     }
   ],
   "errors": []
