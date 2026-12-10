@@ -1,41 +1,41 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-09T10:34:31.474Z",
+  "generatedAt": "2026-12-10T02:41:49.140Z",
   "bias": {
-    "score": -44,
+    "score": -41,
     "label": "Bearish",
-    "bullWeight": 7,
-    "bearWeight": 18,
-    "driversCounted": 7
+    "bullWeight": 11,
+    "bearWeight": 26,
+    "driversCounted": 13
   },
   "market": {
     "gold": {
-      "price": 3775.570068,
-      "asOf": "2026-12-09T10:34:30.992Z"
+      "price": 3772.610107,
+      "asOf": "2026-12-10T02:41:48.670Z"
     },
     "realYield10": {
-      "value": 2.89,
-      "asOf": "2026-12-07",
-      "prior": 2.66,
-      "priorDate": "2026-11-09",
-      "change": 0.22999999999999998,
-      "changePct": 8.646616541353383
+      "value": 2.88,
+      "asOf": "2026-12-08",
+      "prior": 2.78,
+      "priorDate": "2026-11-10",
+      "change": 0.10000000000000009,
+      "changePct": 3.5971223021582768
     },
     "y10": {
       "value": 5.01,
-      "asOf": "2026-12-07",
-      "prior": 4.88,
-      "priorDate": "2026-11-09",
-      "change": 0.1299999999999999,
-      "changePct": 2.663934426229506
+      "asOf": "2026-12-08",
+      "prior": 4.98,
+      "priorDate": "2026-11-10",
+      "change": 0.02999999999999936,
+      "changePct": 0.6024096385542039
     },
     "y2": {
-      "value": 4.79,
-      "asOf": "2026-12-07",
-      "prior": 4.56,
-      "priorDate": "2026-11-09",
-      "change": 0.23000000000000043,
-      "changePct": 5.043859649122817
+      "value": 4.83,
+      "asOf": "2026-12-08",
+      "prior": 4.73,
+      "priorDate": "2026-11-10",
+      "change": 0.09999999999999964,
+      "changePct": 2.1141649048625717
     },
     "dollar": {
       "value": 124.5892,
@@ -48,7 +48,7 @@
     "fedTarget": {
       "low": 3.75,
       "high": 4,
-      "asOf": "2026-12-08"
+      "asOf": "2026-12-09"
     }
   },
   "evergreen": [
@@ -58,8 +58,8 @@
       "sentiment": "bear",
       "impact": 5,
       "dataDriven": true,
-      "asOf": "2026-12-07",
-      "text": "The 2-year Treasury yield (4.79%) is 90bp above the effective fed funds rate (3.89%): above the policy rate, meaning markets are pricing higher-for-longer or further hikes — bearish. Target range: 3.75%–4.00%."
+      "asOf": "2026-12-08",
+      "text": "The 2-year Treasury yield (4.83%) is 94bp above the effective fed funds rate (3.89%): above the policy rate, meaning markets are pricing higher-for-longer or further hikes — bearish. Target range: 3.75%–4.00%."
     },
     {
       "key": "real_yields",
@@ -67,8 +67,8 @@
       "sentiment": "bear",
       "impact": 5,
       "dataDriven": true,
-      "asOf": "2026-12-07",
-      "text": "10Y real yield is 2.89%, up 23bp over 4 weeks (as of 2026-12-07): rising real yields raise the opportunity cost of holding non-yielding gold — bearish. Real yields are the most direct macro driver of gold."
+      "asOf": "2026-12-08",
+      "text": "10Y real yield is 2.88%, up 10bp over 4 weeks (as of 2026-12-08): rising real yields raise the opportunity cost of holding non-yielding gold — bearish. Real yields are the most direct macro driver of gold."
     },
     {
       "key": "dollar",
@@ -109,50 +109,122 @@
   ],
   "live": [
     {
-      "title": "Gold (XAUUSD) & Silver Price Forecast: Gold Holds $3,738 After $1.6bn ETF Outflow",
-      "sentiment": "bear",
+      "title": "Gold Price Forecast: Gold Rebounds as Treasury Yields Ease",
+      "sentiment": "bull",
       "kind": "driver",
       "impact": 2,
-      "text": "ETF outflows show investors reducing gold exposure.",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeUZGZ2o4SXBYUC1ZY3NlV0REdUdFTFlXaEhkcEVTZkh1MlBpMDhTYkRHb2s3RkhPemZJbWhJaG1IMEpOeGhpcVRKbnVyM25ya3lDcW9kVzFndndEdzhzVU93b09MWERNTlRnNUU3N0gyeFEzSFhGc2E2VmpNSU9hdWFFS0p1NUFHNTFUZjFiNmY0VGxUd1p4OVUwd0owM3ZrZlVGbVV6Q2d6SmF5MEo3TTdmVUwzY3I5WnZ5bXROcDl2QQ?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 07:20:46 GMT",
+      "text": "Falling Treasury yields lower the opportunity cost of holding gold versus bonds.",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUVdjb1RpWF9uREEya0hOVUx6VHhfRnJxWVlxMEpERjhIY25yQU9YbDdabEhESGtZVUZ2NGJVWWtnRDVadENvMHo1X1RDRGJyN0hmUjRBbi1zNERXZjFuY3Fud3ZRUDltMHAyODNVWjJpTTlkWloyZ0QtSjk5NmNIN1hRS0d0YkZHVmt5Y19TVWpwSHRCUGVLel9HYlh2dUttOWdtV21lNDZuenFH?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 00:06:00 GMT",
       "source": "FXEmpire",
       "isLive": true,
       "coverage": 1
     },
     {
-      "title": "Gold Price Prediction: Could Another Fed Rate Hike Send Gold Below $3,600?",
-      "sentiment": "bear",
+      "title": "Gold hits three-week high as Fed Chairman Warsh's dovish remarks weigh on yields",
+      "sentiment": "bull",
       "kind": "driver",
       "impact": 2,
-      "text": "Rate hikes raise the opportunity cost of holding non-yielding gold.",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVDNRZEtPWGFKbGR3SFY4d3FaMkJNcmtJTGxTTzBfMm5VNWlIcjZWY21rb3d1SmVjQlRXZFUzYnlHWThhYWJ0cHJzRWV5aTRzdkEtMTRXMWJaVTItWG9EN0YxckQwdjhDV2F0UGtSYUR1OU5GYkEzNlVDQ01tZERHeDEyYl8yYTFCRDd4ejBZckhJay12MmM1ZVBfMFFweTZQ?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 21:08:04 GMT",
-      "source": "Coinpaper",
+      "text": "A dovish stance points to easier policy ahead, typically supportive for gold.",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZnZV9vOHJ6R3l6NXlzZXIwU0dXd2xxRlJWb3MtUDcxWXp6Z1RXck9mUS1kZmJFbXlxcTQ1WDBCR2g4MWVLTEhLajd6aTlOLWd2dk5kZnd6dVdtZ0pDNkhpNk1IcE9pN1NHZ3JzdXJIZFotTnU2Sjk4c0NweTBRa1RkQzFiLXZrbkRoWkowSGs?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 21:29:47 GMT",
+      "source": "Reuters",
       "isLive": true,
       "coverage": 1
     },
     {
-      "title": "Gold prices rise as investors await Fed decision, assess rate outlook By Investing.com",
-      "sentiment": "bull",
-      "kind": "price",
-      "impact": 1,
-      "text": "Gold's price is rising. This describes the outcome rather than a cause, so it is not counted in the bias score.",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ3h6QXZQN21mMTF0VDdKYS1VNFpVNmd4bjBaVFUxb0FSOUdMem5GcG1uTG85QjFhTzM2Y29NRmZfNlFjb281c3QyVlZlZHJBaDZLTDdOczJac1ZvbzFucmVGelFnenhpQ0JxUUI5c0s2MTE1YWRUQ3ZldHlPc2J0bV9YVnNuMmxXVmxHRS02eEQ2a1hzcEhUVU9Ic1kySHQ3bG52SHE0LTN4N0h3TlVkSEkxekVDc2o3cFBWZTUwVEc0clpaNFBkbQ?oc=5",
-      "pubDate": "Wed, 09 Dec 2026 05:18:07 GMT",
+      "title": "Gold jumps nearly 2%, silver surges over 4% after Fed rate hike - Kitco PM Report",
+      "sentiment": "bear",
+      "kind": "driver",
+      "impact": 2,
+      "text": "Rate hikes raise the opportunity cost of holding non-yielding gold.",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZnQzRGlwM1dndjBpb2lzWXJzMVRaWVNkVl80dlBtQmtIelNxYWh2N1lRRS1jVHVqUDVfSVV6RnpkNTBnMjUxMWNXaHowMVBHbnMyT3RoWHJ4ZEJXTUttOUhuZk9ISjRCYTZoMjJwRFgzcE5mUGNnOTZnUEdxRXFDV0w2ZldjQUhwVEFUQWh1ZHJUdkVVY0lWX3JIRkdMekhtdUpKbDU4MmZ3alFnOTB2WDdMM0Vfdw?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 22:11:57 GMT",
+      "source": "Kitco",
+      "isLive": true,
+      "coverage": 1
+    },
+    {
+      "title": "Gold price slips as Fed signals more rate hikes ahead in 2027",
+      "sentiment": "bear",
+      "kind": "driver",
+      "impact": 2,
+      "text": "Rate hikes raise the opportunity cost of holding non-yielding gold.",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVE15SHlMSXI4N3ZZbWdUOU5QcGsteWViMm5tc0UwWWQ2U3d3eFVwUkJIVmZVUFlzcFA2U1AzLWY1SjFLbFRTZ3R6LTV3R2xjSmFEX3I3bHBXZ3d4V2xYLVVNN1pIZm9VNmxvQ09YVzFqdm9UNHhEeHJ1WkY5cU1OYlJBbS1FOHE3b3NKWHowSnlUR00?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 20:14:04 GMT",
+      "source": "Mining.com",
+      "isLive": true,
+      "coverage": 1
+    },
+    {
+      "title": "Fed Dashes Hopes Of Gold Rally After Signaling More Interest Rate Hikes",
+      "sentiment": "bear",
+      "kind": "driver",
+      "impact": 2,
+      "text": "Rate hikes raise the opportunity cost of holding non-yielding gold.",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObGNSU0p5b0ZybmE2bkYzdkV0VnRJeEx3bnFJQTdpcEs2R0RZSGlvVVNncEljNDh0Y2NrNHRLalR0OVhEQTFYTjE2SVpBMVFCWWNFYVQxQmVOeUdSNDdRX3Zpb21XRTRhYW1IR2Z1cm5Cc2tPSE91SElfY2tYSWJzTVFTMTluMktfZGx4RnFoTkdpR21WOVBTTGozWUxReXdQaTN2dm9QZTNfRVhXWWhZRUZOY0JWQ3MtSWM4emRYb05iZw?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 20:06:00 GMT",
+      "source": "Forbes",
+      "isLive": true,
+      "coverage": 1
+    },
+    {
+      "title": "Gold prices mixed as Fed signals further rate hikes, investors await CPI data By Investing.com",
+      "sentiment": "bear",
+      "kind": "driver",
+      "impact": 2,
+      "text": "Rate hikes raise the opportunity cost of holding non-yielding gold.",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUEd0UXQyZjl2bHF2eURoYTE4cGVXbEFNYnZMNHRCVEpMSU1PTTJfaGJwR3FzM2lVTnEzR1NyYk5aREFxT1VOQ2lrd2RaZ1pRbW4yN1hLOEExRkdNM1pvZHRqQUZXZ09LcmFDN0NncUtoUldDUGJVOHV1Nnc1Q1RVcnBJVW5JSUtGVGllY1UwTEJoQ2duYl8wR0RQVHJRZFFiMGx5UVE1aHhnV29wSTBZUXlIY09qUzhZWmFUekVCWV9TWWRET3BVUDBZb29mZw?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 01:33:49 GMT",
       "source": "Investing.com",
       "isLive": true,
       "coverage": 1
     },
     {
-      "title": "Gold price (XAU) forecast 2027: Bullion slips ahead of Fed rate decision",
+      "title": "Gold Trading Alert: Gold prices came under pressure following the Fed’s hawkish rate hike, but Walsh’s comments enabled bulls to push prices to a three-week high. Is the $4,000 mark truly approaching?",
       "sentiment": "bear",
+      "kind": "driver",
+      "impact": 2,
+      "text": "A hawkish stance points to tighter-for-longer policy, typically a headwind for gold. Rate hikes raise the opportunity cost of holding non-yielding gold.",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUjVlTjFNVFhseVozelo0Nmt4Z3RuaVV1eTlmSVVqSWloV2JBQzkta1ZDNVU0TWFxcmFjSm5LckI2aDdjNi1kY004YzBKbjgzS2RRaDVWcXM1OTBHWG5uUVJ5NGJ2dExOd2Z0b1VlWXZZU1EtVTY1b0xRcmpVYmowSklMam5CV1dlZjRubVYyWUlNVWVuSXpvd2Y5T0xjSkp2M3RoWjJKV2EzalBI?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 23:56:17 GMT",
+      "source": "Moomoo",
+      "isLive": true,
+      "coverage": 1
+    },
+    {
+      "title": "Golds Holds Gain as Traders Assess Fed Signals on Rate Hikes",
+      "sentiment": "bear",
+      "kind": "driver",
+      "impact": 2,
+      "text": "Rate hikes raise the opportunity cost of holding non-yielding gold.",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWXdONVdHb1JiaFhoc2FORllYVGFmRmpaVTd6YXBqbkVHY19wY3hNQ3NQWS1nb3R0VERkN29TNkJMa0dJcXVUV0lWYXpHMEFfLXdxTlJhWFIyamlldjNVSmFLenhhODJRNkp5OExJREh6QTN4cEVRUHVTVHZ1TVRHb0QwTXc1R3k5c3plSFhYSVdWcmhNaUhTS0daczhKRjdkckZuVVduanRWZDZ0ZVQ3MA?oc=5",
+      "pubDate": "Thu, 10 Dec 2026 00:00:00 GMT",
+      "source": "Bloomberg.com",
+      "isLive": true,
+      "coverage": 1
+    },
+    {
+      "title": "Fed Could Trigger Gold Price Rally Even If Interest Rates Rise, Analysts Say",
+      "sentiment": "bull",
       "kind": "price",
       "impact": 1,
-      "text": "Gold's price is falling. This describes the outcome rather than a cause, so it is not counted in the bias score.",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9MNjNjS0g2bkNxczVudG9XcWxQMTJrV1h4clVqVkVRY09FUFpVdzRqLS01QkpDOEE4V0laOWl5ajM3WmwzSkpubUwwQm9pYzhkOHN0OExDNXpPSmRNYmVQeWVaRG5OWmZqLW9aLXh6TDA3dDI2YXk1Qg?oc=5",
-      "pubDate": "Tue, 08 Dec 2026 22:53:12 GMT",
-      "source": "Beinsure",
+      "text": "Gold's price is rising. This describes the outcome rather than a cause, so it is not counted in the bias score.",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRGFWSEFwd3hRdHZtaEFhVjVHQWVnTkkyZnB0U2kyMm5FZHQ4Yk1kenVxai1SVmxOQXlObDJOME5lMHVTYmszeldJZC1mMnJ2LTI5a0dmY0gzRkxhYW5XdnVMcG9JMk9oMkVjRHJvcUpJNXM0Yml1ekE1YWdtTUp0UWlxZEtJTlNBZG0yTUJHN05MaTI4MUNrMTd4SXdIbnJRTnlpOUtDTnN3QQ?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 15:40:02 GMT",
+      "source": "Forbes",
+      "isLive": true,
+      "coverage": 1
+    },
+    {
+      "title": "Gold rebounds toward $3,800, silver jumps over 1% before Fed rate announcement - Kitco AM Report",
+      "sentiment": "bull",
+      "kind": "price",
+      "impact": 1,
+      "text": "Gold's price is rising. This describes the outcome rather than a cause, so it is not counted in the bias score.",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3Z3VWl4Z2c2dkI1SExSX2hzMkx5ZFFwMVNWVEtIZTlfckxVRDJoeFoxNXNxRHZxVG1FV2hmUDFwNFduMDlNeTNSdGIxYndVOU9iTjFERmF6NFUzQnByUGt0Y2h1ZWZmRFdEQ0ZmamtYaGNSZnIwY0dfNkF0MWVUMmxzOEh6clZhUVVQejhrMDhDVFVyS1didzZPWk9UWnB5bTZMdE42VHRSNDhYSm8tLVk3REg2dzhrbE5Z?oc=5",
+      "pubDate": "Wed, 09 Dec 2026 14:03:55 GMT",
+      "source": "Kitco",
       "isLive": true,
       "coverage": 1
     }
