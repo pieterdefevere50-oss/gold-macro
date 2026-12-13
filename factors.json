@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-12T23:51:52.785Z",
+  "generatedAt": "2026-12-13T12:37:17.052Z",
   "bias": {
-    "score": 0,
+    "score": 18,
     "label": "Mixed / Neutral",
     "bullWeight": 13,
-    "bearWeight": 13,
-    "driversCounted": 9
+    "bearWeight": 9,
+    "driversCounted": 7
   },
   "market": {
     "gold": {
       "price": 3731.419922,
-      "asOf": "2026-12-12T23:51:52.307Z"
+      "asOf": "2026-12-13T12:37:16.559Z"
     },
     "realYield10": {
       "value": 2.8,
@@ -115,7 +115,7 @@
       "impact": 2,
       "text": "Falling Treasury yields lower the opportunity cost of holding gold versus bonds.",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3J5LWhXT01JekxvZlpHNC02VkpuS1pTTXBJbXR4Q0JnbDJyaVhiMk00X3Q3UGt4R3BpVmVaY3h6a2JrWUNnTG1MeFNkdzJSV0hucFVhM3Fhd1dHaEUydHRTajlRRVBfX0lGcTJUNWdCUkUxSkRiMUQzc0M3U0pqZU03QVV0ZUo2WHZzNEt3MnBFZnlGc1dNT2dNbnRsSXJoT3ZjaWdZQnI?oc=5",
-      "pubDate": "Fri, 11 Dec 2026 19:12:03 GMT",
+      "pubDate": "Fri, 11 Dec 2026 14:21:48 GMT",
       "source": "Reuters",
       "isLive": true,
       "coverage": 1
@@ -133,30 +133,6 @@
       "coverage": 1
     },
     {
-      "title": "Forget the Safe Haven: Gold Producers Are Pitching Cash for 2027",
-      "sentiment": "bull",
-      "kind": "driver",
-      "impact": 2,
-      "text": "Points to safe-haven demand as investors seek protection from risk.",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQ0JqQzZISFM4VXdUS0s1UzJwRTVsZ0R5ZFM5bzM5Y21PTU9Gc0dwdzJSM09sclBUZjc1WTVFSTFSUHpGN2lCc1ZlTTFLTzdiTnZJVDBDMXNjbllpaXVsNEtIQ1RoYldzaDA4aTM0UFRmYnh2d3RRTU03Z3lRUmlDVjhrcFRiOWhhZVloSkxPNERjT0Z4SHVPRExJMDJzWVk?oc=5",
-      "pubDate": "Sat, 12 Dec 2026 10:21:05 GMT",
-      "source": "Crux Investor",
-      "isLive": true,
-      "coverage": 1
-    },
-    {
-      "title": "Gold and Silver Price Forecast: Dollar Surge Fuels Selloff After CPI",
-      "sentiment": "bear",
-      "kind": "driver",
-      "impact": 2,
-      "text": "A stronger dollar makes gold pricier for foreign buyers and tends to weigh on XAU/USD.",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV09ieUJpdUFHM3M0TEEzemhJdHpSZHBjMUxHVkRBa0RUX01YRFZMUWJyRmdKRjNEQ3VmZW5DNWFNbVFBdWVtWTI2WW01Um9yM3RHTnZoWVZ3YnFuYkVTUjloTGZqamx6Q05CbUJtbE50Zmo0eThaMkRCZGl1UG51ckc0X2d5SkE3TllEbzV4UmN1LXA1QzJlUUYtcUxXUGtuekd3MU1JOFJYSmdLUHlrQnNERVdFeXdhMGc?oc=5",
-      "pubDate": "Fri, 11 Dec 2026 07:42:40 GMT",
-      "source": "FXEmpire",
-      "isLive": true,
-      "coverage": 1
-    },
-    {
       "title": "Gold and silver rebound as crude oil, U.S. dollar and Treasury yields retreat – Kitco AM Report",
       "sentiment": "bull",
       "kind": "driver",
@@ -169,26 +145,26 @@
       "coverage": 1
     },
     {
-      "title": "Gold Price Forecast: I Remain Bearish as Dollar Strength Caps Gains",
-      "sentiment": "bear",
+      "title": "Forget the Safe Haven: Gold Producers Are Pitching Cash for 2027",
+      "sentiment": "bull",
       "kind": "driver",
       "impact": 2,
-      "text": "A stronger dollar makes gold pricier for foreign buyers and tends to weigh on XAU/USD.",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNczZrc3lIOUNXNmUxMUNoRkVyT3ZRMmNHSGRFdS02djZ4cGxadVZfRjdrLXQ4QTFCbnlWZU83ZVZfYngzV25aNkNXNTZfSEswN3JqdmVaSW5GMEhrazF1Smk2VXI2emlNRGhPdmVvZmZnb3ZVcHNScWR2am9UTmYwYUVLdG84X1ZFMmxBVjJFQkZCS0hmbElFeVRtLXVrRE1iOVU2cFp1NHZYLTZhRzk4OHhHVGkzbVZ2dFBj?oc=5",
-      "pubDate": "Fri, 11 Dec 2026 14:44:18 GMT",
-      "source": "FXEmpire",
+      "text": "Points to safe-haven demand as investors seek protection from risk.",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQ0JqQzZISFM4VXdUS0s1UzJwRTVsZ0R5ZFM5bzM5Y21PTU9Gc0dwdzJSM09sclBUZjc1WTVFSTFSUHpGN2lCc1ZlTTFLTzdiTnZJVDBDMXNjbllpaXVsNEtIQ1RoYldzaDA4aTM0UFRmYnh2d3RRTU03Z3lRUmlDVjhrcFRiOWhhZVloSkxPNERjT0Z4SHVPRExJMDJzWVk?oc=5",
+      "pubDate": "Sat, 12 Dec 2026 10:21:05 GMT",
+      "source": "Crux Investor",
       "isLive": true,
       "coverage": 1
     },
     {
-      "title": "Gold price today, Friday, December 11, 2026: Gold prices fall hard at open as rate increase makes presence felt across markets",
+      "title": "Gold prices fell sharply in 2026. Will they recover in 2027?",
       "sentiment": "bear",
       "kind": "price",
       "impact": 1,
       "text": "Gold's price is falling. This describes the outcome rather than a cause, so it is not counted in the bias score.",
-      "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPcEktanJ3ZDRHc2RVUmxaT0tENkZ4cVJOa1JOQ3VpaWp3dEp6VGdabjdhTDZSUFh2RlFGSGZobHp3czdCa013a09qSWZQYnQ0eV9yaTVpVE9CU3dWM285SzNXbk13SVRaTTRYYnVEb1U3Q1g2TEhqTHVVeWNlWWc0T0NraFNUd0VocVhIaENwNTZaREhsYWRMUm0yTWtOZEs1QUNKaEFXQ1ZhaGtvbDFxOTR2R0RyRktWeGNFRVNNZXA3enpnWEtwbzE1NS1uN0xGZXlEbFdFWjVDREVvU2xSUW93ZTVoYWpmTzZ2UEdRZXoyWDVTUk1CcmlBeVMydGRMTFpqZTVHWUhmUXlOajJEX3o0MkhqV0tZQmdfY0xoSkZ5UWFp?oc=5",
-      "pubDate": "Fri, 11 Dec 2026 12:24:26 GMT",
-      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUXRueS1WejduVU9Xcy0zWFRKaG9RNUZaSzBzRnUwMU5Cc195eVZQXzBzSEVCUGlpOHluMW9tSzAxM243UkNweEdjeDdWVnRpUnBLZW9MRWc5ZU5MbFRRb1ZhbTl6THJEd2ZSVnlQNjVNUHRmLWNNUnFWQ0dkTTYwSnpqSmxIU1YxVk1Fd2N6TGE5VVh5MmkyRXRIQllZbFVMUUVPVnQ0c1l5cUZxekUybTE4SzBjM0R1eXhpckRR?oc=5",
+      "pubDate": "Sun, 13 Dec 2026 06:16:56 GMT",
+      "source": "Euronews.com",
       "isLive": true,
       "coverage": 1
     },
