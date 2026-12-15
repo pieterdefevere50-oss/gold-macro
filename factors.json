@@ -1,54 +1,54 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-14T06:13:14.074Z",
+  "generatedAt": "2026-12-15T04:44:08.877Z",
   "bias": {
-    "score": -53,
+    "score": -37,
     "label": "Bearish",
-    "bullWeight": 7,
-    "bearWeight": 23,
-    "driversCounted": 11
+    "bullWeight": 12,
+    "bearWeight": 26,
+    "driversCounted": 13
   },
   "market": {
     "gold": {
-      "price": 3709.679932,
-      "asOf": "2026-12-14T06:13:13.594Z"
+      "price": 3697.820068,
+      "asOf": "2026-12-15T04:44:08.346Z"
     },
     "realYield10": {
-      "value": 2.8,
-      "asOf": "2026-12-10",
-      "prior": 2.86,
-      "priorDate": "2026-11-12",
-      "change": -0.06000000000000005,
-      "changePct": -2.0979020979020997
+      "value": 2.79,
+      "asOf": "2026-12-11",
+      "prior": 2.91,
+      "priorDate": "2026-11-13",
+      "change": -0.1200000000000001,
+      "changePct": -4.123711340206189
     },
     "y10": {
-      "value": 4.93,
-      "asOf": "2026-12-10",
-      "prior": 5.1,
-      "priorDate": "2026-11-12",
-      "change": -0.16999999999999993,
-      "changePct": -3.3333333333333317
+      "value": 4.88,
+      "asOf": "2026-12-11",
+      "prior": 5.15,
+      "priorDate": "2026-11-13",
+      "change": -0.27000000000000046,
+      "changePct": -5.24271844660195
     },
     "y2": {
-      "value": 4.78,
-      "asOf": "2026-12-10",
-      "prior": 4.86,
-      "priorDate": "2026-11-12",
-      "change": -0.08000000000000007,
-      "changePct": -1.646090534979425
+      "value": 4.74,
+      "asOf": "2026-12-11",
+      "prior": 4.88,
+      "priorDate": "2026-11-13",
+      "change": -0.13999999999999968,
+      "changePct": -2.868852459016387
     },
     "dollar": {
-      "value": 124.5892,
-      "asOf": "2026-12-04",
-      "prior": 121.8803,
-      "priorDate": "2026-11-06",
-      "change": 2.7089,
-      "changePct": 2.222590525294079
+      "value": 125.1602,
+      "asOf": "2026-12-11",
+      "prior": 122.6503,
+      "priorDate": "2026-11-13",
+      "change": 2.509900000000002,
+      "changePct": 2.046387167418263
     },
     "fedTarget": {
       "low": 4,
       "high": 4.25,
-      "asOf": "2026-12-13"
+      "asOf": "2026-12-14"
     }
   },
   "evergreen": [
@@ -58,17 +58,17 @@
       "sentiment": "bear",
       "impact": 5,
       "dataDriven": true,
-      "asOf": "2026-12-10",
-      "text": "The 2-year Treasury yield (4.78%) is 64bp above the effective fed funds rate (4.14%): above the policy rate, meaning markets are pricing higher-for-longer or further hikes — bearish. Target range: 4.00%–4.25%."
+      "asOf": "2026-12-11",
+      "text": "The 2-year Treasury yield (4.74%) is 60bp above the effective fed funds rate (4.14%): above the policy rate, meaning markets are pricing higher-for-longer or further hikes — bearish. Target range: 4.00%–4.25%."
     },
     {
       "key": "real_yields",
       "title": "US Real Yields (10Y TIPS)",
-      "sentiment": "neutral",
+      "sentiment": "bull",
       "impact": 5,
       "dataDriven": true,
-      "asOf": "2026-12-10",
-      "text": "10Y real yield is 2.80%, down 6bp over 4 weeks (as of 2026-12-10): little changed, so no clear push either way. Real yields are the most direct macro driver of gold."
+      "asOf": "2026-12-11",
+      "text": "10Y real yield is 2.79%, down 12bp over 4 weeks (as of 2026-12-11): falling real yields lower the opportunity cost of holding gold — bullish. Real yields are the most direct macro driver of gold."
     },
     {
       "key": "dollar",
@@ -76,8 +76,8 @@
       "sentiment": "bear",
       "impact": 4,
       "dataDriven": true,
-      "asOf": "2026-12-04",
-      "text": "The Fed's broad trade-weighted dollar index is 124.6, up 2.2% over 4 weeks (as of 2026-12-04): a firmer dollar makes gold pricier for foreign buyers — bearish."
+      "asOf": "2026-12-11",
+      "text": "The Fed's broad trade-weighted dollar index is 125.2, up 2.0% over 4 weeks (as of 2026-12-11): a firmer dollar makes gold pricier for foreign buyers — bearish."
     },
     {
       "key": "cb_buying",
@@ -109,14 +109,86 @@
   ],
   "live": [
     {
-      "title": "Gold slips on Fed rate-hike fears; inflation data in focus",
+      "title": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets",
+      "sentiment": "bear",
+      "kind": "driver",
+      "impact": 3,
+      "text": "A hawkish stance points to tighter-for-longer policy, typically a headwind for gold.",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 19:19:33 GMT",
+      "source": "Reuters",
+      "isLive": true,
+      "coverage": 3
+    },
+    {
+      "title": "Gold News: Dollar Hits 20-Month High as Gold Prices Fall Ahead of PPI",
       "sentiment": "bear",
       "kind": "driver",
       "impact": 2,
-      "text": "Rising rate-hike expectations raise the opportunity cost of holding non-yielding gold and support the dollar — bearish.",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 04:03:17 GMT",
-      "source": "Reuters",
+      "text": "A stronger dollar makes gold pricier for foreign buyers and tends to weigh on XAU/USD.",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeDNfYnRlUi1hMThmc3NCT01fT3pXOElZRU82SHZEOWM0ZU96NFluajAzd0l0RDR4aUhic0NaLTVseEw4UDl4cDlCZ0hraURESHRiUmk1TnNSSVV3d0t2ZHBpbmh5ZTgwbnlEaDFJUzcyZkxtX3NaQzBsMElLb1A1bUhaQkViOTZvc3lkcWlVMEZ4a3N1a3Z2MzM1Rm1lRDlWS2V0S3BLaFVPWnkwUkFqWXJDcXBVUk9rSWRB?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 03:57:42 GMT",
+      "source": "FXEmpire",
+      "isLive": true,
+      "coverage": 1
+    },
+    {
+      "title": "Gold futures fall to $3,665 as FOMC rate hike headwinds persist.",
+      "sentiment": "bear",
+      "kind": "driver",
+      "impact": 2,
+      "text": "Rate hikes raise the opportunity cost of holding non-yielding gold.",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVTNhOU12V3pSajhWbHRYQkFPdDlUcElubnhpZ0dPTjNMNkFEU0Rvd245RmtTRkh4R0ttc0xIWExiclZjaGZzY0tQSi00b3MyR3hPeU1Ha0hTWnpBdzVaRFRrZVF6RmhuYmV3eDhYT0FjR3Jlc0R0eWVIb0RsUG5oNURDd3QwZk03UWVyMzNEemNLZTVQeTcwUmxpWFZqT2NkdjZ0a2JGNWN0blJRekxTZlBCR0wxVFBPaG82T3ZHaHVvTEY4RjU0cGphRQ?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 23:46:24 GMT",
+      "source": "CME Group",
+      "isLive": true,
+      "coverage": 1
+    },
+    {
+      "title": "Gold price extends retreat on strong dollar, outlook for more Fed rate hikes (GLD:NYSEARCA)",
+      "sentiment": "bear",
+      "kind": "driver",
+      "impact": 2,
+      "text": "A stronger dollar makes gold pricier for foreign buyers and tends to weigh on XAU/USD. Rate hikes raise the opportunity cost of holding non-yielding gold.",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbEMtbk1mSi1CYVhrRWJWMWlkbzlzZE1OX0ZlSGEyR1Vnb1JGOVE4cWlyTnV1Z2lBZlNPb3ZlSlM4QzhhcjV6d3prdU1XNE5JQU9LWW44QWFTWF9QTHhTQUYzX0owOUY3Y2Z1M056TU1CeGE5TF9zV2hVdlM2bWc0ZFZCZFJMLTcta2dSMGlTbWxIQnpzR2NKZExMblFwVGxLVkxKUWtjallwaEZuVnM3MGZSTQ?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 22:40:04 GMT",
+      "source": "Seeking Alpha",
+      "isLive": true,
+      "coverage": 2
+    },
+    {
+      "title": "Gold Holds Drop on Buoyant Dollar and Bets for More Rate Hikes",
+      "sentiment": "bear",
+      "kind": "driver",
+      "impact": 2,
+      "text": "Rate hikes raise the opportunity cost of holding non-yielding gold.",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWU12VWUxZ3ozTWVtckJWWThVNWJQbXdYTERrQUNUdHZJMFNZTnd2Q1gwNFhESE5LQlNqMlBybUZOaXAwRzZubXo4bDZfdERweUhsNmdOTFd0MUVvSFNfeExqSFlVcmVrS0doNkh4QjJBeXpuaHkySnFUSGZMTTdvVWFnTnI3Z0o2alktLV9sQnIwTUdfWlFLMzZlbkxwWi1idDRvZFhTYXlMOFZLQXQ2cUlyRQ?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 01:53:00 GMT",
+      "source": "Bloomberg",
+      "isLive": true,
+      "coverage": 1
+    },
+    {
+      "title": "November Low May Be Back in Play for Gold Price As DXY Hits 21-Month High",
+      "sentiment": "bear",
+      "kind": "driver",
+      "impact": 2,
+      "text": "A stronger dollar makes gold pricier for foreign buyers and tends to weigh on XAU/USD.",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8yZ3FoMnJPNUhIblhUaVowSWRhaWY0bW9PcFR0QVZaOGFiUWJHRGpCZUNXUlJIOUEwMW40VGtnRHFUamdGdVRMU0swUTdKalFhN1QwT0R6aUZtLVI0YVpsT3FSMjFMSWZYTEh3?oc=5",
+      "pubDate": "Tue, 15 Dec 2026 02:37:28 GMT",
+      "source": "BeInCrypto",
+      "isLive": true,
+      "coverage": 1
+    },
+    {
+      "title": "Gold and silver prices slide as U.S. dollar rallies ahead of PPI – Kitco PM Report",
+      "sentiment": "bear",
+      "kind": "driver",
+      "impact": 2,
+      "text": "A stronger dollar makes gold pricier for foreign buyers and tends to weigh on XAU/USD.",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUkdydkk0cVoycVdCNUhMRlZzWU9wTVBxQzdtcGNBMVRLTVJvQ2ttZ3FEZFJYbVNRN1Y0MUlXcndPUFRnRzF6eXljbkhqcEc5RTY1ZndIbVdXckJkX01iejRYajVjeG95NmV0T2hfTGVZcVpNVVMyM3kyOGV0OUMydWhoaDRTdkFZbUV1NWgxWGdvLUllNThLRlhldlBSdEpYREl1Ml9NN2M3a0tIRDVaYjIxWXBhOERaMkE?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 21:54:55 GMT",
+      "source": "Kitco",
       "isLive": true,
       "coverage": 1
     },
@@ -127,92 +199,32 @@
       "impact": 2,
       "text": "Rising rate-hike expectations raise the opportunity cost of holding non-yielding gold and support the dollar — bearish.",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbk8wcXB3Rk4zczJWbVlFVno3WlRfR2EtSW10VDVSclZRR094U0tvV25NbHlES3NSZkZFYndzdnl3TU5WZTV1VGZEWG1wTFppcUZRQmVPLTM4LXp6Z0NFTkRmWmxPWk13aXJyUkk1dm5EcF9UeHRoNFYyVmtoVzBuS3ZmdG55WnJJeHBHenBIYU1IX0lEcnlmM1JOZUlSRi1USG5YcWJUNFRHTGZuM21haElxYnNRTTRI?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 05:07:24 GMT",
+      "pubDate": "Mon, 14 Dec 2026 09:09:07 GMT",
       "source": "FXEmpire",
       "isLive": true,
       "coverage": 1
     },
     {
-      "title": "Gold declines to near $3,700 as hawkish Fed outlook weighs",
-      "sentiment": "bear",
-      "kind": "driver",
-      "impact": 2,
-      "text": "A hawkish stance points to tighter-for-longer policy, typically a headwind for gold.",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ3VfWVpJbWRRQ3c3RlhGd1NlWGRYR0NwbkxRSHg5cVYyZ01ROEdyNzRqYnpGdGZqTW91cnU2QjNpQmI0TUFBSTNmQzd4dnA5dnNNQzBpV21CRWRMVnNLSVFfWkhfMGVkdExLRXNDSE5aZFZJaHJKS3Nra1hGZGJOWWlhT1JhN2ZWaDBRWFhFa3BqMVNDbmM2ZFJ0TUV1R0xCUGc?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 02:07:52 GMT",
-      "source": "FXStreet",
-      "isLive": true,
-      "coverage": 2
-    },
-    {
-      "title": "Gold slides back to $3,700 as Fed hike bets and bullish USD continue to cap upside",
-      "sentiment": "bear",
-      "kind": "driver",
-      "impact": 2,
-      "text": "Rising rate-hike expectations raise the opportunity cost of holding non-yielding gold and support the dollar — bearish.",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQW1OMjVFaGZIdllsNkZnd0EzZndqVWROYlFCbGlEV0dsN2FaMWhYRVVyc1VmZnVaVmkyUDV3YXNZZUlZdmpScGtwX0htSkt5OW9jOU1ZRnBIaFBUTDYwYnpTSmdqWk5zSVdXLU4wR283OVZPVzhjSzlIb29iMWlyYmhlTnJ3UjdxQ1JzMDJNcnZIWm1MODQxbnBUdTlydzl2WGFqSXpLWHNiOFdvU2FEN1ZIQ3dCbWQ4MUpEWWV1VFdudw?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 04:54:27 GMT",
-      "source": "FXStreet",
-      "isLive": true,
-      "coverage": 2
-    },
-    {
-      "title": "Gold prices steady as US Fed projects further rate hikes",
-      "sentiment": "bear",
-      "kind": "driver",
-      "impact": 2,
-      "text": "Rate hikes raise the opportunity cost of holding non-yielding gold.",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTmRhQUZNSExSRldMWVhpY3YtM0ZsV2lVTlBTMVRQMzc3LUtFZWR1M2VHQThUNFZfb3F3VVc3QlZmSkFnamRQWk0xanpuSFJ0SmtnN1RWQWRfUzJOaDl0MnAwSzd4YWVpbDdjMVR3S2FBVHJmN3MycFEyakpXNXphTnRGc2R4UQ?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 06:00:00 GMT",
-      "source": "Mining.com.au",
-      "isLive": true,
-      "coverage": 1
-    },
-    {
-      "title": "Silver Price Forecast: XAG/USD slips below $43.50 amid hawkish Fed outlook",
-      "sentiment": "bear",
-      "kind": "driver",
-      "impact": 2,
-      "text": "A hawkish stance points to tighter-for-longer policy, typically a headwind for gold.",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNNUt2dV8zN0tRdnhqYW1CT0g4Q2RydmtQTmpBWGZHanRvT1liWS1xTHp5U1hKUnRmakpxWEc2emZXUU1pZk1yQ3ZVeXhYSDd2emFEamlhVGVLZnNKWU5OLUl1SVAyTjRUMXRRaDlnMGJ4dExkVDRhRFpOZlJKbTRYRnU4cEY3WnhsbDBzX3F0UE5FaExNZWVVdmM4aU9MVEpQMnp6YThyek80V1REbHp2NDVVdDEwdXhLUkNfOHdyNi11cW96T3lPQ2ZSTnhWNGFpaUhZ?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 04:12:00 GMT",
-      "source": "www.tmgm.com",
-      "isLive": true,
-      "coverage": 1
-    },
-    {
-      "title": "Hawkish US rate outlook keeps gold prices in check",
-      "sentiment": "bear",
-      "kind": "driver",
-      "impact": 2,
-      "text": "A hawkish stance points to tighter-for-longer policy, typically a headwind for gold.",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa29Hb0RVTHVFTTFtMEtsUlhaMmJCd1UtVmd3ZHNhZE1GTjgxMG9OZkpDd3QtdjlwNlNtY0c3NGlJWjh2THpheEU4OVowQ1NGbzFaZ24wNEl6U25NR2ZyZU01a3plbWNsOEVzMHJybEtncTdCRVZIdUdWY1FVeHRsbTloamZKRE1FdU1CMzB4LWFYeVpsTGlyUkhBUGw3NERXY0ZsWURB?oc=5",
-      "pubDate": "Sun, 13 Dec 2026 23:12:00 GMT",
-      "source": "Bangkok Post",
-      "isLive": true,
-      "coverage": 1
-    },
-    {
-      "title": "Gold prices fell sharply in 2026. Will they recover in 2027?",
+      "title": "Gold Price Today: Gold Falls 2.01% on December 14, 2026",
       "sentiment": "bear",
       "kind": "price",
       "impact": 1,
       "text": "Gold's price is falling. This describes the outcome rather than a cause, so it is not counted in the bias score.",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUXRueS1WejduVU9Xcy0zWFRKaG9RNUZaSzBzRnUwMU5Cc195eVZQXzBzSEVCUGlpOHluMW9tSzAxM243UkNweEdjeDdWVnRpUnBLZW9MRWc5ZU5MbFRRb1ZhbTl6THJEd2ZSVnlQNjVNUHRmLWNNUnFWQ0dkTTYwSnpqSmxIU1YxVk1Fd2N6TGE5VVh5MmkyRXRIQllZbFVMUUVPVnQ0c1l5cUZxekUybTE4SzBjM0R1eXhpckRR?oc=5",
-      "pubDate": "Sun, 13 Dec 2026 06:16:56 GMT",
-      "source": "Euronews.com",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOFNlcF95dHFxM0RmT0pCR0lwYU1Ub0ZGcUV6aF9MTnNlVk9pcHZ3dTduUVpXQUFIdGlJR3UtR1lhdnRsMmZybUg4R25xY1Q0dmx0TFRkdXpkTTJieG5XdVhrb2V6V256WEVRTGVKcWU1VHplWEhRQ2RLVFMyMi0wbU94N1ZQdWxYdkVUQWtKc1Fhd0wySkN0djlieUwxV1A3RTVj?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 21:04:00 GMT",
+      "source": "USA Today",
       "isLive": true,
       "coverage": 1
     },
     {
-      "title": "Gold extends rebound as falling oil prices ease inflation fears; Texas buys US$500 million in bullion",
+      "title": "Gold could gain as Fed rate bets shift again, gold and silver ETFs increase despite price weakness – Heraeus",
       "sentiment": "bull",
       "kind": "price",
       "impact": 1,
       "text": "Gold's price is rising. This describes the outcome rather than a cause, so it is not counted in the bias score.",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbzFscTk2TlBBRlp1dVF3YTBDTG5aUER4LVdiZ2NWakJmUFZvU2NfYXZhZUdZdzNSYnY5bEhkd2h1WDExYndDcHJ0bTZDSDNtRVhZbTBCSlBqWHBJVXR2WVZPUFRfelZ1OHo1YjVFTEdfTjJYR3dFRXVPbkZSNUtEMU5yWG13LXBH?oc=5",
-      "pubDate": "Mon, 14 Dec 2026 00:04:00 GMT",
-      "source": "Yahoo Finance Australia",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQS18tYnlUZ1FNU01fZ0llZWxxbXBDSWhwTG5wYVFsYlVIOGE3ZEhQRFN6dzN3QWtuanIzUHFsaDdfRHB6V3Y4Sm1xS2ZEbDhfNUxBcHFiY19jaExPOXhXOVkyb3l5Q0pnWVJnbG9xWGctODRUZ3dURV9Wd1dOWlVhOWd2ekZFTG5LRHhwVTJma2dlVkdZTnhVcVBtYk1pdU5vNy1IZVdjSllhMElTLVNBeVlLV3RfOTZ0?oc=5",
+      "pubDate": "Mon, 14 Dec 2026 15:55:24 GMT",
+      "source": "Kitco",
       "isLive": true,
       "coverage": 1
     }
