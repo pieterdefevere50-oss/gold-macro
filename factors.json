@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-18T14:48:38.225Z",
+  "generatedAt": "2026-12-18T20:25:23.370Z",
   "bias": {
     "score": -41,
     "label": "Bearish",
@@ -10,8 +10,8 @@
   },
   "market": {
     "gold": {
-      "price": 3633.560059,
-      "asOf": "2026-12-18T14:48:37.680Z"
+      "price": 3653.97998,
+      "asOf": "2026-12-18T20:24:54.481Z"
     },
     "realYield10": {
       "value": 2.81,
@@ -118,7 +118,8 @@
       "pubDate": "Fri, 18 Dec 2026 12:45:25 GMT",
       "source": "Reuters",
       "isLive": true,
-      "coverage": 3
+      "coverage": 3,
+      "stale": true
     },
     {
       "title": "Gold price today, Friday, December 18, 2026: Gold prices fall in early trading after Fed's Hammack believes more rate hikes are needed in '27",
@@ -130,7 +131,8 @@
       "pubDate": "Fri, 18 Dec 2026 12:15:24 GMT",
       "source": "Yahoo Finance",
       "isLive": true,
-      "coverage": 1
+      "coverage": 1,
+      "stale": true
     },
     {
       "title": "Gold price rises from two-week low as dollar eases, Fed outlook caps gains",
@@ -142,7 +144,8 @@
       "pubDate": "Fri, 18 Dec 2026 02:30:38 GMT",
       "source": "Mining.com",
       "isLive": true,
-      "coverage": 3
+      "coverage": 3,
+      "stale": true
     },
     {
       "title": "Gold falls below $3,650, silver sheds 2.5% as Bank of Japan hikes rates, U.S. dollar firms – Kitco AM Report",
@@ -154,7 +157,8 @@
       "pubDate": "Fri, 18 Dec 2026 13:57:35 GMT",
       "source": "Kitco",
       "isLive": true,
-      "coverage": 1
+      "coverage": 1,
+      "stale": true
     },
     {
       "title": "Gold News: Fed Rate Hike Outlook and Strong Dollar Pressure Gold Prices",
@@ -166,7 +170,8 @@
       "pubDate": "Fri, 18 Dec 2026 13:39:30 GMT",
       "source": "FXEmpire",
       "isLive": true,
-      "coverage": 1
+      "coverage": 1,
+      "stale": true
     },
     {
       "title": "Gold and Silver Price Forecast: Rebound Fades as Fed Hike Bets Persist",
@@ -178,7 +183,8 @@
       "pubDate": "Fri, 18 Dec 2026 10:20:30 GMT",
       "source": "FXEmpire",
       "isLive": true,
-      "coverage": 1
+      "coverage": 1,
+      "stale": true
     },
     {
       "title": "Gold Price Today $3,656: Second Weekly Loss on Fed Hike Bets",
@@ -190,7 +196,8 @@
       "pubDate": "Fri, 18 Dec 2026 13:20:21 GMT",
       "source": "FinanceFeeds",
       "isLive": true,
-      "coverage": 1
+      "coverage": 1,
+      "stale": true
     },
     {
       "title": "Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom",
@@ -202,7 +209,8 @@
       "pubDate": "Wed, 16 Dec 2026 16:14:37 GMT",
       "source": "Reuters",
       "isLive": true,
-      "coverage": 1
+      "coverage": 1,
+      "stale": true
     },
     {
       "title": "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Rebounds As BoE Leaves Interest Rate Unchanged",
@@ -214,7 +222,8 @@
       "pubDate": "Fri, 18 Dec 2026 02:03:00 GMT",
       "source": "FXEmpire",
       "isLive": true,
-      "coverage": 1
+      "coverage": 1,
+      "stale": true
     },
     {
       "title": "Gold Heads for Second Weekly Decline as Inflation and Fed Signals Weigh",
@@ -226,8 +235,11 @@
       "pubDate": "Fri, 18 Dec 2026 08:02:00 GMT",
       "source": "PrimeXBT",
       "isLive": true,
-      "coverage": 1
+      "coverage": 1,
+      "stale": true
     }
   ],
-  "errors": []
+  "errors": [
+    "news: HTTP 503"
+  ]
 }
