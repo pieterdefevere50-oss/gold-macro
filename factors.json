@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-19T13:56:25.709Z",
+  "generatedAt": "2026-12-19T19:38:10.392Z",
   "bias": {
     "score": -44,
     "label": "Bearish",
@@ -11,7 +11,7 @@
   "market": {
     "gold": {
       "price": 3657.75,
-      "asOf": "2026-12-19T13:56:25.218Z"
+      "asOf": "2026-12-19T19:38:09.858Z"
     },
     "realYield10": {
       "value": 2.81,
@@ -124,18 +124,6 @@
       "coverage": 1
     },
     {
-      "title": "Gold Slides for a Second Week as Global Rate Hikes Bite",
-      "sentiment": "bear",
-      "kind": "driver",
-      "impact": 2,
-      "text": "Rate hikes raise the opportunity cost of holding non-yielding gold.",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNREdMYndWLWlHTUJ2cHA4dmkxWlotVVlRdWJZZzJReUtUYVhVWXlhUFE1R1NpU01HMEFmTkxGeGJLQkJDd1NrRlpSdlFZc3llbFkxRVp4aldrUGxOb1JCV3Z6XzhLY0NnOUYzMWExUGs1VVVPVWxYR2NmNnFLTk9ZLV9ib0htVnY4NXdWcFh5ejNoRTcybTQ4YXYzRjdNaXVBRWc?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 20:03:40 GMT",
-      "source": "Yahoo Finance",
-      "isLive": true,
-      "coverage": 1
-    },
-    {
       "title": "Gold price forecast: Yellow metal hovers at low of ₹1.25 lakh amid Fed rate hike risks; should investors remain bullish?",
       "sentiment": "bear",
       "kind": "driver",
@@ -148,18 +136,6 @@
       "coverage": 1
     },
     {
-      "title": "Gold rises from two-week low as dollar eases, Fed outlook caps gains",
-      "sentiment": "bull",
-      "kind": "driver",
-      "impact": 2,
-      "text": "A softer dollar makes gold cheaper for foreign buyers and tends to lift XAU/USD.",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGVXb0VYbm9NejRFdkpmZ3BJN0pIU2JOcmtISS1xZVQtRkdMUmtBU2QzTWQtbjRHS3J3U25tNTc5Yk1yNXF4SVE3c1BzMjNVck9jTjBzTTE2LWJQYVA4RU9hbXZxMzE4YnlqYW9pS2FaUWJ5X3p6dUFQV1VFbkNEYmRMMGx3cjlUZ09xTUZzSUlfS3RKMmFNQWlvT080bmRBLWRzS1RZNVFuUQ?oc=5",
-      "pubDate": "Thu, 17 Dec 2026 16:33:48 GMT",
-      "source": "Reuters",
-      "isLive": true,
-      "coverage": 2
-    },
-    {
       "title": "Gold price today, Friday, December 18, 2026: Gold prices fall in early trading after Fed's Hammack believes more rate hikes are needed in '27",
       "sentiment": "bear",
       "kind": "driver",
@@ -168,6 +144,30 @@
       "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQckx1SExuckdNSnUwOE1qdXRjZ0hUdVdvRk5YVG55dlJqT2ljbFoxcnEwN3VvTlBMUHVkU0tQTzRTd1lCbXJVd0hUSmtGR3RWbXk5MDV0WFBMakh4bkxCbE44ZnBMSlBMXzBRMDVHd0JXVGhqakdBbDh6enF3X0UyQ0VEaHlNTDM1T3d6bEdHMVlzQURVZlZNS0lDa2xTamxqSmVmbGFyWkh5UGZOSFJBQzJqUzlzT0NabmE1bUpucmVzT09yNDNkazlGclRNY09ONzFTX3NyQ1RpYmcwLTU0UlZXLVZTVkxrQnZ6WkRZbjlUcTJldTBGOWstYzBESHI5eDQ0NHJPYlBtV2I1dFlUdTNQaXVabGxLU2xSbEtvdXZlUGNBSjNzUlZybmtxek00UEQ5NnJn?oc=5",
       "pubDate": "Fri, 18 Dec 2026 12:15:24 GMT",
       "source": "Yahoo Finance",
+      "isLive": true,
+      "coverage": 1
+    },
+    {
+      "title": "Gold Slides for a Second Week as Global Rate Hikes Bite",
+      "sentiment": "bear",
+      "kind": "driver",
+      "impact": 2,
+      "text": "Rate hikes raise the opportunity cost of holding non-yielding gold.",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNREdMYndWLWlHTUJ2cHA4dmkxWlotVVlRdWJZZzJReUtUYVhVWXlhUFE1R1NpU01HMEFmTkxGeGJLQkJDd1NrRlpSdlFZc3llbFkxRVp4aldrUGxOb1JCV3Z6XzhLY0NnOUYzMWExUGs1VVVPVWxYR2NmNnFLTk9ZLV9ib0htVnY4NXdWcFh5ejNoRTcybTQ4YXYzRjdNaXVBRWc?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 20:03:40 GMT",
+      "source": "Yahoo Finance",
+      "isLive": true,
+      "coverage": 1
+    },
+    {
+      "title": "Gold price rises from two-week low as dollar eases, Fed outlook caps gains",
+      "sentiment": "bull",
+      "kind": "driver",
+      "impact": 2,
+      "text": "A softer dollar makes gold cheaper for foreign buyers and tends to lift XAU/USD.",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSnVqU0l0ZWV5YzNhZ3FIQTVVT0ZnTk1EVW9mX1pGSTdMX0prMldqNXAyWGVhRjFEdWZjbGxhLXpaNU9DMUo5SFl6VXU1Wi1JMUVobEJkbFllblZIV3B4UUFmVEUwV2QyOGJhTzd6UndpZmYxOVU3WXpraEZ1VW5PVXVSMmxyZXQwTXJzUXdsNWw5NmduTVhHRXNxdUlWVkcwb2pj?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 02:30:38 GMT",
+      "source": "Mining.com",
       "isLive": true,
       "coverage": 1
     },
@@ -184,26 +184,26 @@
       "coverage": 1
     },
     {
-      "title": "Gold Slumps Amid Intensifying Fed Rate Hike Expectations, Profit-Booking",
+      "title": "Gold prices fall sharply on Fed rate-hike expectations",
       "sentiment": "bear",
       "kind": "driver",
       "impact": 2,
       "text": "Rising rate-hike expectations raise the opportunity cost of holding non-yielding gold and support the dollar — bearish.",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMFpvR1ByUTRKbk9aSURYLXd0TjB6aU5wb1RYNmFSdjZDNWNGSnNkTHQ5Z2FKMHJUWDFzdG42azJKZkoxTG1DS3Y4WkF4UE5ZaHVwWkl6d2tTNk1yeVlvaUZ2SnlUSVh6YnhoUnNRZmlEX285V1VwU2JmNzdvWGZ5bm90N2pNa2JHc3U2RGtsbVdVTTluUVdPenpLeFRBWGR2WU0wWkFB?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 18:34:00 GMT",
-      "source": "Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeWl5NUxYOE9YdzRMSUphUXhqUU9HUUpHdHhZcWdGRGNudG1rSmxTSVoza0tKWGtHcmtXTkFzc1F2RVo5MmJiWDJtRFg1V2RQNGR3c2tMdVVGSVFIMEFSTDZDWWlOYV9MRnI1MFVzdm9veG1wMjFBcXJwRWVUZnZmRFV6LVpRaUczSEE?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 01:38:32 GMT",
+      "source": "Crypto Briefing",
       "isLive": true,
-      "coverage": 2
+      "coverage": 1
     },
     {
-      "title": "Gold resumes sharp slide on Fed rate-hike outlook (GLD:NYSEARCA)",
+      "title": "Gold falls below $3,650, silver sheds 2.5% as Bank of Japan hikes rates, U.S. dollar firms – Kitco AM Report",
       "sentiment": "bear",
       "kind": "driver",
       "impact": 2,
-      "text": "Rate hikes raise the opportunity cost of holding non-yielding gold.",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN09kb3lPYXRyQkpReEFuRWJNQjUwR3NTZkhmOTBvRGRfV0c2VnZQTFNCeThrNW9aOTRha1ZtNlpVWHhlb1p1Uy1MUnBpbU9vam9qbXVfZFNIbHA5TVJSM0s5SDJqMFFOOGl5a2Y5TDdVTUQyc3pwU3FQbGZkeWlOcjhtUFlyYzJuU0Zzd2FBYmc?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 22:40:19 GMT",
-      "source": "Seeking Alpha",
+      "text": "A stronger dollar makes gold pricier for foreign buyers and tends to weigh on XAU/USD.",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPT1pEYkVCNzhOTVNIUEJMQmw1ZktSOHBkN2h6WF9aYUt2al9PTDdWX2c1a1JfMHBpVWkwdTdONlVWSGFEajFBU2xBZFZkb1JMRnBvYlowVmhNX0huYnhwS01YQUgxTnZYNWtmMTBkcnY5U0ZNU0Y2ZkRPNjJUTUJsSzRHQTJpeC1odkVHZGpGZUk0VWJNa2Jtb3d0X1plSFl3Y0k5eXY5TkVvdnlWcmloaF8tcDZ3cDQ?oc=5",
+      "pubDate": "Fri, 18 Dec 2026 13:57:35 GMT",
+      "source": "Kitco",
       "isLive": true,
       "coverage": 1
     },
@@ -220,25 +220,25 @@
       "coverage": 1
     },
     {
-      "title": "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Retreats As Dollar Rebounds",
+      "title": "Gold price drops by Tk 3,149 a bhari",
       "sentiment": "bear",
       "kind": "price",
       "impact": 1,
       "text": "Gold's price is falling. This describes the outcome rather than a cause, so it is not counted in the bias score.",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPa19jNEFIZ1dDZVoyWEt1Mm1kRjlkaVVDUmR3THZ1M2VsaTVVMXBRaXpsTVg3U3A1S1l1TkNVbTZVOXk1RzRQSUlycUhNcDdmbS0wWDduTGU5Q1gwTDk0elBZRTc4czQzT2ZjbEpfQmIyQU5kM1hxNFpFZmFCMVVqVzZxUkk3X1lXcnVYdFVkUnFZZExCMHRQUHpJR0pqZkxkektXVlR1WEVpcEdpNjFoT3lWVzBjejBJcUNRWWJR?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 02:21:00 GMT",
-      "source": "FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcHRxOHdqTWItYVNVaks5ampDYjJPSTJCZ0Z5YjJSek9ZMk9HakdIOUxOQUhYb0NBRGNQZHlCZUZXaEpEVHBMbWdqcXdzNUtqbHh1X2swMElpQWtDczdXNTFNZkhwT1VTalJGeHRWN2l0VUdKckpQWmlUak1aSTlvNFBldjB6N0o4T1NhTUh5WkFkWUVFelhF?oc=5",
+      "pubDate": "Sat, 19 Dec 2026 17:04:59 GMT",
+      "source": "New Age BD",
       "isLive": true,
       "coverage": 1
     }
   ],
   "errors": [
-    "FRED DGS10: HTTP 403",
-    "FRED DGS2: HTTP 403",
     "FRED DFII10: HTTP 403",
-    "FRED DFEDTARL: HTTP 403",
-    "FRED DFF: HTTP 403",
+    "FRED DFEDTARU: HTTP 403",
+    "FRED DGS10: HTTP 403",
     "FRED DTWEXBGS: HTTP 403",
-    "FRED DFEDTARU: HTTP 403"
+    "FRED DGS2: HTTP 403",
+    "FRED DFF: HTTP 403",
+    "FRED DFEDTARL: HTTP 403"
   ]
 }
