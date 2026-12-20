@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-20T19:52:07.127Z",
+  "generatedAt": "2026-12-20T23:12:40.288Z",
   "bias": {
-    "score": -50,
+    "score": -46,
     "label": "Bearish",
     "bullWeight": 7,
-    "bearWeight": 21,
-    "driversCounted": 10
+    "bearWeight": 19,
+    "driversCounted": 9
   },
   "market": {
     "gold": {
-      "price": 3657.75,
-      "asOf": "2026-12-20T19:52:06.581Z"
+      "price": 3661.850098,
+      "asOf": "2026-12-20T23:12:39.842Z"
     },
     "realYield10": {
       "value": 2.81,
@@ -118,7 +118,7 @@
       "impact": 2,
       "text": "A stronger dollar makes gold pricier for foreign buyers and tends to weigh on XAU/USD.",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR3dUY3l2NDh1M0ZUOEppaDkzdUVfZjJKN0k2TXhjaXdKY09JMlI1c0daMnpGdUIyWElfdjdmN1MyWFJac0dlYzVLbFVWX1dxWUMyUThFTTFIZWNoOW1vbktMaDNUVzAxWWtna2owT1dLSi16X1p1VDFTQVRFZ2lEekRZU1ZHOEQ4WW10bThqc2thRG1CSTJLdlJoUERDU3V3QmMwVV9tWjk4Ym5DaXF4a0dORlJydw?oc=5",
-      "pubDate": "Sun, 20 Dec 2026 18:23:31 GMT",
+      "pubDate": "Sun, 20 Dec 2026 23:06:11 GMT",
       "source": "FXEmpire",
       "isLive": true,
       "coverage": 1
@@ -136,14 +136,14 @@
       "coverage": 1
     },
     {
-      "title": "Gold price set for second weekly fall as hawkish Fed keeps investors wary",
+      "title": "Stronger dollar keeps gold from making headway",
       "sentiment": "bear",
       "kind": "driver",
       "impact": 2,
-      "text": "A hawkish stance points to tighter-for-longer policy, typically a headwind for gold.",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVWg3RHFJOVRlQnVWc1pPM2wyMVhacTZmWUZYWlhvODFxVHN5VzhIV0l5NDg1bE9obHNMa3FhdTFESFlJSW80enM3RGVMZUduelVmanRteVNvREstOUJkOGk4Z19kRVN1UGsyNURzWWVqNlN5Si1aa3hIMWVBbUVQM25QMmdKbnhQZm9DZXo0ZEhYY204OC1SU3JvTEdyMzBWSjFB?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 20:24:24 GMT",
-      "source": "Mining.com",
+      "text": "A stronger dollar makes gold pricier for foreign buyers and tends to weigh on XAU/USD.",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVDlodS1qUU5ud1RNYUZuVXYxUDRoQmFxMmpIdjFjU3FZNWpqVlBaRVQ3YWYyZTNkb2tjMVctMldvczl6OVZJRGRONzRBWXdkSzllMHViV25QYzNoYjd3UmNEZGpvM1BPNE9vZHZ5b3ljMS1wc2E5dXZaR2lWc21Cd3R2OXZFWFFTdkxQOGRrNkh5UzZENi15YWNUY2tVMWxn?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 22:34:00 GMT",
+      "source": "Bangkok Post",
       "isLive": true,
       "coverage": 1
     },
@@ -172,14 +172,14 @@
       "coverage": 1
     },
     {
-      "title": "Gold Slides for a Second Week as Global Rate Hikes Bite",
-      "sentiment": "bear",
-      "kind": "driver",
-      "impact": 2,
-      "text": "Rate hikes raise the opportunity cost of holding non-yielding gold.",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNREdMYndWLWlHTUJ2cHA4dmkxWlotVVlRdWJZZzJReUtUYVhVWXlhUFE1R1NpU01HMEFmTkxGeGJLQkJDd1NrRlpSdlFZc3llbFkxRVp4aldrUGxOb1JCV3Z6XzhLY0NnOUYzMWExUGs1VVVPVWxYR2NmNnFLTk9ZLV9ib0htVnY4NXdWcFh5ejNoRTcybTQ4YXYzRjdNaXVBRWc?oc=5",
-      "pubDate": "Fri, 18 Dec 2026 20:03:40 GMT",
-      "source": "Yahoo Finance",
+      "title": "Gold price rises Tk 1,46,442 per bhari in 7 years",
+      "sentiment": "bull",
+      "kind": "price",
+      "impact": 1,
+      "text": "Gold's price is rising. This describes the outcome rather than a cause, so it is not counted in the bias score.",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNWcxSV9iMVItVUd3X2ZwN001UGZBWk4wTmtiNzRneU45d1pEdjlCYkRtcThGa0tDazJMYWFRVUUxSklNZkk1OXByQmtNaEphalZDbExhaWZ6RVRwZURqSnVMdG1rdzhfQjFaS3o5RTVUYTJRR2hsYXJELVEtbUVBT0E4aEU2UDM5X094SXRuTUlXRTZhMFJ3?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 18:00:00 GMT",
+      "source": "New Age BD",
       "isLive": true,
       "coverage": 1
     },
@@ -194,27 +194,15 @@
       "source": "Howl.link",
       "isLive": true,
       "coverage": 1
-    },
-    {
-      "title": "Gold price rises Tk 1,46,442 per bhari in 7 years",
-      "sentiment": "bull",
-      "kind": "price",
-      "impact": 1,
-      "text": "Gold's price is rising. This describes the outcome rather than a cause, so it is not counted in the bias score.",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNWcxSV9iMVItVUd3X2ZwN001UGZBWk4wTmtiNzRneU45d1pEdjlCYkRtcThGa0tDazJMYWFRVUUxSklNZkk1OXByQmtNaEphalZDbExhaWZ6RVRwZURqSnVMdG1rdzhfQjFaS3o5RTVUYTJRR2hsYXJELVEtbUVBT0E4aEU2UDM5X094SXRuTUlXRTZhMFJ3?oc=5",
-      "pubDate": "Sun, 20 Dec 2026 16:54:09 GMT",
-      "source": "New Age BD",
-      "isLive": true,
-      "coverage": 1
     }
   ],
   "errors": [
-    "FRED DTWEXBGS: HTTP 403",
     "FRED DGS10: HTTP 403",
-    "FRED DFEDTARL: HTTP 403",
-    "FRED DFEDTARU: HTTP 403",
+    "FRED DGS2: HTTP 403",
     "FRED DFF: HTTP 403",
-    "FRED DFII10: HTTP 403",
-    "FRED DGS2: HTTP 403"
+    "FRED DFEDTARL: HTTP 403",
+    "FRED DTWEXBGS: HTTP 403",
+    "FRED DFEDTARU: HTTP 403",
+    "FRED DFII10: HTTP 403"
   ]
 }
