@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-20T23:12:40.288Z",
+  "generatedAt": "2026-12-21T04:50:27.948Z",
   "bias": {
-    "score": -46,
+    "score": -36,
     "label": "Bearish",
-    "bullWeight": 7,
+    "bullWeight": 9,
     "bearWeight": 19,
-    "driversCounted": 9
+    "driversCounted": 10
   },
   "market": {
     "gold": {
-      "price": 3661.850098,
-      "asOf": "2026-12-20T23:12:39.842Z"
+      "price": 3661.560059,
+      "asOf": "2026-12-21T04:50:27.467Z"
     },
     "realYield10": {
       "value": 2.81,
@@ -118,7 +118,31 @@
       "impact": 2,
       "text": "A stronger dollar makes gold pricier for foreign buyers and tends to weigh on XAU/USD.",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR3dUY3l2NDh1M0ZUOEppaDkzdUVfZjJKN0k2TXhjaXdKY09JMlI1c0daMnpGdUIyWElfdjdmN1MyWFJac0dlYzVLbFVWX1dxWUMyUThFTTFIZWNoOW1vbktMaDNUVzAxWWtna2owT1dLSi16X1p1VDFTQVRFZ2lEekRZU1ZHOEQ4WW10bThqc2thRG1CSTJLdlJoUERDU3V3QmMwVV9tWjk4Ym5DaXF4a0dORlJydw?oc=5",
-      "pubDate": "Sun, 20 Dec 2026 23:06:11 GMT",
+      "pubDate": "Mon, 21 Dec 2026 02:00:00 GMT",
+      "source": "FXEmpire",
+      "isLive": true,
+      "coverage": 1
+    },
+    {
+      "title": "Gold rises on softer dollar ahead of key U.S. inflation data",
+      "sentiment": "bull",
+      "kind": "driver",
+      "impact": 2,
+      "text": "A softer dollar makes gold cheaper for foreign buyers and tends to lift XAU/USD.",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxON0U1M2tLblctOU9HdXhNVHVFRy1TazNBdll6MWJBTTd4Z2c0dWRldmJFQWJmU25UbjBoNWw3b2t4UzZ5RnJnOUNjaEVDSGc2VHA1TUlpb0x3Q1NFeS1rQ2RhaHFvM0lOeWViRFFUQXZBSjhRbkgzay15ci1JclFyS1JR0gGHAUFVX3lxTE1Ga1NJNFVHYVNvcXlEMkxrVFNHTWpUanNMS21KQTBVM3ltX1ZuNDEwOHhNVUVxeDVkalhHaDNFTERZcGdScXpBSHVxYkRCYThWTEpfRW9QdTc0QnlJMGtlaS1DeG1CaWQ5dVFiUVpUREZlRUV0RS1oTEFBUW1rX1N5MUZXU3JwQQ?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 03:06:00 GMT",
+      "source": "CNBC",
+      "isLive": true,
+      "coverage": 2
+    },
+    {
+      "title": "Gold and Silver Price Forecast: High Yields Cap Gains Ahead of PCE",
+      "sentiment": "bear",
+      "kind": "driver",
+      "impact": 2,
+      "text": "Rising Treasury yields increase the opportunity cost of holding non-yielding gold.",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOR1pLNU9ZMVozekZId2c3VTg1X1VXMDhSaUMtNUcycDBfMm9uUU54cFNjeWY5TnotQnh0cm9YeGFlbUtvZFZwN0hFSlBCbUJBbDBXOFpmLV9FT1ZhSUNtaElwTWs3OHBvRzJFTGpMWk91ck1faTZJUE5qbGpXSTBZRGZZWFltRmNoVmFSOFZYYnhFSW5zSVh1UDNPVThvTWZlMDE4SlI2QkxidlcydEx2ZTUzbkFQaUE?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 03:55:05 GMT",
       "source": "FXEmpire",
       "isLive": true,
       "coverage": 1
@@ -136,38 +160,26 @@
       "coverage": 1
     },
     {
-      "title": "Stronger dollar keeps gold from making headway",
-      "sentiment": "bear",
-      "kind": "driver",
-      "impact": 2,
-      "text": "A stronger dollar makes gold pricier for foreign buyers and tends to weigh on XAU/USD.",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVDlodS1qUU5ud1RNYUZuVXYxUDRoQmFxMmpIdjFjU3FZNWpqVlBaRVQ3YWYyZTNkb2tjMVctMldvczl6OVZJRGRONzRBWXdkSzllMHViV25QYzNoYjd3UmNEZGpvM1BPNE9vZHZ5b3ljMS1wc2E5dXZaR2lWc21Cd3R2OXZFWFFTdkxQOGRrNkh5UzZENi15YWNUY2tVMWxn?oc=5",
-      "pubDate": "Sun, 20 Dec 2026 22:34:00 GMT",
-      "source": "Bangkok Post",
-      "isLive": true,
-      "coverage": 1
-    },
-    {
-      "title": "Gold price forecast: Yellow metal hovers at low of ₹1.25 lakh amid Fed rate hike risks; should investors remain bullish?",
-      "sentiment": "bear",
-      "kind": "driver",
-      "impact": 2,
-      "text": "Rate hikes raise the opportunity cost of holding non-yielding gold.",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNR1VfczNXWHFtVllSRnlaR3Z6RF81Rk53XzdWdVE0MVd2M3ZndUhiTk5MRWlMdWNNanlkTmRRclNqT3pQb05fcGhCTzhaT0lsZEdLenNZLVloeHg4SWEtVjQ1YzFlY1FGaGx0WnNtdUphdmIyOTU5T2tJQlRqcVBnZ01QRkZGZmZucEV1dUFoVXNuSE96S2s1RDVIX2pfVEZlaGNwcGJ6em5ueGdDWWFPVXVhYU0xRmFlcXJqMF9OeE1FQ2stU2t6OFFWRWxpSzFRWVVUdmNUV2NodlZFNGRmZGFUV1d3TmhfTmlmTVlEZktKN3N2T3pWdjh1NGxaTDFhek84WE5tMzNoUGhWQU9iZU5R0gGXAkFVX3lxTE9KNURzYks5Y1VFRE0ydEtYb3RjTi1Pcm1CWFRDUXloSUc2NzBqTm5PeUI1NjRvTVNIdGNzS1dxWHNFaWdWRzVOR0RiSHpCM2pmQnVqSmhaamJKOFpxNm9PcUtfSU9KOHNYaVN3OGZKbzNBYW5RNmduYnJOQUZ6TVJPVGx3Z1ZjNUd0S3oxeFZvS21iNEhodmNQSWM5SVlub0FIbGlBU2xSZlV6WXNOZkNoVGxfbVFwVzhfdDEwNmpndDRsbmNpTnlVdXhUQTlhdVdKd2JKRjA2MUFuOXpRd2I4MFZ5SThDZE9veFV6X2dONmxpSmJsQlVvTWlERV9ZX0hoZkhLWFI5a2UzSkxmTmVkZ2Vac2R4dw?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 06:56:40 GMT",
-      "source": "Livemint",
-      "isLive": true,
-      "coverage": 1
-    },
-    {
-      "title": "Gold Price Today: Gold Ends Week Near $3,658 as Fed Hike Bets Threaten Christmas Recovery",
+      "title": "Gold surrenders modest gains as Fed rate hike bets outweigh softer USD and cap upside",
       "sentiment": "bear",
       "kind": "driver",
       "impact": 2,
       "text": "Rising rate-hike expectations raise the opportunity cost of holding non-yielding gold and support the dollar — bearish.",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdG1qYVJUbkR0bWVMNmp5STEySHFaLUJTcFpJTzN1WkVMQVN6S2YwMXFoY2h0SVVTN0NEd3BMWElkaHU0dk9Iek5GZTdzcnBiNlZlNHVlTDR6MVdNdEFDOGxtMmlnaDF3U2YzWm1saGJzZFp5cVVuVklxVnpOdnU3LXFmclB4XzdlZExKcnBoenI3M0Jkem5RRHkwOTkxelRWU0Z1M0s0TWh6a0JEd2xKR3V3?oc=5",
-      "pubDate": "Sat, 19 Dec 2026 20:54:08 GMT",
-      "source": "FinanceFeeds",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQkV0c2xGMFR5YlFiWGdSN0R6WWcyNzI0cnVnaFVNeEhNZEZOUklrRlFaRm1MbGdNYU1QT0pqWlFLTjVhNEVZQlFhd1FaN1FhYVd6XzlRdTl6Q1ZnSDVPNDBBS3dfUFp6bWpaQTlOdmlHSzFBMmVIVVdNalRlanFUQmVrZnpNZGRydnZhamZWdXAwWHJBX0JOSEoyOTlFSUZIc2FIeVVQUEtKMV9TRkpvMVQ0b2Z6d283dV94N3ZvWFhGQlkzWmJN?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 04:44:27 GMT",
+      "source": "FXStreet",
+      "isLive": true,
+      "coverage": 1
+    },
+    {
+      "title": "Gold Prices Plunge 34% From Peak as US Tightening, Strong Dollar End the 'Golden Rally'",
+      "sentiment": "bear",
+      "kind": "driver",
+      "impact": 2,
+      "text": "A stronger dollar makes gold pricier for foreign buyers and tends to weigh on XAU/USD.",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5iWlpKdjVXcTFub3hkRWtHT0xVM2Fmc2VGMlZhUGYya2c5aWZ2V2x1Zm9sUWp1d1V1amlHQ2RsVDhreDhDLXBtNVZRcWpyc2RUSFB5c0dtQ2lxUEJGekVPcXVFVmEtNi1aT1NWUzZWM2MxdFFSdlE?oc=5",
+      "pubDate": "Sun, 20 Dec 2026 21:35:00 GMT",
+      "source": "BigGo Finance",
       "isLive": true,
       "coverage": 1
     },
@@ -184,25 +196,25 @@
       "coverage": 1
     },
     {
-      "title": "Gold price drops, silver price makes uptick | The Annapurna Express",
-      "sentiment": "bear",
+      "title": "Gold rises as markets await US inflation data for Fed rate clues",
+      "sentiment": "bull",
       "kind": "price",
       "impact": 1,
-      "text": "Gold's price is falling. This describes the outcome rather than a cause, so it is not counted in the bias score.",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9FQjBSRTBBU1o1ejMxWUR5MXYxUm15NVc2WVlfNDdNYVl3cWZEVTRWM1VIR1pxUXMtTm1J?oc=5",
-      "pubDate": "Sun, 20 Dec 2026 07:11:27 GMT",
-      "source": "Howl.link",
+      "text": "Gold's price is rising. This describes the outcome rather than a cause, so it is not counted in the bias score.",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdUpyT0JpV1Brd1BhSTE5N3R6Qm1Fc0FsUi11TGxNeVhZcDNZSGctc0xzMnhYWlFwTTFRRXJ2VzZhUWwzb3pxSzdMUm1RcG5QUjc0eHNEeURnREUtVnZfLXZlRkhXZlFiT2hEM09EZGoycXNKWWhleVVvZ2RmY21CMW9VcS1keWxXLU9TS0loUHFSOFFUSy1jeGRUZFBZMmJGbmh3bDh5TzFwclRNSURFV0NCZ3NDN05OM3d0cnZCQWVqcFJBY25WbVFzN2JZV1JsSWR1dGV1VjA5cjTSAeABQVVfeXFMTXZWSm9qSDB3cm1FcmxRSzN4ZTJjN1dWNEJscUxMQTlCbWhsbEFQS2RMNXBQeTB1Vkltb1pKTkFXVUVieThmb05kVkZLd2UwS1ZFSHFmems0TUVnSGtObmZPcTBXbGNqZk1SbXNsTzlYMEMwZXJublptT1dyenBEWkN3UXZDWWltVEJnRGtHSmJveVBmYm1VSE1udVFDMlpyV3haZ1lSclJaSDFpWFRwWnhCdklqcWxVcVFXTkl4MG9XOWk3QVdfbUlQX195TjFONUFKSGNuZE42TVp6UWxieVo?oc=5",
+      "pubDate": "Mon, 21 Dec 2026 02:01:00 GMT",
+      "source": "The Economic Times",
       "isLive": true,
       "coverage": 1
     }
   ],
   "errors": [
-    "FRED DGS10: HTTP 403",
+    "FRED DFII10: HTTP 403",
     "FRED DGS2: HTTP 403",
-    "FRED DFF: HTTP 403",
-    "FRED DFEDTARL: HTTP 403",
-    "FRED DTWEXBGS: HTTP 403",
+    "FRED DGS10: HTTP 403",
     "FRED DFEDTARU: HTTP 403",
-    "FRED DFII10: HTTP 403"
+    "FRED DTWEXBGS: HTTP 403",
+    "FRED DFF: HTTP 403",
+    "FRED DFEDTARL: HTTP 403"
   ]
 }
