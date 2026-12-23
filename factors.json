@@ -1,41 +1,41 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-22T18:58:19.607Z",
+  "generatedAt": "2026-12-23T00:14:49.215Z",
   "bias": {
-    "score": -53,
+    "score": -46,
     "label": "Bearish",
     "bullWeight": 7,
-    "bearWeight": 23,
-    "driversCounted": 11
+    "bearWeight": 19,
+    "driversCounted": 9
   },
   "market": {
     "gold": {
-      "price": 3590.530029,
-      "asOf": "2026-12-22T18:58:19.045Z"
+      "price": 3604.340088,
+      "asOf": "2026-12-23T00:14:48.739Z"
     },
     "realYield10": {
-      "value": 2.84,
-      "asOf": "2026-12-18",
-      "prior": 2.77,
-      "priorDate": "2026-11-20",
-      "change": 0.06999999999999984,
-      "changePct": 2.5270758122743624
+      "value": 2.87,
+      "asOf": "2026-12-21",
+      "prior": 2.79,
+      "priorDate": "2026-11-23",
+      "change": 0.08000000000000007,
+      "changePct": 2.8673835125448055
     },
     "y10": {
-      "value": 4.98,
-      "asOf": "2026-12-18",
+      "value": 5.02,
+      "asOf": "2026-12-21",
       "prior": 4.92,
-      "priorDate": "2026-11-20",
-      "change": 0.0600000000000005,
-      "changePct": 1.2195121951219614
+      "priorDate": "2026-11-23",
+      "change": 0.09999999999999964,
+      "changePct": 2.0325203252032447
     },
     "y2": {
-      "value": 4.81,
-      "asOf": "2026-12-18",
+      "value": 4.86,
+      "asOf": "2026-12-21",
       "prior": 4.63,
-      "priorDate": "2026-11-20",
-      "change": 0.17999999999999972,
-      "changePct": 3.887688984881203
+      "priorDate": "2026-11-23",
+      "change": 0.23000000000000043,
+      "changePct": 4.967602591792666
     },
     "dollar": {
       "value": 125.8799,
@@ -58,8 +58,8 @@
       "sentiment": "bear",
       "impact": 5,
       "dataDriven": true,
-      "asOf": "2026-12-18",
-      "text": "The 2-year Treasury yield (4.81%) is 67bp above the effective fed funds rate (4.14%): above the policy rate, meaning markets are pricing higher-for-longer or further hikes — bearish. Target range: 4.00%–4.25%."
+      "asOf": "2026-12-21",
+      "text": "The 2-year Treasury yield (4.86%) is 72bp above the effective fed funds rate (4.14%): above the policy rate, meaning markets are pricing higher-for-longer or further hikes — bearish. Target range: 4.00%–4.25%."
     },
     {
       "key": "real_yields",
@@ -67,8 +67,8 @@
       "sentiment": "neutral",
       "impact": 5,
       "dataDriven": true,
-      "asOf": "2026-12-18",
-      "text": "10Y real yield is 2.84%, up 7bp over 4 weeks (as of 2026-12-18): little changed, so no clear push either way. Real yields are the most direct macro driver of gold."
+      "asOf": "2026-12-21",
+      "text": "10Y real yield is 2.87%, up 8bp over 4 weeks (as of 2026-12-21): little changed, so no clear push either way. Real yields are the most direct macro driver of gold."
     },
     {
       "key": "dollar",
@@ -109,18 +109,6 @@
   ],
   "live": [
     {
-      "title": "Gold Price Forecast — XAU/USD ($3,610) $3,870 Upside Target on 85% Fed Hike Odds and 14.24-Tonne GLD Inflow",
-      "sentiment": "bear",
-      "kind": "driver",
-      "impact": 2,
-      "text": "Rising rate-hike expectations raise the opportunity cost of holding non-yielding gold and support the dollar — bearish.",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZWttTHoyNjJ1SVZhUmxUYk4zaFdVZkg2SkMyeXVwZTVfTWlUcFVtV1JMWGY4M2VUNnZxSmk3d1NYbWg2X2VOcFh4SG53dDRnTnhuUlRObGNJRm1pNVNWZ1NMeGF1UGNBQ1BtY0VIcUZOMlpkcGVycUV1WnBYNk52N3JjalNVdDNoOTVMLUpycENTNEx1OWZweFdsV2RjM2kwcWtVM0NWY2ZWU2Q3a1dHRQ?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 17:19:19 GMT",
-      "source": "TradingNEWS",
-      "isLive": true,
-      "coverage": 1
-    },
-    {
       "title": "Gold breaks below $3,600, silver sheds 2.5% as Treasury yields climb, Fed rate hike bets persist – Kitco AM Report",
       "sentiment": "bear",
       "kind": "driver",
@@ -133,14 +121,14 @@
       "coverage": 1
     },
     {
-      "title": "Gold Slides As Crude Oil Price Surge Accelerates Fed Rate Hike Expectations",
+      "title": "Gold Price Forecast — XAU/USD ($3,610) $3,870 Upside Target on 85% Fed Hike Odds and 14.24-Tonne GLD Inflow",
       "sentiment": "bear",
       "kind": "driver",
       "impact": 2,
       "text": "Rising rate-hike expectations raise the opportunity cost of holding non-yielding gold and support the dollar — bearish.",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRXkzTW9YWUptUnQ1elh0YzBCVGFCNmVqcmd2cFVyT3dLZWYwUzhJMHhHMlJ3YzRmRkk4Vy0wMHJqUUtYVFNBZ29zeWZoVTRRbFJueG5KS0xSZ3dNZDA2NUdFOW00b1MzOW94S2M5UTJlMVJGOFY4d25sT2xxc3djR2VvS2w2OTEtMHhqb3dXeUF5SlRKcklXeEtyOHY1UGxiY2lzenhFNA?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 18:40:00 GMT",
-      "source": "Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZWttTHoyNjJ1SVZhUmxUYk4zaFdVZkg2SkMyeXVwZTVfTWlUcFVtV1JMWGY4M2VUNnZxSmk3d1NYbWg2X2VOcFh4SG53dDRnTnhuUlRObGNJRm1pNVNWZ1NMeGF1UGNBQ1BtY0VIcUZOMlpkcGVycUV1WnBYNk52N3JjalNVdDNoOTVMLUpycENTNEx1OWZweFdsV2RjM2kwcWtVM0NWY2ZWU2Q3a1dHRQ?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 17:19:19 GMT",
+      "source": "TradingNEWS",
       "isLive": true,
       "coverage": 1
     },
@@ -157,6 +145,18 @@
       "coverage": 1
     },
     {
+      "title": "Gold Slides As Crude Oil Price Surge Accelerates Fed Rate Hike Expectations",
+      "sentiment": "bear",
+      "kind": "driver",
+      "impact": 2,
+      "text": "Rising rate-hike expectations raise the opportunity cost of holding non-yielding gold and support the dollar — bearish.",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRXkzTW9YWUptUnQ1elh0YzBCVGFCNmVqcmd2cFVyT3dLZWYwUzhJMHhHMlJ3YzRmRkk4Vy0wMHJqUUtYVFNBZ29zeWZoVTRRbFJueG5KS0xSZ3dNZDA2NUdFOW00b1MzOW94S2M5UTJlMVJGOFY4d25sT2xxc3djR2VvS2w2OTEtMHhqb3dXeUF5SlRKcklXeEtyOHY1UGxiY2lzenhFNA?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 18:40:00 GMT",
+      "source": "Nasdaq",
+      "isLive": true,
+      "coverage": 1
+    },
+    {
       "title": "Gold extends losses as dollar firms ahead of US inflation data",
       "sentiment": "bear",
       "kind": "driver",
@@ -169,50 +169,26 @@
       "coverage": 1
     },
     {
-      "title": "Gold slips below $3,600 as dollar strengthens, rate outlook weighs",
-      "sentiment": "bear",
-      "kind": "driver",
-      "impact": 2,
-      "text": "A stronger dollar makes gold pricier for foreign buyers and tends to weigh on XAU/USD.",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRlEtZkg0clRvenQtcmtTWHlhZFItQzQ2SVQyeGFJQnVJcnphdDZhVmdEVE5kc1Y5aDU5VGQzUC12SVh3RmJOTTFHQk83TmRzM1V2TElPSU1wOWZzby1ub0dBdzFuSVFlaUVUZzRYUThnZnZRSmdrcmpSWWU1Ql9pd001a0JqMlFydjhsSjRxVU9xTEVEY0QzVXlYcEdobWlpdUgwVlRwRFQ?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 07:45:05 GMT",
-      "source": "Anadolu Ajansı",
-      "isLive": true,
-      "coverage": 1
-    },
-    {
-      "title": "Gold Under Pressure as November ETF Outflows Hit $1.6 Billion",
-      "sentiment": "bear",
-      "kind": "driver",
-      "impact": 2,
-      "text": "ETF outflows show investors reducing gold exposure.",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUGpaMFg2YklXLTA2bEtZbjA3NkhoSkUyMl9scXU3TVlpUk44WkN6OV9pMXdZNmRSa193RWZTSVJwMEpubG9xOXlBNzhGWlQxWmNrNENkUGgwUjFFeXBSeWtsRGcwRnBTb1ZaNWV3TW0zTG9iUjRUZ29mZ1VIUGpjVVNydHZNS2RxazB1M0JRUTJJRGFTMkl2S3A1cURDNzJrYUh6c3QwNnRHR3EtUXM3Yw?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 13:13:35 GMT",
-      "source": "FXEmpire",
-      "isLive": true,
-      "coverage": 1
-    },
-    {
       "title": "Gold Price Hits 4-Week Low, Rebounds on US Tech Sell-Off",
       "sentiment": "bear",
       "kind": "price",
       "impact": 1,
       "text": "Gold is at a fresh low. This describes the price outcome, so it is not counted in the bias score.",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV0JuTjFsSmJveDFmc1FhYU9lcmtXblBRRGJ3Y0dyZkktWV8yc1hnalJ1WE5UeUJzcjFKT0F4NzlEYk1xU2habTNUM0RMWEpQSjdMNko4cklQTkM5U1Y5MFh6Mks4Z0wxZFI5Wk00NW8tV0F4RWZ6NzVNaHdpd0RxamtnREpDdVZySlJV?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 15:38:36 GMT",
+      "pubDate": "Tue, 22 Dec 2026 15:40:46 GMT",
       "source": "BullionVault",
       "isLive": true,
       "coverage": 1
     },
     {
-      "title": "Gold price falls",
+      "title": "Gold Falls Over 15% in 2026: How Low-Cost and Funded Miners Hold Up",
       "sentiment": "bear",
       "kind": "price",
       "impact": 1,
       "text": "Gold's price is falling. This describes the outcome rather than a cause, so it is not counted in the bias score.",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZaUFtZG9KdFlTMmhaSjZvZU5WdVlLdnV5NG51X181aFJTaGI4U3NWbUM3MWZPUGxUTDk3TzJXYVBSZ1J3azVNVm5pQ1h4RjgxUFAwVUtWa1dSRUNYTXRtb2pxV1dKeURCOGR6ZENR?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 16:52:52 GMT",
-      "source": "New Age BD",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOczZDLWVxd2NNbXR0dlo5WlFtTkRCUmJfU0tyX2JPa181c0xXQWZmMUp4Wi1aOWg0dmkySTB3QmR2NHFWQ1haVHhXcWJTQktIMWs4Z19RNnVHLVBReFZ3U3Z5ZHBiRmpNUkVDNDY2X0hvYkxma242TGdVbERNbURmQjVKZ2hYS0NFOWxuVHQ3OGMwaTFkUmtpREZocHd4YnNGTkE?oc=5",
+      "pubDate": "Tue, 22 Dec 2026 17:40:37 GMT",
+      "source": "Crux Investor",
       "isLive": true,
       "coverage": 1
     }
