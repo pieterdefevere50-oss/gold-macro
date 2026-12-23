@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-23T11:16:38.026Z",
+  "generatedAt": "2026-12-23T18:50:47.815Z",
   "bias": {
-    "score": -30,
+    "score": -42,
     "label": "Bearish",
     "bullWeight": 7,
-    "bearWeight": 13,
-    "driversCounted": 6
+    "bearWeight": 17,
+    "driversCounted": 8
   },
   "market": {
     "gold": {
-      "price": 3609.100098,
-      "asOf": "2026-12-23T11:16:37.530Z"
+      "price": 3606.76001,
+      "asOf": "2026-12-23T18:50:47.235Z"
     },
     "realYield10": {
       "value": 2.87,
@@ -48,7 +48,7 @@
     "fedTarget": {
       "low": 4,
       "high": 4.25,
-      "asOf": "2026-12-22"
+      "asOf": "2026-12-23"
     }
   },
   "evergreen": [
@@ -109,62 +109,74 @@
   ],
   "live": [
     {
-      "title": "Gold prices mixed as stronger dollar, Fed rate outlook weigh on bullion",
+      "title": "Gold falls as US rate-hike bets persist despite soft inflation data",
       "sentiment": "bear",
       "kind": "driver",
       "impact": 2,
-      "text": "A stronger dollar makes gold pricier for foreign buyers and tends to weigh on XAU/USD.",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOOUJPZ0lUZ2NnMmVLT1VKWndtUllvM0EwbmEyR0d1VEpkZ1RDcUZEOE1XUGlwakltQVN4TzNxNmY0WW11ek5QeTF6OHhXVzZiYmlLTllhdzBvengtVmlxdURLX05WTDNNd2VSckdVNzlXWGdPeTBCSzExN2NDUWhuek5Kal9kZmVvUEFZbndLLXdZSkZiT1oxR2dLYTdBVkdVZ3NZdnVMUjl1ZEk3YkVrZXFHR3d2SGlGQVB5RWlTSEZYNE1LM0hGaTJSWHFaaGJXbVE?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 07:40:03 GMT",
-      "source": "Investing.com",
+      "text": "Rising rate-hike expectations raise the opportunity cost of holding non-yielding gold and support the dollar — bearish.",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 16:42:18 GMT",
+      "source": "Reuters",
       "isLive": true,
       "coverage": 1
     },
     {
-      "title": "Gold rates already crashed over 16% in 2026; can upcoming US inflation data ease Fed rate hike fears? Buy, sell or hold?",
-      "sentiment": "neutral",
-      "kind": "driver",
-      "impact": 2,
-      "text": "Headline mixes bullish and bearish signals that roughly offset: Cooling inflation raises the odds of rate cuts, typically supportive for gold. But: Rising rate-hike expectations raise the opportunity cost of holding non-yielding gold and support the dollar — bearish.",
-      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQeVB1SzNKZkhBMjlfYUhJb3YwdExkWmZYTGZrSkZsLUx4QlV1cm5EaXpreHFaVVdKNE1lVzFUb1dqNFFvMmFZNWJDOUZVNEw4UkVQRlpZSExwdDJKQ053M25wSy14SHFTU0xvMDdnRVRSZUtGcnVQeTFIenRfQzFWTC1kYkk2Vl9STlRRaXhZdzE0VVV1Z1lIeW1vY1VObTA0YkVFLVNTZ203enloaVJHMUpZeEl1bHVjMlJ0bTlNOG1TNHR6RWl3X3RvMER4YW5saE4xWndlQWpfNmt1ZklBRjNlRjlZZUZBS1pDZ1NnZWd5Y1Ztck91ODhPb3FTZ3d6bmV4SWdUMzJDMHQ5UTVVcXI2NNIBmAJBVV95cUxQOUdlX0FONUtfRDBCYVFMb3VYYWdiS0tIU2E0ZzBZZkRURzk1Vkpha2J6emxSZHFrNVpSWE9rM2N2VDVnSEhXVVpUMkhKdUx4TVliWmdQVmxwLWpfSnFzYVY4MHhfeFFjS0g4M1Y2OWZyS05tWjVHY00wV21LSFBiejZuUzFQdW04X2RkZkk3Zk96VUVOUlhQeUFkMTN3QU1vczJZcGFjWnJURllnMEFrTVptd2hBZzRQcnEyTWVhREZoT0llT0tudzZsR1RvSWpPUTBJZGVucUhyYl9CY1hQSjJhbW45TGMzVVdjVmhMNzJ5bm9xWGtXTDVGRFdnUXptR0tNdl85blQ1SnRMdE1sYmFKZ1FrNG9k?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 06:23:41 GMT",
-      "source": "Livemint",
-      "isLive": true,
-      "coverage": 1
-    },
-    {
-      "title": "Gold Could Stage A Comeback In 2027 Despite Two Fed Rate Hikes, Says Standard Chartered’s Suki Cooper",
+      "title": "Gold drops as U.S. data bolsters case for Fed rate hikes",
       "sentiment": "bear",
       "kind": "driver",
       "impact": 2,
       "text": "Rate hikes raise the opportunity cost of holding non-yielding gold.",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOWWdqNVk2U0xiTDQtdGk2WDYxdm1BMmlyaDdhbzRjam9Ucl9fWG45Q2ExV3g1ZjFHTlV1bHo5WFZ0VUNoaWtGSTFZQ1Z3X2RwNVctOUdmVG9vSi1CdDJJeGc3ZHA2TGVLMFpOVC0yXy12bUVWWDdqRVZDYlBOblBCNE12X0tpZ3VLYjE3QmRoU2hjQTVyV0Yxd1pNLVNXME91cGlnNTl1elhLOWZlbllXWF9vOVhKN2Q0YXY1bnN1X2ZnVlFlUE5za2VTb2d1Qy1tQi05MnBwT21CRHRrYTJuN1pBakl0QlhTUEFkYVROc1VDLWs?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 07:21:00 GMT",
-      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTjZOUnU3ZXc5dHNWTTJzMnZvcUJkVms2SXYxb3hPOWhDVG93dF9LT2FoQVBGdk1HeVVNaW1YU3dEUDJUZS1xeW1pT19mUzZnYmlnRndEZTRfRXZtWFhCVks0SkFKYlE1dktxbEdhZVpNb1lNcTUxSndZTDNuYzgwYUhB0gGHAUFVX3lxTE5ycTVWOGFZaHRxUXFoTlNjNjlnUkRuUzVuSW1hbXl2Y1JQQ3Q5YzZYT0R2aGZkWEJsZ09XMG9pU040UmJvVWJTZ1JSWlhodU9YM0xXNEJwRmR5M1hraGpNdDBwaWJiS19XMnhWOTVuU29rWGx6YXJmd3UxZUZncklET2lpSV9kOA?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 04:46:00 GMT",
+      "source": "CNBC",
       "isLive": true,
       "coverage": 1
     },
     {
-      "title": "Gold Price Hits 4-Week Low, Rebounds on US Tech Sell-Off",
+      "title": "Gold slides below $3,600 as US PCE data keeps Fed rate hike expectations intact",
       "sentiment": "bear",
-      "kind": "price",
-      "impact": 1,
-      "text": "Gold is at a fresh low. This describes the price outcome, so it is not counted in the bias score.",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOV0JuTjFsSmJveDFmc1FhYU9lcmtXblBRRGJ3Y0dyZkktWV8yc1hnalJ1WE5UeUJzcjFKT0F4NzlEYk1xU2habTNUM0RMWEpQSjdMNko4cklQTkM5U1Y5MFh6Mks4Z0wxZFI5Wk00NW8tV0F4RWZ6NzVNaHdpd0RxamtnREpDdVZySlJV?oc=5",
-      "pubDate": "Tue, 22 Dec 2026 15:40:46 GMT",
-      "source": "BullionVault",
+      "kind": "driver",
+      "impact": 2,
+      "text": "Rising rate-hike expectations raise the opportunity cost of holding non-yielding gold and support the dollar — bearish.",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVTVhanZ1Sks4d3RzNWNuMmtaT216NHhmWTBYd3ZLMzY4UGFjZkd0dE5EellLX3c0UjVma1k2NW1mNXA5bThpYVkwOWRjcnlNSG1yelEtcWhlLVBxdTIxWmV0SkstQ0hlSGhiZGtiYzZvZHY5U3pYMFY2aEhKSDZiSk5SOHFodDJsRHhzS3UwcWw5bXFFUGt1Z3ZEbFhGR1JNX3RyYQ?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 14:10:55 GMT",
+      "source": "FXStreet",
       "isLive": true,
       "coverage": 1
     },
     {
-      "title": "Gold Price Forecast: Gold Falls Below $3,600 as Oil Prices Surge",
+      "title": "Gold News: Spot Gold Tests Tuesday’s Low as Hot PCE Keeps Rate Hike Bets Firm",
+      "sentiment": "bear",
+      "kind": "driver",
+      "impact": 2,
+      "text": "Rising rate-hike expectations raise the opportunity cost of holding non-yielding gold and support the dollar — bearish.",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMHpfbHdYMDU2SndCclpVQWxTYVYyWFBjMlBDNG5yX1YzQWZBajBYTnBUTnlhZXl1ZlBfZF95NlFPdkRrdl9sei10Vk90V0dhWUtrc1UtSmZuVEllNFNOaThaSHJaeHRQbW0tWHU3UFl2eGtSNzdsVW9FREt5T0dueXFwQ1FocjF5QlBGeDQtemZ1ZHlYdnNvMUFWc1g4WDBJRnZVSHNVQ3pYWTZ6WTRoVE9YdmdRU0hCY29NQ2YyZF9wc1V3?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 17:00:10 GMT",
+      "source": "FXEmpire",
+      "isLive": true,
+      "coverage": 1
+    },
+    {
+      "title": "Gold price dips to $3,574/oz as U.S. new home sales fall 11.1% in November",
       "sentiment": "bear",
       "kind": "price",
       "impact": 1,
       "text": "Gold's price is falling. This describes the outcome rather than a cause, so it is not counted in the bias score.",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcUdNY1A4RGxlSHM0cWRJVTJJRVF1NHUzOWY3UExnV1VnWTg2cHptYjB1R3Z2M1JSS3lweUcycEx3LUlsZVRCa0VlbF9ObkxzZ2EtUVBpOFpxRGo0STJOSGlKcXhRRGM2MHFHZzRRSTBXWUNHVjBvMWxockRxYnFkRHExRVhQUHp6MGlObnF0Uk1TRW1kNkdkanREVjd1RW11cEE?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 06:23:07 GMT",
-      "source": "CryptoRank",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQkYteDNmMXFXYlNyallnTGtJRElEWjZITzh3bXIyN21iUTlfZjJ0dGl0TGd3aXJWeE1SUGp3UGxDRFpxZmRXb2V3eUsxYnNTSnNmZFhkTHA0TkZCV3Q4TVdpMVNTMjlkODJqYTdFT3dDUmVVQ0wtQm1jVFIzXzBoVmhlc3RUYWhuNkRVOEd6MnQtXzNPTFhpVkFNSExTbExpLUVKd2FPNA?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 15:00:23 GMT",
+      "source": "Kitco",
+      "isLive": true,
+      "coverage": 1
+    },
+    {
+      "title": "Gold falls below $3,580, silver sheds nearly 2% as U.S. Q3 GDP holds at 4.3% – Kitco AM Report",
+      "sentiment": "bear",
+      "kind": "price",
+      "impact": 1,
+      "text": "Gold's price is falling. This describes the outcome rather than a cause, so it is not counted in the bias score.",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONGVhQW5yYjhmdUZ0cE14SVM5MWt2ZUFOQ2R5VGVJSW9uQzNySzR3SjBZbE81ZHFGMzVScjRiZ2JFX1dIa2JCeDBTMktMMzFOamVZa0NJczdDajVBTklDT1JxQ1hzc3pza3V0NDZ1YTJ1WU5rZlRGS1owSzdWTk1WdzFyMGxaZlE5WXgxUXdIb1g3NmFELTFUUGF5T2pid01xVVlBWmhDMkFKRkxUenBKdk53LW9YampD?oc=5",
+      "pubDate": "Wed, 23 Dec 2026 14:08:23 GMT",
+      "source": "Kitco",
       "isLive": true,
       "coverage": 1
     }
