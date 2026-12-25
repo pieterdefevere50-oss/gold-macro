@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-24T23:59:20.854Z",
+  "generatedAt": "2026-12-25T05:45:12.944Z",
   "bias": {
-    "score": -15,
+    "score": 7,
     "label": "Mixed / Neutral",
-    "bullWeight": 11,
-    "bearWeight": 15,
-    "driversCounted": 9
+    "bullWeight": 15,
+    "bearWeight": 13,
+    "driversCounted": 10
   },
   "market": {
     "gold": {
       "price": 3636.98999,
-      "asOf": "2026-12-24T23:59:20.391Z"
+      "asOf": "2026-12-25T05:45:12.442Z"
     },
     "realYield10": {
       "value": 2.86,
@@ -109,6 +109,18 @@
   ],
   "live": [
     {
+      "title": "Gold and silver extend gains as dollar eases, U.S.-China trade truce lifts Christmas Eve markets – Kitco AM Report",
+      "sentiment": "neutral",
+      "kind": "driver",
+      "impact": 2,
+      "text": "Headline mixes bullish and bearish signals that roughly offset: A softer dollar makes gold cheaper for foreign buyers and tends to lift XAU/USD. But: De-escalation reduces the safe-haven risk premium in gold.",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSDR6aUFoa0VMd1dxRlhic0JSOXJoSTJSUlJtbUFLcTh5Y1NGalM5UjdkVC0xZWN4UnRHckR4bVhIZDNTZTBjcFV1ZFJxOVV1NkFEbmZhOEZPam5iWUdZU2xGQU03T0dKRjJEbTM2dVpLTERtYVpHOHR5VEFael9Tc2Z0b2FSVW9FejFYWTZEYjdqS3NWRzNGY01RQlBFWkdKT0RqSmVNZVVkc0ZCVDFrSjgyVGo?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 13:54:45 GMT",
+      "source": "Kitco",
+      "isLive": true,
+      "coverage": 1
+    },
+    {
       "title": "Gold heads for third straight weekly loss on Fed rate hike concerns",
       "sentiment": "bear",
       "kind": "driver",
@@ -118,16 +130,16 @@
       "pubDate": "Thu, 24 Dec 2026 04:29:00 GMT",
       "source": "CNBC",
       "isLive": true,
-      "coverage": 2
+      "coverage": 1
     },
     {
-      "title": "Gold and silver extend gains as dollar eases, U.S.-China trade truce lifts Christmas Eve markets – Kitco AM Report",
-      "sentiment": "neutral",
+      "title": "Gold and silver gain as U.S. dollar eases, equities rally in Christmas Eve trading – Kitco PM Report",
+      "sentiment": "bull",
       "kind": "driver",
       "impact": 2,
-      "text": "Headline mixes bullish and bearish signals that roughly offset: A softer dollar makes gold cheaper for foreign buyers and tends to lift XAU/USD. But: De-escalation reduces the safe-haven risk premium in gold.",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSDR6aUFoa0VMd1dxRlhic0JSOXJoSTJSUlJtbUFLcTh5Y1NGalM5UjdkVC0xZWN4UnRHckR4bVhIZDNTZTBjcFV1ZFJxOVV1NkFEbmZhOEZPam5iWUdZU2xGQU03T0dKRjJEbTM2dVpLTERtYVpHOHR5VEFael9Tc2Z0b2FSVW9FejFYWTZEYjdqS3NWRzNGY01RQlBFWkdKT0RqSmVNZVVkc0ZCVDFrSjgyVGo?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 13:54:45 GMT",
+      "text": "A softer dollar makes gold cheaper for foreign buyers and tends to lift XAU/USD.",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSE9KWURWTWhld3ZueDVKdkVvTU1nRmJxYnE0U21kcjJNdVpyR1NWVHhreFl4bWlCYjlDQzNpMk9SLW1HTEhGZ0thMmlWbEZ4OFQ3ZExnWXZqcTFPQUQ5SUtvYVB3WHo0UmxxV2pQdW9nOVJHSXBQTHQtOGJjN1pWX0RXVWRnTEIzc0hOdFVUM0lrUDhsQjZ1T1NqX0xibV9jZ0RySFYyYVFIUy1OTnZaMUloeThPWkE1Vll3?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 20:37:01 GMT",
       "source": "Kitco",
       "isLive": true,
       "coverage": 1
@@ -145,30 +157,6 @@
       "coverage": 1
     },
     {
-      "title": "Gold near one-month low as US rate-hike bets persist despite soft inflation data",
-      "sentiment": "bear",
-      "kind": "driver",
-      "impact": 2,
-      "text": "Rising rate-hike expectations raise the opportunity cost of holding non-yielding gold and support the dollar — bearish.",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
-      "pubDate": "Wed, 23 Dec 2026 20:05:22 GMT",
-      "source": "Reuters",
-      "isLive": true,
-      "coverage": 2
-    },
-    {
-      "title": "Gold and silver gain as U.S. dollar eases, equities rally in Christmas Eve trading – Kitco PM Report",
-      "sentiment": "bull",
-      "kind": "driver",
-      "impact": 2,
-      "text": "A softer dollar makes gold cheaper for foreign buyers and tends to lift XAU/USD.",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSE9KWURWTWhld3ZueDVKdkVvTU1nRmJxYnE0U21kcjJNdVpyR1NWVHhreFl4bWlCYjlDQzNpMk9SLW1HTEhGZ0thMmlWbEZ4OFQ3ZExnWXZqcTFPQUQ5SUtvYVB3WHo0UmxxV2pQdW9nOVJHSXBQTHQtOGJjN1pWX0RXVWRnTEIzc0hOdFVUM0lrUDhsQjZ1T1NqX0xibV9jZ0RySFYyYVFIUy1OTnZaMUloeThPWkE1Vll3?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 20:37:01 GMT",
-      "source": "Kitco",
-      "isLive": true,
-      "coverage": 1
-    },
-    {
       "title": "Beyond Fed Rate Hikes: Why Gold ETFs Are Still Worth Buying",
       "sentiment": "neutral",
       "kind": "driver",
@@ -177,6 +165,30 @@
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtN1B0ZGxhYUJpUWZkMDlrQnJGMzhBMGVldWFWUmhJUEc3MTFhNW1kb3BPeWtjZ1RjZnBBaEx2QVJocmtTN2p0ajBTZXY0NWx4QjFZeDdOSlc3LVlfOHZfV0p2MVRZaTduQmhqa3pFbGtDVkUwRlh2VXJNZGpDUjQ?oc=5",
       "pubDate": "Thu, 24 Dec 2026 15:10:00 GMT",
       "source": "Yahoo Finance Australia",
+      "isLive": true,
+      "coverage": 1
+    },
+    {
+      "title": "Gold and Silver Extend Recovery as Dollar Eases: 7 outlets compared",
+      "sentiment": "bull",
+      "kind": "driver",
+      "impact": 2,
+      "text": "A softer dollar makes gold cheaper for foreign buyers and tends to lift XAU/USD.",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNYnVXOFZRY1hGX1FVaTF4R1FEakI3Si1hWlRXdnJHYUNwbFZLWHQ3Yno4NTJldFFOTlJxbDdxT3FDWHNaQVpRdjgyemlRWmVBTlhNOEpUWDNIQ0FOUm1BdlA2cVZUQThHSzZaM19uOXg4YUhBMzl3WjVITjhmVE1faTNQNVpRb1p4ZzA2b0ZlNTY4Rk80TG4zaldKMDVaajRGckpnMWFpaUpkMUI5aTdTVmpocTY4MnZncGNfbzV3?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 04:31:44 GMT",
+      "source": "NewsCord",
+      "isLive": true,
+      "coverage": 1
+    },
+    {
+      "title": "Banks predict jump in gold price as government deficits rise",
+      "sentiment": "bull",
+      "kind": "driver",
+      "impact": 2,
+      "text": "Concerns about US fiscal health support gold as a hedge.",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaU1JVGc0SG9vSEUtZVB5dDdzbWd4eEZOTlhxcUQ1MkJITm1HTEhEX2VIQXluZm1rS1hUN3FSSFZXQUxuMmFpRk53NVgzTEk0V2hPWGh0NGR3Vnp1aGpzYzV6RFM1YzhmRVJJeW5Qd2VWemFFLTZySzNLOE9BZE91NUlkd05TU09nbmlfNHhQTWt3WjBRbTdVNDcySmlFV0I5NHY5VGNn?oc=5",
+      "pubDate": "Thu, 24 Dec 2026 10:00:00 GMT",
+      "source": "The Telegraph",
       "isLive": true,
       "coverage": 1
     },
