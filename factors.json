@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-26T14:46:27.891Z",
+  "generatedAt": "2026-12-26T19:58:51.003Z",
   "bias": {
     "score": -12,
     "label": "Mixed / Neutral",
@@ -11,7 +11,7 @@
   "market": {
     "gold": {
       "price": 3636.98999,
-      "asOf": "2026-12-26T14:46:27.427Z"
+      "asOf": "2026-12-26T19:58:50.474Z"
     },
     "realYield10": {
       "value": 2.86,
@@ -109,26 +109,26 @@
   ],
   "live": [
     {
-      "title": "Newmont (NEM) Could Be 63% Overvalued On Gold Price Rebound And Margin Debate",
+      "title": "Gold Price May Rebound in 2027, Say Goldman Sachs, BoFA, UBS, and Deutsche Bank",
       "sentiment": "bull",
       "kind": "price",
       "impact": 1,
       "text": "Gold's price is rising. This describes the outcome rather than a cause, so it is not counted in the bias score.",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSWh2T2xlZEU3ckkzbm9nSXVYb0V2TWd6OHdSTFNCeW5ZSTRlM3ZsZWp4NmRSdWdyRXlPeGdFZnBGVTAwTkM3NkNTckd3TkdfZGVFeUlSdjUxS1d5SHBsRGRxZUJKaWxzUklWR1V2YUx1YVJsZFg1S1JCU0J0WjdtUHh5QnZmdUR4TnRjSGlBZGNtOHA4Z0d0M3NIM2Y?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 07:09:00 GMT",
-      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaU9KSGFleWFudDg1N0xXbWtPUVdscUVwWGVrckd1Q0UxZnhObF9kdjRDOWRUMkg4ZDBkNkd1c2J0Z3ZJZTV3QmhfTjN2d0Q3SmpFS1VkUjBmUEwwaDMxOHZjNzE4X1V4ZlFweXZGeVJVczRydWNGekpaU3Q2QVAzd09NVlNIUGhQemRwUm5aV1YzTHRyUzNUUXRtN3hNSFhYakltV21PdmJ4SXF3c0I2ZUZndlA3TE5FMkhVbXlxXzYwQkN4dHB1SXFFdFpYZFZ0?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 15:30:06 GMT",
+      "source": "Benzinga",
       "isLive": true,
-      "coverage": 2
+      "coverage": 1
     },
     {
-      "title": "Shafaq News..Gold prices fall in Baghdad, Erbil",
+      "title": "Gold prices in Egypt fall EGP 180 in one week: Gold Bullion",
       "sentiment": "bear",
       "kind": "price",
       "impact": 1,
       "text": "Gold's price is falling. This describes the outcome rather than a cause, so it is not counted in the bias score.",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqS1JFMmFSTXdsZ0phQTdiZGVEZENfWHQweV90bloySEVTaVp4clpzTEc5NHpYeFdEWXE1R3ZjemcxT1gwaTRSaUJQWjhVM0N3SElHTHRYSWsxMlhheWxpRmtLSzBPNG5DakNaNjhyWkJjR2hyakE?oc=5",
-      "pubDate": "Sat, 26 Dec 2026 09:07:21 GMT",
-      "source": "شفق نيوز",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZXBUbGhLaHllNlU0QV9rWmctZ1FCOG9LN2hoTkNDTXRmZllwSlZmVFpmY0JweFhOSGd0VDNtM3g4Y2xzUmQxUTVpejZ3VzM0MEN3SDhHWjBZWVUyaU83MzYxQXNvN1NwWERyZEtKbGNEOTEwcEVJZnlVQ1ZnVk9ERUszSzRaU1RwMmxSS0lCNlhGQklRQjBidUFaQWFVdw?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 17:12:02 GMT",
+      "source": "Daily News Egypt",
       "isLive": true,
       "coverage": 1
     }
