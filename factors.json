@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-26T05:15:38.851Z",
+  "generatedAt": "2026-12-26T14:46:27.891Z",
   "bias": {
-    "score": -10,
+    "score": -12,
     "label": "Mixed / Neutral",
-    "bullWeight": 9,
-    "bearWeight": 11,
-    "driversCounted": 6
+    "bullWeight": 7,
+    "bearWeight": 9,
+    "driversCounted": 4
   },
   "market": {
     "gold": {
       "price": 3636.98999,
-      "asOf": "2026-12-26T05:15:38.417Z"
+      "asOf": "2026-12-26T14:46:27.427Z"
     },
     "realYield10": {
       "value": 2.86,
@@ -48,7 +48,7 @@
     "fedTarget": {
       "low": 4,
       "high": 4.25,
-      "asOf": "2026-12-25"
+      "asOf": "2026-12-26"
     }
   },
   "evergreen": [
@@ -109,54 +109,6 @@
   ],
   "live": [
     {
-      "title": "Beyond Fed Rate Hikes: Why Gold ETFs Are Still Worth Buying - TalkMarkets",
-      "sentiment": "neutral",
-      "kind": "driver",
-      "impact": 2,
-      "text": "Headline mixes bullish and bearish signals that roughly offset: Rising ETF holdings show investment demand for gold. But: Rate hikes raise the opportunity cost of holding non-yielding gold.",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1uLUdNMlVSMmlKZzNDN0E0bUJmd3k4RXNlU0p4eFcyVEYtdDZIZzNuRk56aHVlUzVJY05B?oc=5",
-      "pubDate": "Sat, 26 Dec 2026 01:00:00 GMT",
-      "source": "Howl.link",
-      "isLive": true,
-      "coverage": 1
-    },
-    {
-      "title": "Gold And A Softer Dollar Make These 3 Funds A Stranger Match Than You Think",
-      "sentiment": "bull",
-      "kind": "driver",
-      "impact": 2,
-      "text": "A softer dollar makes gold cheaper for foreign buyers and tends to lift XAU/USD.",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxON0V1U2NIWlZoVk1MUjJMY1VkaWd4SnY4VFU0bmN5WHMyM2JoYUhWdEgxajN0eDMwOHh2N1VGNU5JUms2VmRJTmlLdURmVEI2czU5WVlDWm90cXZzSnFBbEJVSFY5aC0zdFYwZTA0UTR4SXVQSjRPZ1M2MlBvV0p6Ny1jS2NPMXJoT1RsM296Y3dwX3pUd3VieGNsRHc?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 12:09:12 GMT",
-      "source": "Yahoo Finance",
-      "isLive": true,
-      "coverage": 1
-    },
-    {
-      "title": "Gold and silver extend gains as dollar eases, U.S.-China trade truce lifts Christmas Eve markets – Kitco AM Report",
-      "sentiment": "neutral",
-      "kind": "driver",
-      "impact": 2,
-      "text": "Headline mixes bullish and bearish signals that roughly offset: A softer dollar makes gold cheaper for foreign buyers and tends to lift XAU/USD. But: De-escalation reduces the safe-haven risk premium in gold.",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSDR6aUFoa0VMd1dxRlhic0JSOXJoSTJSUlJtbUFLcTh5Y1NGalM5UjdkVC0xZWN4UnRHckR4bVhIZDNTZTBjcFV1ZFJxOVV1NkFEbmZhOEZPam5iWUdZU2xGQU03T0dKRjJEbTM2dVpLTERtYVpHOHR5VEFael9Tc2Z0b2FSVW9FejFYWTZEYjdqS3NWRzNGY01RQlBFWkdKT0RqSmVNZVVkc0ZCVDFrSjgyVGo?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 13:54:45 GMT",
-      "source": "Kitco",
-      "isLive": true,
-      "coverage": 1
-    },
-    {
-      "title": "Gold trades 33% below its 2026 record as Fed rate hikes weigh",
-      "sentiment": "bear",
-      "kind": "driver",
-      "impact": 2,
-      "text": "Rate hikes raise the opportunity cost of holding non-yielding gold.",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSk1IbUJTczZua0pSdjhweV9HVTZ6SDRLcG82bXZQOWtkVHJQWFJLVWlDRmh1d0dNM3NBbzh6b0RHZXVtZFRZMlRiRGxoZmcxMEVHRnNVNHpyb3hCQUZLRlNLUWgxZFdYUUdSblc5UDFKcFItTTVEcnBUMVJNWnVCNEpxVkU2UGx2SmNrR2JlUjI?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 14:01:57 GMT",
-      "source": "PrimeXBT",
-      "isLive": true,
-      "coverage": 1
-    },
-    {
       "title": "Newmont (NEM) Could Be 63% Overvalued On Gold Price Rebound And Margin Debate",
       "sentiment": "bull",
       "kind": "price",
@@ -169,14 +121,14 @@
       "coverage": 2
     },
     {
-      "title": "Gold Falls Over 16% This Year, Biggest Annual Drop in 13 Years, Yet Goldman Sachs and UBS See $4,650–$5,000 an Ounce by 2027",
+      "title": "Shafaq News..Gold prices fall in Baghdad, Erbil",
       "sentiment": "bear",
       "kind": "price",
       "impact": 1,
       "text": "Gold's price is falling. This describes the outcome rather than a cause, so it is not counted in the bias score.",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KREJMUlNVOWNFYXo2ZEFwVjB0M01oUGNCUmI1VV9DNXRMeDNBdy1oVHVCRnFoa0dSVDdCSUtvWnR0OWU5cFdTUTNkeGRsYnBuMEItRHYzUWhtbldxN2tfSW93cjVYZFFBQWxSamhxbGxJYTN5a1E?oc=5",
-      "pubDate": "Sat, 26 Dec 2026 00:55:00 GMT",
-      "source": "BigGo Finance",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBqS1JFMmFSTXdsZ0phQTdiZGVEZENfWHQweV90bloySEVTaVp4clpzTEc5NHpYeFdEWXE1R3ZjemcxT1gwaTRSaUJQWjhVM0N3SElHTHRYSWsxMlhheWxpRmtLSzBPNG5DakNaNjhyWkJjR2hyakE?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 09:07:21 GMT",
+      "source": "شفق نيوز",
       "isLive": true,
       "coverage": 1
     }
