@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-26T19:58:51.003Z",
+  "generatedAt": "2026-12-26T23:33:06.897Z",
   "bias": {
     "score": -12,
     "label": "Mixed / Neutral",
@@ -11,7 +11,7 @@
   "market": {
     "gold": {
       "price": 3636.98999,
-      "asOf": "2026-12-26T19:58:50.474Z"
+      "asOf": "2026-12-26T23:33:06.436Z"
     },
     "realYield10": {
       "value": 2.86,
@@ -121,14 +121,14 @@
       "coverage": 1
     },
     {
-      "title": "Gold prices in Egypt fall EGP 180 in one week: Gold Bullion",
+      "title": "Egypt’s 21-Karat Gold Price Falls 3.1% in Second Straight Week to 5,630 Pounds: how 5 outlets framed it",
       "sentiment": "bear",
       "kind": "price",
       "impact": 1,
       "text": "Gold's price is falling. This describes the outcome rather than a cause, so it is not counted in the bias score.",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZXBUbGhLaHllNlU0QV9rWmctZ1FCOG9LN2hoTkNDTXRmZllwSlZmVFpmY0JweFhOSGd0VDNtM3g4Y2xzUmQxUTVpejZ3VzM0MEN3SDhHWjBZWVUyaU83MzYxQXNvN1NwWERyZEtKbGNEOTEwcEVJZnlVQ1ZnVk9ERUszSzRaU1RwMmxSS0lCNlhGQklRQjBidUFaQWFVdw?oc=5",
-      "pubDate": "Sat, 26 Dec 2026 17:12:02 GMT",
-      "source": "Daily News Egypt",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORjdPU2IxbTkwaUtRczBwbEUwTDRDNFo4RTdTWDRUS3ozWUM1ai1Sa0tBcUZrMjRFY3NSdUpWem1EWTFhUC1xZXNjQ1hkaGhUX25nWG1GSVgwSTZJTzlMVHNWaW84WTc5a0tpNXduci1OMFAzai1rTnF2dVVRUU9XTUYxcHlSaDBHNXB1VUxpM1MyQm1Vdmx5VkNzcm9kQXRKUDV1Yk1RZVQwV3p5NHRaazlKcGU3V1JCakphQ3lpLUs2aFNNdkFQSnVOMA?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 18:23:59 GMT",
+      "source": "NewsCord",
       "isLive": true,
       "coverage": 1
     }
