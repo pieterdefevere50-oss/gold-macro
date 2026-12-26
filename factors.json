@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-25T21:11:33.158Z",
+  "generatedAt": "2026-12-26T05:15:38.851Z",
   "bias": {
-    "score": -15,
+    "score": -10,
     "label": "Mixed / Neutral",
-    "bullWeight": 11,
-    "bearWeight": 15,
-    "driversCounted": 9
+    "bullWeight": 9,
+    "bearWeight": 11,
+    "driversCounted": 6
   },
   "market": {
     "gold": {
       "price": 3636.98999,
-      "asOf": "2026-12-25T21:11:32.709Z"
+      "asOf": "2026-12-26T05:15:38.417Z"
     },
     "realYield10": {
       "value": 2.86,
@@ -109,14 +109,14 @@
   ],
   "live": [
     {
-      "title": "Gold heads for third straight weekly loss on Fed rate hike concerns",
-      "sentiment": "bear",
+      "title": "Beyond Fed Rate Hikes: Why Gold ETFs Are Still Worth Buying - TalkMarkets",
+      "sentiment": "neutral",
       "kind": "driver",
       "impact": 2,
-      "text": "Rate hikes raise the opportunity cost of holding non-yielding gold.",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT1Q5MHIycmMtdDdYcWY5RVNBNlhMWmlRWWdDMmZ4UW5YMVlNc3FoWnZCVjVUajFuWm0yQml0MWFxRWtZQWZSWXVDejh4S1B1QV9rTGtDa3VRdHVHVWV2WHFDdloxaFhkSzRuMDRXT1pralVCekVQREQwWUU3bGxlbl9n0gGHAUFVX3lxTFBUVWEtb01HaTVoOFhaeTZjSHlHUjRhcFNtbGVIWUgyeENqc3JnVjNEOGdzWDlZYzFldEEyckRweEViMXMxOUY5RGtFc090SG9uRzdXVWoxUXc5emZiaFlWTWpsT2N4ZW5tVXd3cDRuZ19zbzUzTXVVY05zWlF1MDZLTk9TZUVQSQ?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 04:29:00 GMT",
-      "source": "CNBC",
+      "text": "Headline mixes bullish and bearish signals that roughly offset: Rising ETF holdings show investment demand for gold. But: Rate hikes raise the opportunity cost of holding non-yielding gold.",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1uLUdNMlVSMmlKZzNDN0E0bUJmd3k4RXNlU0p4eFcyVEYtdDZIZzNuRk56aHVlUzVJY05B?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 01:00:00 GMT",
+      "source": "Howl.link",
       "isLive": true,
       "coverage": 1
     },
@@ -133,30 +133,6 @@
       "coverage": 1
     },
     {
-      "title": "Gold trades 33% below its 2026 record as Fed rate hikes weigh",
-      "sentiment": "bear",
-      "kind": "driver",
-      "impact": 2,
-      "text": "Rate hikes raise the opportunity cost of holding non-yielding gold.",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSk1IbUJTczZua0pSdjhweV9HVTZ6SDRLcG82bXZQOWtkVHJQWFJLVWlDRmh1d0dNM3NBbzh6b0RHZXVtZFRZMlRiRGxoZmcxMEVHRnNVNHpyb3hCQUZLRlNLUWgxZFdYUUdSblc5UDFKcFItTTVEcnBUMVJNWnVCNEpxVkU2UGx2SmNrR2JlUjI?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 14:01:57 GMT",
-      "source": "PrimeXBT",
-      "isLive": true,
-      "coverage": 1
-    },
-    {
-      "title": "Gold price falls as US rate-hike bets persist despite soft inflation data",
-      "sentiment": "bear",
-      "kind": "driver",
-      "impact": 2,
-      "text": "Rising rate-hike expectations raise the opportunity cost of holding non-yielding gold and support the dollar — bearish.",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSWVtLV9McUhvTGxSc2xiSWoteTJoOU1UZEE5Qmttb2hNTlh0SEFLdVV1Q3pEWHl5ZjZmN01Va1Q0UUpTNkI4SGhDSkZvNkkyYUI4V19qZ25jbC1Qd2xqcFpqVE5aY3l3Sksxa0hlZGkyYWF2UmZaSmROa0VzZVo0ZFFoTFJpNkVTUUFlRXctbHFkWVUwTHgzY29yUlZKeTQ0V2lj?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 05:04:47 GMT",
-      "source": "Mining.com",
-      "isLive": true,
-      "coverage": 1
-    },
-    {
       "title": "Gold and silver extend gains as dollar eases, U.S.-China trade truce lifts Christmas Eve markets – Kitco AM Report",
       "sentiment": "neutral",
       "kind": "driver",
@@ -169,14 +145,14 @@
       "coverage": 1
     },
     {
-      "title": "Banks predict jump in gold price as government deficits rise",
-      "sentiment": "bull",
+      "title": "Gold trades 33% below its 2026 record as Fed rate hikes weigh",
+      "sentiment": "bear",
       "kind": "driver",
       "impact": 2,
-      "text": "Concerns about US fiscal health support gold as a hedge.",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaU1JVGc0SG9vSEUtZVB5dDdzbWd4eEZOTlhxcUQ1MkJITm1HTEhEX2VIQXluZm1rS1hUN3FSSFZXQUxuMmFpRk53NVgzTEk0V2hPWGh0NGR3Vnp1aGpzYzV6RFM1YzhmRVJJeW5Qd2VWemFFLTZySzNLOE9BZE91NUlkd05TU09nbmlfNHhQTWt3WjBRbTdVNDcySmlFV0I5NHY5VGNn?oc=5",
-      "pubDate": "Thu, 24 Dec 2026 10:00:00 GMT",
-      "source": "The Telegraph",
+      "text": "Rate hikes raise the opportunity cost of holding non-yielding gold.",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSk1IbUJTczZua0pSdjhweV9HVTZ6SDRLcG82bXZQOWtkVHJQWFJLVWlDRmh1d0dNM3NBbzh6b0RHZXVtZFRZMlRiRGxoZmcxMEVHRnNVNHpyb3hCQUZLRlNLUWgxZFdYUUdSblc5UDFKcFItTTVEcnBUMVJNWnVCNEpxVkU2UGx2SmNrR2JlUjI?oc=5",
+      "pubDate": "Fri, 25 Dec 2026 14:01:57 GMT",
+      "source": "PrimeXBT",
       "isLive": true,
       "coverage": 1
     },
@@ -193,16 +169,16 @@
       "coverage": 2
     },
     {
-      "title": "Could Gold Fall Below $3,100 in 2027? World Gold Council Outlines the Risks",
+      "title": "Gold Falls Over 16% This Year, Biggest Annual Drop in 13 Years, Yet Goldman Sachs and UBS See $4,650–$5,000 an Ounce by 2027",
       "sentiment": "bear",
       "kind": "price",
       "impact": 1,
       "text": "Gold's price is falling. This describes the outcome rather than a cause, so it is not counted in the bias score.",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNTFWZ2hLNW96b0hqNnFBZXZlb0RWUnRFWm5xOV81czl6cjY1eXM0VE02V2NTZmdpUnkwSTZlNmpDUzB2LXFWX3lFLWF1cmJDUHNIMlExN1pLVVFwaDJGcEVJendJMWs0RmlKeWFWeDE5enNuUElyNVluc0tybURHV1NLamRlT3NNc0JpdDJrOW5iZEw4RXQwQUIyU2V6OHNTdWliUGxwUGhJZ0FTRkNkWg?oc=5",
-      "pubDate": "Fri, 25 Dec 2026 18:16:02 GMT",
-      "source": "CryptoRank",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1KREJMUlNVOWNFYXo2ZEFwVjB0M01oUGNCUmI1VV9DNXRMeDNBdy1oVHVCRnFoa0dSVDdCSUtvWnR0OWU5cFdTUTNkeGRsYnBuMEItRHYzUWhtbldxN2tfSW93cjVYZFFBQWxSamhxbGxJYTN5a1E?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 00:55:00 GMT",
+      "source": "BigGo Finance",
       "isLive": true,
-      "coverage": 2
+      "coverage": 1
     }
   ],
   "errors": []
