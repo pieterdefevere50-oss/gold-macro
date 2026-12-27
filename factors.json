@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-27T15:12:00.697Z",
+  "generatedAt": "2026-12-27T20:28:36.779Z",
   "bias": {
     "score": -30,
     "label": "Bearish",
@@ -11,7 +11,7 @@
   "market": {
     "gold": {
       "price": 3636.98999,
-      "asOf": "2026-12-27T15:12:00.247Z"
+      "asOf": "2026-12-27T20:28:36.196Z"
     },
     "realYield10": {
       "value": 2.86,
@@ -121,14 +121,14 @@
       "coverage": 1
     },
     {
-      "title": "Gold Crashes, Copper Holds: How To Play Commodities Amid The Rate Hike Cycle In 2027?",
+      "title": "Gold drifts higher as dollar rally pauses",
       "sentiment": "bear",
       "kind": "driver",
       "impact": 2,
-      "text": "Rate hikes raise the opportunity cost of holding non-yielding gold.",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYVRVck14amFjejBhV2JUdkswdTRMdUFqZ1R3VC1Zb2wwX2lrODU4WlVKZEZ2QzJUYUd3UmgwMFdYZkx0ZWVpTmthWHg2TTA0RE4tODVGWkFBVW5hYUwzVGpJcldUWHlnbWxjT25hVTJfT0l3SklBZXo2VFNJYnBlVjJMRERpZWNVYzRMcGR0TS1zR0JsTHRYRlN6dGcteHgzMHIxeWJkYTQxS0FjVThVUEN6MHJUWjlCOVhuTlo0NkprTl9u0gHMAUFVX3lxTFBpX1dwZjZsS2VqcHBpdW5fa052c3B1MU0xbnFkUFdjZGxvcGM5YTA5Q3FfX3lXZUM3cUkweTExSV9sTDl1cGRNdE9FSnRTTC1ES25oUTN6UVhxN0h5dlMtcjM2NlRsd3NTT3UtdFlBb3c0QW1Ybk1LRnRfbndqS2dnLVhCVnhrWUNSby1WSmh1RkxoVndMR0oxb2tURDR3UzNIUU54SGtQTmt4VzdZN1o5bzZVNnlhUGRZMVRfWVpzajYtZldJV1JDLW81Vg?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 08:41:42 GMT",
-      "source": "NDTV Profit",
+      "text": "A stronger dollar makes gold pricier for foreign buyers and tends to weigh on XAU/USD.",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBOUzhSOUlMdnAtSnhfWTdEUVNUWldPR1V3SGVnNFNzTkxqbDYtaXd1Rk1QRlZ2UUw4Zk1RcmhZd1E3TTcwUjZSaTRjMGJxNnFB?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 16:08:46 GMT",
+      "source": "The Edge Malaysia",
       "isLive": true,
       "coverage": 1
     },
