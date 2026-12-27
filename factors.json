@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-26T23:33:06.897Z",
+  "generatedAt": "2026-12-27T05:00:29.315Z",
   "bias": {
-    "score": -12,
-    "label": "Mixed / Neutral",
+    "score": -22,
+    "label": "Bearish",
     "bullWeight": 7,
-    "bearWeight": 9,
-    "driversCounted": 4
+    "bearWeight": 11,
+    "driversCounted": 5
   },
   "market": {
     "gold": {
       "price": 3636.98999,
-      "asOf": "2026-12-26T23:33:06.436Z"
+      "asOf": "2026-12-27T05:00:28.794Z"
     },
     "realYield10": {
       "value": 2.86,
@@ -109,6 +109,18 @@
   ],
   "live": [
     {
+      "title": "Why Can Gold and the US Dollar Rise at the Same Time? for TVC:GOLD by KABHI_TA_TRADING",
+      "sentiment": "bear",
+      "kind": "driver",
+      "impact": 2,
+      "text": "A stronger dollar makes gold pricier for foreign buyers and tends to weigh on XAU/USD.",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWHVnenF5R0tucFNEdlNINEY5R19YYXNmQ01VRk9DbFlRT1dBVXFjNHhFZUp4YlB3ckZNRV9YY0dZS3gta2FVTzRmSFJyeDdLR3huRTNkQ2pfelJhb0w4WU9VS21HTDh2WjdjcmgzQ2FOMmRyZmRKUlRyb3l5Q2dzVWR6NXdEWVliNDNHNGkxWGFHWTNobk4tcC1yVVFJQ25wOFJR?oc=5",
+      "pubDate": "Sun, 27 Dec 2026 02:49:52 GMT",
+      "source": "TradingView",
+      "isLive": true,
+      "coverage": 1
+    },
+    {
       "title": "Gold Price May Rebound in 2027, Say Goldman Sachs, BoFA, UBS, and Deutsche Bank",
       "sentiment": "bull",
       "kind": "price",
@@ -121,14 +133,14 @@
       "coverage": 1
     },
     {
-      "title": "Egypt’s 21-Karat Gold Price Falls 3.1% in Second Straight Week to 5,630 Pounds: how 5 outlets framed it",
+      "title": "Gold prices in Egypt fall EGP 180 in one week: Gold Bullion",
       "sentiment": "bear",
       "kind": "price",
       "impact": 1,
       "text": "Gold's price is falling. This describes the outcome rather than a cause, so it is not counted in the bias score.",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORjdPU2IxbTkwaUtRczBwbEUwTDRDNFo4RTdTWDRUS3ozWUM1ai1Sa0tBcUZrMjRFY3NSdUpWem1EWTFhUC1xZXNjQ1hkaGhUX25nWG1GSVgwSTZJTzlMVHNWaW84WTc5a0tpNXduci1OMFAzai1rTnF2dVVRUU9XTUYxcHlSaDBHNXB1VUxpM1MyQm1Vdmx5VkNzcm9kQXRKUDV1Yk1RZVQwV3p5NHRaazlKcGU3V1JCakphQ3lpLUs2aFNNdkFQSnVOMA?oc=5",
-      "pubDate": "Sat, 26 Dec 2026 18:23:59 GMT",
-      "source": "NewsCord",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZXBUbGhLaHllNlU0QV9rWmctZ1FCOG9LN2hoTkNDTXRmZllwSlZmVFpmY0JweFhOSGd0VDNtM3g4Y2xzUmQxUTVpejZ3VzM0MEN3SDhHWjBZWVUyaU83MzYxQXNvN1NwWERyZEtKbGNEOTEwcEVJZnlVQ1ZnVk9ERUszSzRaU1RwMmxSS0lCNlhGQklRQjBidUFaQWFVdw?oc=5",
+      "pubDate": "Sat, 26 Dec 2026 17:12:02 GMT",
+      "source": "Daily News Egypt",
       "isLive": true,
       "coverage": 1
     }
