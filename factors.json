@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-28T05:34:22.913Z",
+  "generatedAt": "2026-12-28T18:46:56.599Z",
   "bias": {
     "score": -30,
     "label": "Bearish",
@@ -10,8 +10,8 @@
   },
   "market": {
     "gold": {
-      "price": 3602.780029,
-      "asOf": "2026-12-28T05:34:22.405Z"
+      "price": 3586.600098,
+      "asOf": "2026-12-28T18:46:30.736Z"
     },
     "realYield10": {
       "value": 2.86,
@@ -48,7 +48,7 @@
     "fedTarget": {
       "low": 4,
       "high": 4.25,
-      "asOf": "2026-12-27"
+      "asOf": "2026-12-28"
     }
   },
   "evergreen": [
@@ -118,7 +118,8 @@
       "pubDate": "Mon, 28 Dec 2026 00:04:00 GMT",
       "source": "Bangkok Post",
       "isLive": true,
-      "coverage": 1
+      "coverage": 1,
+      "stale": true
     },
     {
       "title": "Gold slips as firm dollar, Fed rate-hike bets weigh",
@@ -130,7 +131,8 @@
       "pubDate": "Mon, 28 Dec 2026 04:09:32 GMT",
       "source": "bfsi.economictimes.indiatimes.com",
       "isLive": true,
-      "coverage": 1
+      "coverage": 1,
+      "stale": true
     },
     {
       "title": "Gold price falls below Tk 200,000 per bhari once again",
@@ -142,7 +144,8 @@
       "pubDate": "Mon, 28 Dec 2026 04:10:00 GMT",
       "source": "New Age BD",
       "isLive": true,
-      "coverage": 1
+      "coverage": 1,
+      "stale": true
     },
     {
       "title": "Gold Loses Shine: Yellow Metal Prices Fall By Rs 1,200; Silver Slumps By Nearly Rs 1,900",
@@ -154,8 +157,11 @@
       "pubDate": "Mon, 28 Dec 2026 04:10:32 GMT",
       "source": "NDTV Profit",
       "isLive": true,
-      "coverage": 1
+      "coverage": 1,
+      "stale": true
     }
   ],
-  "errors": []
+  "errors": [
+    "news: HTTP 503"
+  ]
 }
