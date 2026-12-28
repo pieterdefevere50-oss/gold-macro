@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-27T20:28:36.779Z",
+  "generatedAt": "2026-12-28T05:34:22.913Z",
   "bias": {
     "score": -30,
     "label": "Bearish",
@@ -10,8 +10,8 @@
   },
   "market": {
     "gold": {
-      "price": 3636.98999,
-      "asOf": "2026-12-27T20:28:36.196Z"
+      "price": 3602.780029,
+      "asOf": "2026-12-28T05:34:22.405Z"
     },
     "realYield10": {
       "value": 2.86,
@@ -109,50 +109,50 @@
   ],
   "live": [
     {
-      "title": "Why Can Gold and the US Dollar Rise at the Same Time? for TVC:GOLD by KABHI_TA_TRADING",
+      "title": "Gold weakens as US inflation keeps rate hikes in play",
       "sentiment": "bear",
       "kind": "driver",
       "impact": 2,
-      "text": "A stronger dollar makes gold pricier for foreign buyers and tends to weigh on XAU/USD.",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWHVnenF5R0tucFNEdlNINEY5R19YYXNmQ01VRk9DbFlRT1dBVXFjNHhFZUp4YlB3ckZNRV9YY0dZS3gta2FVTzRmSFJyeDdLR3huRTNkQ2pfelJhb0w4WU9VS21HTDh2WjdjcmgzQ2FOMmRyZmRKUlRyb3l5Q2dzVWR6NXdEWVliNDNHNGkxWGFHWTNobk4tcC1yVVFJQ25wOFJR?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 02:49:52 GMT",
-      "source": "TradingView",
+      "text": "Rate hikes raise the opportunity cost of holding non-yielding gold.",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdlFMZi15a1VPdnJtQmFTbVI2eWJ1NmJMOUJJeHNmSVRkcTVNaEVvOEMwbHVYV3M4QmRoaWQxSlhvU01tUHl2c0NvSVZ4dlctbEFySjVtb0NPMEJTdGZSMUV1OHNlQXBzMGFJRm1CTUpHWHdXZS1jZVZsUk1mLU52ZDJKcFF0dWpGM1ppR3VjY2VmYVk5TXgwYnRTVTV6NWVORU1UWl9mUG02UQ?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 00:04:00 GMT",
+      "source": "Bangkok Post",
       "isLive": true,
       "coverage": 1
     },
     {
-      "title": "Gold drifts higher as dollar rally pauses",
+      "title": "Gold slips as firm dollar, Fed rate-hike bets weigh",
       "sentiment": "bear",
       "kind": "driver",
       "impact": 2,
-      "text": "A stronger dollar makes gold pricier for foreign buyers and tends to weigh on XAU/USD.",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBOUzhSOUlMdnAtSnhfWTdEUVNUWldPR1V3SGVnNFNzTkxqbDYtaXd1Rk1QRlZ2UUw4Zk1RcmhZd1E3TTcwUjZSaTRjMGJxNnFB?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 16:08:46 GMT",
-      "source": "The Edge Malaysia",
+      "text": "Rising rate-hike expectations raise the opportunity cost of holding non-yielding gold and support the dollar — bearish.",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQeFRKVnRmM1dnMHJ5YkREQ0RWdlNodHdRNy1yMy1ZUHRmY3pZcnhHMExOR0hiMVI0emgzWExEUTBGakkxTkRhRzhGeTRuZXZoNXRlTzh3ODZjOVBHZUxFNzVwUVAxdHRneExRTndjcWpnZ1hGU1hRRVBtRU9RVTJ0bWZhendtdWt3NERfcjFTZU9sN3FINDdyQ1pVX0g4Y25LMEpTN2tpWkVVSklKYWtDNVNXaXcxX1d1ZTVxckYyNXI2U2VRYnRZZzRzVFI0QUZSRUw2VXlMS2t2QUFXZi1qRmJIVWVhekk0Z3NKTjdLUU9RZkxLemY40gG2AUFVX3lxTE11V0w4dXJrd1lYUjRkQXk3V3l1SDROU1N6WkVoRURYMUUzU1hOVGVxb0ZUTkhlcFFzejZCYXdnV2diS0pJQ2RlUmUxTDVIR1Bsel9Ob3A3ekpiUnk1elBIdEZUbXpsN3REbmlObmNMcEVNc1NwSEpKTVlRRnJ0MjdPOEF3WlVaOVFiMkdmeUhfWlVwLWhlbi1QVnpKLVdfZ3Y4ZWd2dzNOdnVKMVNLbE1jdW1aYzR3?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 04:09:32 GMT",
+      "source": "bfsi.economictimes.indiatimes.com",
       "isLive": true,
       "coverage": 1
     },
     {
-      "title": "Gold, silver price prediction forecast 2027: Experts forecast rates for New Year as bullion rises before 2026 ends",
-      "sentiment": "bull",
+      "title": "Gold price falls below Tk 200,000 per bhari once again",
+      "sentiment": "bear",
       "kind": "price",
       "impact": 1,
-      "text": "Gold's price is rising. This describes the outcome rather than a cause, so it is not counted in the bias score.",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNdXloN3UzWGs3UnJscVRpV2FEWkFpNFc3bHpFYTNJaEZJQzN4TkRhQXRPYU4wWUhKWXhPMHRzcThZQUVTUFhVNGVNVzBxbWdESXJuOUlUa2NmdldzNjFYaG9xSDlYdmY5Q3lFQkRBenJQbGNocWtZdjJkTWliS29OMEZscmNocEpEQk9FOXo2MnAweW9PMWFLeU15QlVqWTFVZHVHdzI1YVV4NUZhanJOay1QaG9pc3pTUXZkckRHekFJWm1XTW52UFMyNjVuV252SmM4VVlRVVk4MEZtc2s1MFZ0MW5KcTZKZURwRWh5a0RqLTZMWjRad0pEVjVyVjRRVk5PTUhkb0dyczjSAZACQVVfeXFMT3VjWU5LLXZHbmh3a0Vqc1AyQTBRbDVJOWI5R3l1bDhVVXo4MHJfUy1WZFdkMW11VmV4RHpHLWVTZ0tYSC1JU3lfV0E5UzdoSy1xVXE2VHcySlRReUJnX3NtWWQxR3VPTGZuS2YyZkhjLTk4YU1zOExpeC1PeU14X2Y4cUN1cENyRWlYN25sZmdwcFZFSDNvZ0dyVFFEckU1X3hSM29uVkt6SzVzeEhKMEJ1eFVRYTRGNHRWY1BhMGJ2NjlCV2RyMkE4OGRrVXBSYkU5NmxBaGFRSW9XcnJOdHdyd25Dc0xvcmI2cU5KX1EzeGpnbTJrWjJrdmRySXhUVXdyTHdIUFJGa1ZzU19MS2s?oc=5",
-      "pubDate": "Sun, 27 Dec 2026 05:01:47 GMT",
-      "source": "Livemint",
+      "text": "Gold's price is falling. This describes the outcome rather than a cause, so it is not counted in the bias score.",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORFp2dTV1NXdEM2VWMmV1a0c1Tk1UbVRGcnNMVG5Vdnd6dHlZWlRUQkRNZzFlTlJLYVREQ0trR3V2dElQSUJJWVVLNDNTRWNoX09BWWFMMVdVOG40eW16T1NfaFJPdkxaeHhaa21tRmwwNVV5RUlUeF8wUmUtNi00VWUtR3hmbTFKU3pXV3lBWXp2VFBCNVNORl9Ic0RtY3c?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 04:10:00 GMT",
+      "source": "New Age BD",
       "isLive": true,
       "coverage": 1
     },
     {
-      "title": "Gold Price May Rebound in 2027, Say Goldman Sachs, BoFA, UBS, and Deutsche Bank",
-      "sentiment": "bull",
+      "title": "Gold Loses Shine: Yellow Metal Prices Fall By Rs 1,200; Silver Slumps By Nearly Rs 1,900",
+      "sentiment": "bear",
       "kind": "price",
       "impact": 1,
-      "text": "Gold's price is rising. This describes the outcome rather than a cause, so it is not counted in the bias score.",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaU9KSGFleWFudDg1N0xXbWtPUVdscUVwWGVrckd1Q0UxZnhObF9kdjRDOWRUMkg4ZDBkNkd1c2J0Z3ZJZTV3QmhfTjN2d0Q3SmpFS1VkUjBmUEwwaDMxOHZjNzE4X1V4ZlFweXZGeVJVczRydWNGekpaU3Q2QVAzd09NVlNIUGhQemRwUm5aV1YzTHRyUzNUUXRtN3hNSFhYakltV21PdmJ4SXF3c0I2ZUZndlA3TE5FMkhVbXlxXzYwQkN4dHB1SXFFdFpYZFZ0?oc=5",
-      "pubDate": "Sat, 26 Dec 2026 15:30:06 GMT",
-      "source": "Benzinga",
+      "text": "Gold's price is falling. This describes the outcome rather than a cause, so it is not counted in the bias score.",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaGJycHU2ZVcxZmthNDFHSkVkaXhiRXlOTnV3T0hhXzFGUk0zd1VjdEh6Wk5qbGF2Z05xYTV3STg5VmltaFkyYTZyR0ttR0tVU1hxeVhvNGlPVGhHdFVZSFdEU2h1MGxscTRmeHp6LVpOUExxZ0lfSy1ET3dWMURRRGJOSkZpd0tBeEVpNWFvZGtaZHQ0b3kxLVNNS0JvSlNoTlJYWUlrbEhmbDVSZjdKaWM0dGgwNUJvT09LNXpLOFAwV1p5eVZkX0930gHSAUFVX3lxTE5DcGxLUGpRTEVFRHYzaXo5LTJXWjBfQkkxdWlKZ3cyblVqdVlzSXFOYmExblZ3NHBHM0s2dWtFdlFtZ19YT1RGbDFxUGJTa3RrTHFSaVEwZ29yTUQxWFRRTlBYOWtkSDZqUEEtNnR2WjdFMTdEeWNFU2hzc1ZsdXM5WnpSOFhncVZ6cUloUldvUDFLbVRZRlFENXlnRGNxUWd1TkxDTmNVRHVXOHlnYnlXRWFkeTFsaWVoUlFiNGVlMHdiMTN5ZXc2WXI5R2NNa2VzZw?oc=5",
+      "pubDate": "Mon, 28 Dec 2026 04:10:32 GMT",
+      "source": "NDTV Profit",
       "isLive": true,
       "coverage": 1
     }
