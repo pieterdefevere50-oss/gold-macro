@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-29T22:04:33.274Z",
+  "generatedAt": "2026-12-30T05:40:21.294Z",
   "bias": {
-    "score": -25,
+    "score": -21,
     "label": "Bearish",
-    "bullWeight": 9,
-    "bearWeight": 15,
-    "driversCounted": 8
+    "bullWeight": 11,
+    "bearWeight": 17,
+    "driversCounted": 10
   },
   "market": {
     "gold": {
-      "price": 3542.929932,
-      "asOf": "2026-12-29T22:04:32.659Z"
+      "price": 3567.449951,
+      "asOf": "2026-12-30T05:40:20.786Z"
     },
     "realYield10": {
       "value": 2.87,
@@ -142,7 +142,31 @@
       "pubDate": "Tue, 29 Dec 2026 18:09:50 GMT",
       "source": "FXStreet",
       "isLive": true,
-      "coverage": 2
+      "coverage": 1
+    },
+    {
+      "title": "Gold falls toward $3,540, silver surrenders gains as U.S. dollar strengthens, Treasury yields climb – Kitco PM Report",
+      "sentiment": "bear",
+      "kind": "driver",
+      "impact": 2,
+      "text": "Rising Treasury yields increase the opportunity cost of holding non-yielding gold. A stronger dollar makes gold pricier for foreign buyers and tends to weigh on XAU/USD.",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYWhmWUtWYmE0NEZuV01HUW9CTmNBQ0ZzQUJOZ1JXWXc2cGRfTk83ZlZvT3ItZFVUd28yc2J2TFFyVDR3a2hXaHB5SngzcFRVUmVHYjhDRU1LbU9VMXZELWh5SFVjcTdfNE43ZmJjQzlUcFZ5SW5oV3Q4NEdtcVhySVAwOEhJXzgwTTQxeGs3aVhUZlY0cFJvaUE2eXMxQU9CeTNWRXYxTW5JbGNyQU15X0dJM1E?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 22:37:55 GMT",
+      "source": "Kitco",
+      "isLive": true,
+      "coverage": 1
+    },
+    {
+      "title": "Gold lost about 18% of its value over the year — why even the escalation of international conflicts is not saving the metal",
+      "sentiment": "bull",
+      "kind": "driver",
+      "impact": 2,
+      "text": "Rising geopolitical risk typically boosts safe-haven demand for gold.",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOT0lMMlhqMURLcmhKLXBKOWtZLWZoaFRFbWswbnJPWHVvZHU0M25MS3NVNGtzNnMtX05FNDNELW44dkI2eU5ScWJsV2tfZ0RsSTZWWUZmUlM1SW1kMVJYeTczWDlQSnN5MmtBTkdLMHMwNHlUQ1lvcmhXRTlTNW9STzVndWpaa2hDVTZhSzVFbExTWXhTMmV5LXB4X19LMHdnX2JnTm5WWmliR2VTblViMkhyVFhRcUJGc1M1dG13dG1hbWdsLWxyZ0tITU1fZUxzSGF4b0RHSFNCNjRUOHpqd1JyZzLSAeMBQVVfeXFMT21VcndyQmdOSlVrXzhzWW13QnJFUllRTGhMQU1jY1d2aW5Fa2QzZWNiR3B5d29laUl0b3hxTlRzSmQzNm5hbWltTEZ3U3BXOGF5MEEzTTBwMS1TQWFVcGd4aVNlMXBhdk42SWEyQXozaE8zNFEwSmQ4T0FkZjNhZXFLaEJzeHF2SUptZ0JHY0VVcEYzdDJBOXVzZXNpdW1NOTU3b3Y5WDBQLUFwcFl6c05UYjk1OTJJVUVVZnB3QmpKMHlJRlVEODJ3a2VycXJSb2JkNElpanZPWUFRMVF3TUtsZzQ?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 04:47:54 GMT",
+      "source": "Українські Національні Новини (УНН)",
+      "isLive": true,
+      "coverage": 1
     },
     {
       "title": "Gold slides over 1% as strong dollar, Fed hike bets weigh",
@@ -169,14 +193,14 @@
       "coverage": 1
     },
     {
-      "title": "Gold Could Rise Again In 2027—But Not Until Late In The Year, Analysts Say",
-      "sentiment": "bull",
+      "title": "Gold Price Today: Gold Falls 1.58% on December 29, 2026",
+      "sentiment": "bear",
       "kind": "price",
       "impact": 1,
-      "text": "Gold's price is rising. This describes the outcome rather than a cause, so it is not counted in the bias score.",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX3h4QW1nalFkaUNyMHY4X01wWFZsMUR3U28wbHlybnE5aEpTS3RET1dyX1NwVU1NWGZ0NWJRUUxOc21nQlhuVHJqNHdRS29xVFBXMzlXWlM1cXM5aFpleXNoZXRvRFdOR1A5S0xGVXM5R1ZhWEZNSFNkMU10eTgyYXNManJ6amZIOXVyZGR4WU94dEdSY0g4N285aEx4NHBFLUZ1NXRINzZWYkN6MTZEX0tfNnJKa0VuUW5pY1BNQQ?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 13:00:00 GMT",
-      "source": "Forbes",
+      "text": "Gold's price is falling. This describes the outcome rather than a cause, so it is not counted in the bias score.",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeDBxbEhXNUtpM2ZKMWlLbGZkcE5oOUdiNC1MeW1ob0paWnY2MG10dzFOX1h4YlNSTDd3RFFreDNPZmE1MnhiMG9FQnB5dV9JcV9uUUtMRUVLaGJtR1F6ZVVNaTIxR0l5R1BfUkhla204T19hdVlGeUZ1ajhlRWxZakpVU2s2OVcwRnd6WTZEX04wWHFoMGlydjBIbzBZSVZ4VmNV?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 19:09:00 GMT",
+      "source": "USA Today",
       "isLive": true,
       "coverage": 1
     }
