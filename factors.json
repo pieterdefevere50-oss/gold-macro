@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-30T05:40:21.294Z",
+  "generatedAt": "2026-12-30T15:54:13.324Z",
   "bias": {
-    "score": -21,
+    "score": -25,
     "label": "Bearish",
-    "bullWeight": 11,
-    "bearWeight": 17,
-    "driversCounted": 10
+    "bullWeight": 9,
+    "bearWeight": 15,
+    "driversCounted": 8
   },
   "market": {
     "gold": {
-      "price": 3567.449951,
-      "asOf": "2026-12-30T05:40:20.786Z"
+      "price": 3541.5,
+      "asOf": "2026-12-30T15:54:12.874Z"
     },
     "realYield10": {
       "value": 2.87,
@@ -48,7 +48,7 @@
     "fedTarget": {
       "low": 4,
       "high": 4.25,
-      "asOf": "2026-12-29"
+      "asOf": "2026-12-30"
     }
   },
   "evergreen": [
@@ -109,6 +109,18 @@
   ],
   "live": [
     {
+      "title": "Gold price today, Wednesday, December 30, 2026: Gold prices dip below $3,600 on strong dollar, Fed expectations",
+      "sentiment": "bear",
+      "kind": "driver",
+      "impact": 2,
+      "text": "A stronger dollar makes gold pricier for foreign buyers and tends to weigh on XAU/USD.",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOSlhDcnVXS2tsZE52ekxqZ2xXMWRobGxqNzZBVXFxZHJyZG1JTlUzX0JoTEpoUV91dGFacUtHSmxEcGNBcW11SXZwVVAySmIwLUhvb2VQZGx6eThuVmVldzBGNjM3ckVjS2tLaXNKamlUdXN4dlJsaDBKZ25YNXhJYkRIMGJYSVotSmgweE5IN3lIclBhUHV1VWhMWS14Y250eDBuSGJ1ZHJ0aHhXWUpiOUF3VVFMODVyUVZ6cGxSZEpYT0gxcC0tOVhNRl9hTmdEZ3AtV3A1TzlqLUpfcU5meEpBV0Jiekk5b2VyS1U0cmpvVWVUb3lCVUoxY2M2LTVRZ3pPQkFNY0ItcmR3?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 14:40:26 GMT",
+      "source": "Yahoo Finance",
+      "isLive": true,
+      "coverage": 1
+    },
+    {
       "title": "Gold falls as dollar firms, traders eye Fed minutes",
       "sentiment": "bear",
       "kind": "driver",
@@ -118,7 +130,19 @@
       "pubDate": "Tue, 29 Dec 2026 19:42:48 GMT",
       "source": "Reuters",
       "isLive": true,
-      "coverage": 2
+      "coverage": 1
+    },
+    {
+      "title": "Gold Price Resumes Selloff as Strong Dollar Caps Demand",
+      "sentiment": "bear",
+      "kind": "driver",
+      "impact": 2,
+      "text": "A stronger dollar makes gold pricier for foreign buyers and tends to weigh on XAU/USD.",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNalcxaHVXLVZsdjJhd0dPNFNWcjlQZTRVbnBsa0lJLW9HdElhMVBOTThvRGhYZW1pOW1FM0V5TnUxdTdEWW1iZlRtNmVLclJZWXY2NVVSRFhpYVFCVHN0c09aT0FMWFlkRVcxS0M3SXpWc1E1NlFIblMwNjYyMmRsQUZGR0RFNzIxU0YxdlA2ZERfT3ZkQlg3SGtNWjRqMTBpUEk3cnoyQmN2dw?oc=5",
+      "pubDate": "Wed, 30 Dec 2026 13:43:40 GMT",
+      "source": "FXEmpire",
+      "isLive": true,
+      "coverage": 1
     },
     {
       "title": "Gold price today, Tuesday, December 29, 2026: Gold reaches largest yearly deficit following Cuba airstrikes",
@@ -133,52 +157,16 @@
       "coverage": 1
     },
     {
-      "title": "Gold price sinks below $3,600 as US Dollar hits fresh 2026 high",
+      "title": "Gold price falls to a five-week low ahead of the Fed minutes",
       "sentiment": "bear",
-      "kind": "driver",
-      "impact": 2,
-      "text": "A stronger dollar makes gold pricier for foreign buyers and tends to weigh on XAU/USD.",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTFVUalZ1WGJDNHU5Q3gzMThKUWlwbW1hRTZJREN4VjI4RmE3a0lmXzJyZXlsRGJIN2hyTjBuVkZxcEJGTGx5M0dLam45SG9wbzhVV0RSZ3RPcXNqdGx6ZkhRbktJZjdVU3dXSDk4UlllclowbnpQa29qTkNldTYyblRnZzVMcHA5V2xnTFRmdDFrODlsVURWd0c4VWdfSnY5eC1qdUtrc2g?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 18:09:50 GMT",
-      "source": "FXStreet",
-      "isLive": true,
-      "coverage": 1
-    },
-    {
-      "title": "Gold falls toward $3,540, silver surrenders gains as U.S. dollar strengthens, Treasury yields climb – Kitco PM Report",
-      "sentiment": "bear",
-      "kind": "driver",
-      "impact": 2,
-      "text": "Rising Treasury yields increase the opportunity cost of holding non-yielding gold. A stronger dollar makes gold pricier for foreign buyers and tends to weigh on XAU/USD.",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYWhmWUtWYmE0NEZuV01HUW9CTmNBQ0ZzQUJOZ1JXWXc2cGRfTk83ZlZvT3ItZFVUd28yc2J2TFFyVDR3a2hXaHB5SngzcFRVUmVHYjhDRU1LbU9VMXZELWh5SFVjcTdfNE43ZmJjQzlUcFZ5SW5oV3Q4NEdtcVhySVAwOEhJXzgwTTQxeGs3aVhUZlY0cFJvaUE2eXMxQU9CeTNWRXYxTW5JbGNyQU15X0dJM1E?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 22:37:55 GMT",
+      "kind": "price",
+      "impact": 1,
+      "text": "Gold is at a fresh low. This describes the price outcome, so it is not counted in the bias score.",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTXRXZE1La0pvaWt4SjYwcm9teDU3d2xvUGJMNG5GWmhkcWJJM2hMc2FVSFJQNHVucTBOQlE1Ri1QZ1pGUWJKTDRNZVlud05hVGtVem83WVRtd3F5bm1fUW5OSlpjWDRsX2FrLVVNWmRZcVVwX0V0SWJHZnUtUS1vV29BdTdRSlNwZmMwVkZWRlJrcFk?oc=5",
+      "pubDate": "Tue, 29 Dec 2026 22:36:32 GMT",
       "source": "Kitco",
       "isLive": true,
-      "coverage": 1
-    },
-    {
-      "title": "Gold lost about 18% of its value over the year — why even the escalation of international conflicts is not saving the metal",
-      "sentiment": "bull",
-      "kind": "driver",
-      "impact": 2,
-      "text": "Rising geopolitical risk typically boosts safe-haven demand for gold.",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOT0lMMlhqMURLcmhKLXBKOWtZLWZoaFRFbWswbnJPWHVvZHU0M25MS3NVNGtzNnMtX05FNDNELW44dkI2eU5ScWJsV2tfZ0RsSTZWWUZmUlM1SW1kMVJYeTczWDlQSnN5MmtBTkdLMHMwNHlUQ1lvcmhXRTlTNW9STzVndWpaa2hDVTZhSzVFbExTWXhTMmV5LXB4X19LMHdnX2JnTm5WWmliR2VTblViMkhyVFhRcUJGc1M1dG13dG1hbWdsLWxyZ0tITU1fZUxzSGF4b0RHSFNCNjRUOHpqd1JyZzLSAeMBQVVfeXFMT21VcndyQmdOSlVrXzhzWW13QnJFUllRTGhMQU1jY1d2aW5Fa2QzZWNiR3B5d29laUl0b3hxTlRzSmQzNm5hbWltTEZ3U3BXOGF5MEEzTTBwMS1TQWFVcGd4aVNlMXBhdk42SWEyQXozaE8zNFEwSmQ4T0FkZjNhZXFLaEJzeHF2SUptZ0JHY0VVcEYzdDJBOXVzZXNpdW1NOTU3b3Y5WDBQLUFwcFl6c05UYjk1OTJJVUVVZnB3QmpKMHlJRlVEODJ3a2VycXJSb2JkNElpanZPWUFRMVF3TUtsZzQ?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 04:47:54 GMT",
-      "source": "Українські Національні Новини (УНН)",
-      "isLive": true,
-      "coverage": 1
-    },
-    {
-      "title": "Gold slides over 1% as strong dollar, Fed hike bets weigh",
-      "sentiment": "bear",
-      "kind": "driver",
-      "impact": 2,
-      "text": "Rising rate-hike expectations raise the opportunity cost of holding non-yielding gold and support the dollar — bearish. A stronger dollar makes gold pricier for foreign buyers and tends to weigh on XAU/USD.",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdWMmhTeWFpN0YyUVVyTVBZd1BZbUhSVGxRNUVaN0pHemVLQ1JjY1FpamZCTVVLd2FDZkxMYWpVeU43QVFGSlJJQXhZc0NVdHZiZGFUNi1Vck4yd3ZCVWFyQlVQRGJXa0pFQmt2YUI2X3ktQXFodnpydDZtcWhIMnZUV20wRzE0MF8zTHprMFFQMkJuY2hGQ2dodw?oc=5",
-      "pubDate": "Mon, 28 Dec 2026 19:45:46 GMT",
-      "source": "Reuters",
-      "isLive": true,
-      "coverage": 1
+      "coverage": 2
     },
     {
       "title": "Gold price forecast 2027: Could gold rebound more than 25%?",
@@ -189,18 +177,6 @@
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdlZqMmNLQl9hUzJEN3c3U2FlV25WSElVaXlzQTQyN1VTRndiaGs2dk5BYVpadF80SDBReHd3WlVZVUl5UnBGQVE4S2sybTFmbnJjVTNwYks4YmRpMlhsRHlBOHpBVmNPcDN0TUNUaUdfSmxHTmlVU2FhWGhzY1o5U1lxV1YwWldJNnZ6YWVnTjRabUk4MVNHRlkxVGl3dw?oc=5",
       "pubDate": "Tue, 29 Dec 2026 17:37:57 GMT",
       "source": "Chase Bank",
-      "isLive": true,
-      "coverage": 1
-    },
-    {
-      "title": "Gold Price Today: Gold Falls 1.58% on December 29, 2026",
-      "sentiment": "bear",
-      "kind": "price",
-      "impact": 1,
-      "text": "Gold's price is falling. This describes the outcome rather than a cause, so it is not counted in the bias score.",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeDBxbEhXNUtpM2ZKMWlLbGZkcE5oOUdiNC1MeW1ob0paWnY2MG10dzFOX1h4YlNSTDd3RFFreDNPZmE1MnhiMG9FQnB5dV9JcV9uUUtMRUVLaGJtR1F6ZVVNaTIxR0l5R1BfUkhla204T19hdVlGeUZ1ajhlRWxZakpVU2s2OVcwRnd6WTZEX04wWHFoMGlydjBIbzBZSVZ4VmNV?oc=5",
-      "pubDate": "Tue, 29 Dec 2026 19:09:00 GMT",
-      "source": "USA Today",
       "isLive": true,
       "coverage": 1
     }
