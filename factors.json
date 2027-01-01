@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "generatedAt": "2027-01-01T12:22:10.635Z",
+  "generatedAt": "2027-01-01T22:01:21.539Z",
   "bias": {
-    "score": -36,
-    "label": "Bearish",
+    "score": -18,
+    "label": "Mixed / Neutral",
     "bullWeight": 9,
-    "bearWeight": 19,
-    "driversCounted": 10
+    "bearWeight": 13,
+    "driversCounted": 7
   },
   "market": {
     "gold": {
       "price": 3577.629883,
-      "asOf": "2027-01-01T12:22:10.191Z"
+      "asOf": "2027-01-01T22:01:15.724Z"
     },
     "realYield10": {
       "value": 2.9,
@@ -48,7 +48,7 @@
     "fedTarget": {
       "low": 4,
       "high": 4.25,
-      "asOf": "2026-12-31"
+      "asOf": "2027-01-01"
     }
   },
   "evergreen": [
@@ -121,14 +121,14 @@
       "coverage": 1
     },
     {
-      "title": "Gold wallows at five-week low on Fed's hawkish tilt, dollar strength",
+      "title": "Gold price falls again as the Fed signals more rate hikes",
       "sentiment": "bear",
       "kind": "driver",
       "impact": 2,
-      "text": "A hawkish stance points to tighter-for-longer policy, typically a headwind for gold.",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 20:05:16 GMT",
-      "source": "Reuters",
+      "text": "Rate hikes raise the opportunity cost of holding non-yielding gold.",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ1FBYnlZcU1iSUtyUE1ka0hMcTdmTVpzbDNIb1F0VG15TGpsTHM2eW14OXliUUpEaGN1MGlSNXVhMDBjZC01anZSUVUybXNDUkU1emZ5MWMxcHNrTWVSYTFyYmRxcVItMzBBZGl4MFhoSzczcFFCVHE5Sy1LVHJEbE5oc0dCaGpTVHVaTV8zNXE5b1BLNUE?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 02:16:35 GMT",
+      "source": "Kitco",
       "isLive": true,
       "coverage": 1
     },
@@ -145,62 +145,26 @@
       "coverage": 1
     },
     {
-      "title": "Gold price falls again as the Fed signals more rate hikes",
-      "sentiment": "bear",
-      "kind": "driver",
-      "impact": 2,
-      "text": "Rate hikes raise the opportunity cost of holding non-yielding gold.",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ1FBYnlZcU1iSUtyUE1ka0hMcTdmTVpzbDNIb1F0VG15TGpsTHM2eW14OXliUUpEaGN1MGlSNXVhMDBjZC01anZSUVUybXNDUkU1emZ5MWMxcHNrTWVSYTFyYmRxcVItMzBBZGl4MFhoSzczcFFCVHE5Sy1LVHJEbE5oc0dCaGpTVHVaTV8zNXE5b1BLNUE?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 02:16:35 GMT",
-      "source": "Kitco",
-      "isLive": true,
-      "coverage": 1
-    },
-    {
-      "title": "Gold price tests $3,500 as Fed minutes fuel more rate hike bets",
-      "sentiment": "bear",
-      "kind": "driver",
-      "impact": 2,
-      "text": "Rising rate-hike expectations raise the opportunity cost of holding non-yielding gold and support the dollar — bearish.",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUW5yNTFqaUVoMFkwTjVvT1NSRm1obVFEUXlGZFplUmEwQVpvWW0zdHRzNGU2ZGsxcU8yeGxlV0t0d2psX1VObEFiRHhTbFBib091T1NndUpzYmJpY3ZaVFdGY0NZc2wzeEF5MDZFYXRIM0hYSWw2MDRKX2VPd0F1bW1OY3ljQ0IwcVR5VnlkN2ozenlRTV9pcHk2bmxvblF0ekcwOWtOT3E?oc=5",
-      "pubDate": "Wed, 30 Dec 2026 20:28:56 GMT",
-      "source": "FXStreet",
-      "isLive": true,
-      "coverage": 1
-    },
-    {
-      "title": "Gold heads for worst year since 2013 as rate hikes dim shine",
-      "sentiment": "bear",
-      "kind": "driver",
-      "impact": 2,
-      "text": "Rate hikes raise the opportunity cost of holding non-yielding gold.",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYmtIeU9jeU4zcEhVUFhOTEZCWi1iZ0NnZVlvbDZUaFVqaXVMWkhpRC1zU0o5dEZqWXJmQ3czYklndDl6clN0RmlwZXFEM0REU2MwVWx2TWlZWFVRQk5QOUhpV1NWUUN2MjduYmhWckx3cl94YjRmTGNIcFZPYzFxRkprNHVsX0lhcnZSWGkxcmFMZ2NqY2k1alB0eHoxVTRNS0k5aHR1OTV4cEx1S0pKaEVxaW8wVDdqUHdfTU530gHDAUFVX3lxTE95WDNNV2RCS0dMd2hHMlN6cHZlakV4b2Z3dFFWT2lpQzgycjFYS3g5X2tiLXRwZEpTeGVCNFd6X0NzOXdHeTRCZ1Z4TjFPTEZGaFlha1BQRXBkenVxeVNUZTNZSFc0cUtRQktlRV92a2VIcHUwTFNkVTFuU0VtS296N2wyV25lay1oRGhnbG1HVWNJMExrbFFWTF9oVDBjMkp4TU9mQ0NwZG1EZl9GZHlIdm80TUVydTRYeElIc2s2WjdHcw?oc=5",
-      "pubDate": "Fri, 01 Jan 2027 09:42:35 GMT",
-      "source": "bfsi.economictimes.indiatimes.com",
-      "isLive": true,
-      "coverage": 1
-    },
-    {
       "title": "Gold price dip spurs buying in India and China",
       "sentiment": "bear",
       "kind": "price",
       "impact": 1,
       "text": "Gold's price is falling. This describes the outcome rather than a cause, so it is not counted in the bias score.",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15SXhEWW5xSmVNOGlYY21EQU5PMnQ1bnNFYzlNZjMwamhqWU1PcWZXNzV3aXJuTzh2cF9jNFA2a3pZdzY1YS1RT3ZGTUxFVXI5X2ZKLS1FSVN3aHdveTVsMU1vNzdMLUtvRjRKSHRJdHgyUElBUDMwWVBnMnpTY3c?oc=5",
-      "pubDate": "Fri, 01 Jan 2027 00:49:50 GMT",
+      "pubDate": "Fri, 01 Jan 2027 10:30:27 GMT",
       "source": "Mining.com",
       "isLive": true,
       "coverage": 1
     },
     {
-      "title": "Gold could return to record highs in 2027 once the Fed blinks – AuAg Funds’ Eric Strand",
-      "sentiment": "bull",
+      "title": "Gold Ends 2026 Down 17%, Silver Makes Worst Price Drop Since 1981",
+      "sentiment": "bear",
       "kind": "price",
       "impact": 1,
-      "text": "Gold is at a fresh high. This describes the price outcome, so it is not counted in the bias score.",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQjlEV3hSNGYzQW5uSzlJMnpzaEw1Njd6YzA5c1hKZ0FGcEtjaFZteGh6S1MzaFJGa0ZrNWwxblJNU1cxbkxGS1R5MGJSSFp0VDNIdXNhejByRVR2WnhGb0R4NXRjSkxrbVFobE1PNFFUZWRlRzZMcUIxcE4yeDNMb2Nfbll5RG5lYWROWlVFWTZwQTRvSnU3blRPS0VOLURSTXNxQnc3dkczck1LTnRuN3lTZnljQWhwaHZpVA?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 20:02:44 GMT",
-      "source": "Kitco",
+      "text": "Gold's price is falling. This describes the outcome rather than a cause, so it is not counted in the bias score.",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWnI2bmI3Q0tDN0U5eFBBSktfUEtteWc5N19qN2lrOG40RTBUR3FJTVlvcEtrYzNaUTdWdUpYTlVEeDZqODFELVoxNk9xOEF1ZFp6UGQ5UlZzREMyTUNhcU0wRW9WOG5hUnB6bVVEYmZHWVlZZVF2YW5tUU10UzZYOTdsQkUzcWU5Ym0xa2RIeDQ?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 12:42:19 GMT",
+      "source": "BullionVault",
       "isLive": true,
       "coverage": 1
     }
