@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "generatedAt": "2027-01-01T22:01:21.539Z",
+  "generatedAt": "2027-01-02T05:30:58.244Z",
   "bias": {
-    "score": -18,
+    "score": 0,
     "label": "Mixed / Neutral",
-    "bullWeight": 9,
-    "bearWeight": 13,
+    "bullWeight": 11,
+    "bearWeight": 11,
     "driversCounted": 7
   },
   "market": {
     "gold": {
       "price": 3577.629883,
-      "asOf": "2027-01-01T22:01:15.724Z"
+      "asOf": "2027-01-02T05:30:55.981Z"
     },
     "realYield10": {
       "value": 2.9,
@@ -121,14 +121,26 @@
       "coverage": 1
     },
     {
-      "title": "Gold price falls again as the Fed signals more rate hikes",
-      "sentiment": "bear",
+      "title": "US-Iran War: Weak Rupee, War Premium? Why Gold In India Could Cost More",
+      "sentiment": "bull",
       "kind": "driver",
       "impact": 2,
-      "text": "Rate hikes raise the opportunity cost of holding non-yielding gold.",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ1FBYnlZcU1iSUtyUE1ka0hMcTdmTVpzbDNIb1F0VG15TGpsTHM2eW14OXliUUpEaGN1MGlSNXVhMDBjZC01anZSUVUybXNDUkU1emZ5MWMxcHNrTWVSYTFyYmRxcVItMzBBZGl4MFhoSzczcFFCVHE5Sy1LVHJEbE5oc0dCaGpTVHVaTV8zNXE5b1BLNUE?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 02:16:35 GMT",
-      "source": "Kitco",
+      "text": "Rising geopolitical risk typically boosts safe-haven demand for gold.",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQ21iNWt6T2dzakRVSm5hR0l0dDV6dXhGa1Y0WWZNdmtmUGFQV2RlTDFNVW9PVnFMalphYzZWdFVwb0wyWmZqN1dmS0J4Y0hEdkx4em1RMVdMbUx1cWtEa2doa183SGZmbGxPZG01NHhpdGUzZklzNmhVaXNkQ1h6MjJYTkhrNUYwZkQtbmJPY0FrLURjMlJNcEFMdG1meEwtdmlpMlZGLXNSeWk0aElSUm4zTlJ2NExxTnRqMFlUekhvNVZkbVBHV2lIYlN5Q3dGbHhKMTIyVmk4Rmtl0gHkAUFVX3lxTE1idUhpZC1uUTlUSWFiclFDTjNrLVJEUE1TTkNsb0hxTGR2RDN5bDVhZEx6U3lXTWRzN21zWnRFczNIb21fcXY2c1lnaXFYRktfZzcyX2JhQkVldVpJVWo4Qk43T3UwdmVqUDkwdjA1S1pyc0tNOF9PU2RQOEhJWkFZV0ZFQlUzYzh1MXJ4TzBGSUxBS1Z5bi1xS3pvdF9rcjhncG1SRWxTNHA1NmpHSWhZa0xRakJTaTZWQ1RSSjhFYmhfV21nQU1FZUhmUnV4cjZiUDBnQ2NvYXp0QVVuR21XVmZNYw?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 05:01:34 GMT",
+      "source": "NDTV Profit",
+      "isLive": true,
+      "coverage": 1
+    },
+    {
+      "title": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite",
+      "sentiment": "neutral",
+      "kind": "driver",
+      "impact": 2,
+      "text": "Headline mixes bullish and bearish signals that roughly offset: Rising geopolitical risk typically boosts safe-haven demand for gold. But: Rate hikes raise the opportunity cost of holding non-yielding gold.",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSEJKZ2NwQ2Noem9aemlFOVN3M2ZlbkVXLVBYcU9Va3B2MDJnZXdHT0NmNHo4c2NnMkNTT2hiZkpGc0JPUTV6WlFlenlZNXF0UFVad2p1Wk9YLS1TUXNna2JsR1JfSUY1TjJSRGsxc2dhVUxwdXh6aE52SEw1WFQ4d2t4WTJ4TjRqVnRQa3VWaWR5elJielVvYUMtQ1RDdTNpYmFVeVUxWS1ZYUZDQ21SVXF3?oc=5",
+      "pubDate": "Thu, 31 Dec 2026 17:54:16 GMT",
+      "source": "Bloomberg.com",
       "isLive": true,
       "coverage": 1
     },
