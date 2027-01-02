@@ -1,17 +1,17 @@
 {
   "schema": 2,
-  "generatedAt": "2027-01-02T05:30:58.244Z",
+  "generatedAt": "2027-01-02T15:12:07.461Z",
   "bias": {
-    "score": 0,
+    "score": 8,
     "label": "Mixed / Neutral",
-    "bullWeight": 11,
+    "bullWeight": 13,
     "bearWeight": 11,
-    "driversCounted": 7
+    "driversCounted": 8
   },
   "market": {
     "gold": {
       "price": 3577.629883,
-      "asOf": "2027-01-02T05:30:55.981Z"
+      "asOf": "2027-01-02T15:12:06.966Z"
     },
     "realYield10": {
       "value": 2.9,
@@ -48,7 +48,7 @@
     "fedTarget": {
       "low": 4,
       "high": 4.25,
-      "asOf": "2027-01-01"
+      "asOf": "2027-01-02"
     }
   },
   "evergreen": [
@@ -121,16 +121,16 @@
       "coverage": 1
     },
     {
-      "title": "US-Iran War: Weak Rupee, War Premium? Why Gold In India Could Cost More",
+      "title": "US-Iran War: Why Gold in India Could Become More Expensive as Global Prices Rise and the Rupee Weakens",
       "sentiment": "bull",
       "kind": "driver",
       "impact": 2,
       "text": "Rising geopolitical risk typically boosts safe-haven demand for gold.",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQ21iNWt6T2dzakRVSm5hR0l0dDV6dXhGa1Y0WWZNdmtmUGFQV2RlTDFNVW9PVnFMalphYzZWdFVwb0wyWmZqN1dmS0J4Y0hEdkx4em1RMVdMbUx1cWtEa2doa183SGZmbGxPZG01NHhpdGUzZklzNmhVaXNkQ1h6MjJYTkhrNUYwZkQtbmJPY0FrLURjMlJNcEFMdG1meEwtdmlpMlZGLXNSeWk0aElSUm4zTlJ2NExxTnRqMFlUekhvNVZkbVBHV2lIYlN5Q3dGbHhKMTIyVmk4Rmtl0gHkAUFVX3lxTE1idUhpZC1uUTlUSWFiclFDTjNrLVJEUE1TTkNsb0hxTGR2RDN5bDVhZEx6U3lXTWRzN21zWnRFczNIb21fcXY2c1lnaXFYRktfZzcyX2JhQkVldVpJVWo4Qk43T3UwdmVqUDkwdjA1S1pyc0tNOF9PU2RQOEhJWkFZV0ZFQlUzYzh1MXJ4TzBGSUxBS1Z5bi1xS3pvdF9rcjhncG1SRWxTNHA1NmpHSWhZa0xRakJTaTZWQ1RSSjhFYmhfV21nQU1FZUhmUnV4cjZiUDBnQ2NvYXp0QVVuR21XVmZNYw?oc=5",
-      "pubDate": "Sat, 02 Jan 2027 05:01:34 GMT",
-      "source": "NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcmhPYkprUmZWUkVGX2VRYUdBTUpsdTlOS3lYczRJMkRFNk9pV05IeU5GY2lzZUJBaUJGRkoyRGZ3YXdiTkFNTEJJaWJTZkxyQk45ZXpTY3JRdkxGTmVuQl9JdkdudzNQZDBablc2LUdIUkRwMF83WFkwS0FVdzNMYzhhcUZJWUhMVzNsZ0JHdUhIVUk3bWMxbjFXZDBKOFJ3N2JEUnk0N2xESVVneWhvUEhHUV9KZE1UZGVsd1EySUdsZ3pzNnBja3ZaX3NvWk1Xb1N6WVdLT1NSXzdX?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 07:16:44 GMT",
+      "source": "Kotak Neo",
       "isLive": true,
-      "coverage": 1
+      "coverage": 2
     },
     {
       "title": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite",
@@ -140,7 +140,7 @@
       "text": "Headline mixes bullish and bearish signals that roughly offset: Rising geopolitical risk typically boosts safe-haven demand for gold. But: Rate hikes raise the opportunity cost of holding non-yielding gold.",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSEJKZ2NwQ2Noem9aemlFOVN3M2ZlbkVXLVBYcU9Va3B2MDJnZXdHT0NmNHo4c2NnMkNTT2hiZkpGc0JPUTV6WlFlenlZNXF0UFVad2p1Wk9YLS1TUXNna2JsR1JfSUY1TjJSRGsxc2dhVUxwdXh6aE52SEw1WFQ4d2t4WTJ4TjRqVnRQa3VWaWR5elJielVvYUMtQ1RDdTNpYmFVeVUxWS1ZYUZDQ21SVXF3?oc=5",
       "pubDate": "Thu, 31 Dec 2026 17:54:16 GMT",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "isLive": true,
       "coverage": 1
     },
@@ -151,8 +151,32 @@
       "impact": 2,
       "text": "Rising rate-hike expectations raise the opportunity cost of holding non-yielding gold and support the dollar — bearish.",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONl9xRHR4SkJ6VGU2T3dkaUFKdmk3SHpoZU1PVzdELUZJU3Z5WkNYSE1VUmx0M01NQlhkem5CN3RUbjNhWEJTc2NHSHN6TkJpeDAxOU51dmNRT09rQzkwTHluYnNHMUxkcXV6R25taDc3YmlLbks0cXcyU0gxUXQyQXVqVWRwaVkxRXVvS3cwRGYybmh2eG1oWkNING5ITTM3LWc?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 16:50:19 GMT",
+      "pubDate": "Fri, 01 Jan 2027 05:02:31 GMT",
       "source": "Mining.com",
+      "isLive": true,
+      "coverage": 1
+    },
+    {
+      "title": "CBIC revises gold, silver and edible oil import tariff values from 1 January 2027: What it means for your pocket",
+      "sentiment": "bull",
+      "kind": "driver",
+      "impact": 2,
+      "text": "Trade-tension headlines often drive safe-haven flows into gold.",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQNGhuMDdrb2o2dHpDc3RQVk1xNjBUWU16SmpCZ1VEcE9UUE9Ob0hPNlVOemRmX0ZwNWlMM1ZLdFVSTjIyWnN2MWV4WkpCN1IzYWhsNllwd2RsLWRwTUJHdDQ3TW55bHNSN25pcGp4ZGtIQ09hN0xJMEtfY1U5UXJwcEtOUGhIakNoWWlPMTVheHhqS05RYTVidE5xajgzX0cwSW5hVHpBdWJqTENycUpDQTA4WHFmblk1ZE5PT0U0OHctZUdkemdReWhhdEl4dVVFblg2aUVtdThtV09VUk94SmVmV2hWWDNYZ013QXB5eXlPWU5mcDcxLXRDaXBWMDJTU2Q0NExiQzNxUdIBjwJBVV95cUxOOWFkaTJXWGNCM0ZJeHRURXo0Z3J2RG9LVkxLY0hOdjhlWmJtbzA4bFZpdVBTQ0h4cnVvSXZ2VzlELUNwa0xYQ1dKYmQ2WWJQQlFpVVhCZnVESUd6OWdfSUZQUjFQUHlmX1N1UXlONHkxNDhQNVpJVVA0SlBpOVR0dWZiX3RUYWp4YzhkZHk4VGtxREd5YWM5V3I1QWtxV05zZ1dQQU1zX09LVm1CMFhGc1JSRk9iUkE2aXpla2I2emxOQUN5djh4OU44N0ZPbmFxMVFodVh5VmoyanhzOWlBUFRPOGl6Yy1ZZlExN3hSckdkRFNvRE44dHJvR2VxQzdrX3k4RkJjUERyT3ZOMEpR?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 08:38:44 GMT",
+      "source": "Livemint",
+      "isLive": true,
+      "coverage": 1
+    },
+    {
+      "title": "Gold prices rise by Rs1,600 per tola",
+      "sentiment": "bull",
+      "kind": "price",
+      "impact": 1,
+      "text": "Gold's price is rising. This describes the outcome rather than a cause, so it is not counted in the bias score.",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8zVmRCc3lpVVVJZ0VoT091WUpNdXNNRkl0NEdVY3V5WmUySmEzWmlNQTk5eHRXV2Y4by1r?oc=5",
+      "pubDate": "Sat, 02 Jan 2027 06:01:18 GMT",
+      "source": "Howl.link",
       "isLive": true,
       "coverage": 1
     },
@@ -165,18 +189,6 @@
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15SXhEWW5xSmVNOGlYY21EQU5PMnQ1bnNFYzlNZjMwamhqWU1PcWZXNzV3aXJuTzh2cF9jNFA2a3pZdzY1YS1RT3ZGTUxFVXI5X2ZKLS1FSVN3aHdveTVsMU1vNzdMLUtvRjRKSHRJdHgyUElBUDMwWVBnMnpTY3c?oc=5",
       "pubDate": "Fri, 01 Jan 2027 10:30:27 GMT",
       "source": "Mining.com",
-      "isLive": true,
-      "coverage": 1
-    },
-    {
-      "title": "Gold Ends 2026 Down 17%, Silver Makes Worst Price Drop Since 1981",
-      "sentiment": "bear",
-      "kind": "price",
-      "impact": 1,
-      "text": "Gold's price is falling. This describes the outcome rather than a cause, so it is not counted in the bias score.",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWnI2bmI3Q0tDN0U5eFBBSktfUEtteWc5N19qN2lrOG40RTBUR3FJTVlvcEtrYzNaUTdWdUpYTlVEeDZqODFELVoxNk9xOEF1ZFp6UGQ5UlZzREMyTUNhcU0wRW9WOG5hUnB6bVVEYmZHWVlZZVF2YW5tUU10UzZYOTdsQkUzcWU5Ym0xa2RIeDQ?oc=5",
-      "pubDate": "Thu, 31 Dec 2026 12:42:19 GMT",
-      "source": "BullionVault",
       "isLive": true,
       "coverage": 1
     }
